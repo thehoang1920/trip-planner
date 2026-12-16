@@ -110,7 +110,7 @@ Single self-contained HTML file with:
 - Embedded `<style>` block (no external CSS except Leaflet CDN)
 - Embedded `<script>` block at end of body
 - Leaflet.js CDN for the map
-- CartoDB Positron tiles for clean Google-like appearance
+- Esri World Light Gray Base + Reference (label) tiles for clean Google-like appearance (free, no API key; CartoDB Positron now returns "API KEY REQUIRED" watermark tiles)
 - No build tools, no frameworks — works by opening the file in a browser
 
 ### Two-Column Layout
