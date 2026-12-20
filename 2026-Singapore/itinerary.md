@@ -51,21 +51,24 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 3 — Dec 28 (Mon) — Sentosa: Oceanarium · Harry Potter · USS · Wings of Time
+## Day 3 — Dec 28 (Mon) — Sentosa: Oceanarium · USS · Wings of Time
 
 - [ ] 07:45–08:00 — Depart hotel
 - [ ] 08:00–08:45 — Breakfast: 126 Dim Sum (366m, ~5 min walk from hotel)
 - [ ] 08:45–09:50 — MRT + Sentosa Express to Resorts World (EW9 Aljunied → Outram Park → NE1 HarbourFront → Sentosa Express), ~57 min
-- [ ] 10:00–12:30 — Singapore Oceanarium (24 Sentosa Gateway; opens 9am–9pm in Dec 2026, 22 zones, 40,000+ creatures)
-- [ ] 12:30–13:30 — Quick lunch at Resorts World Sentosa (food court / quick bite)
-- [ ] 13:30–15:15 — Harry Potter: Visions of Magic (WEAVE B1, ~5 min walk from Oceanarium; book a timeslot in advance)
-- [ ] 15:15–15:30 — Walk to Universal Studios Singapore (~12–15 min)
-- [ ] 15:30–18:30 — Universal Studios Singapore (highlights + evening atmosphere; ~3 hrs is tight — consider Express Pass)
-- [ ] 18:30–19:00 — Sentosa Express Resorts World → Beach Station + walk to Siloso Beach
-- [ ] 19:40–20:05 — Wings of Time at Siloso Beach (arrive ~30–45 min early for good seats)
-- [ ] ~20:15 — Grab back to hotel (~15 min)
+- [ ] 10:00–12:15 — Singapore Oceanarium (24 Sentosa Gateway; 9am–9pm in Dec 2026, 22 zones, 40,000+ creatures)
+- [ ] 12:15–13:00 — Quick lunch at Resorts World Sentosa (food court / quick bite)
+- [ ] 13:00–13:15 — Walk to Universal Studios Singapore (~12–15 min)
+- [ ] 13:15–19:45 — Universal Studios Singapore (~6.5 hrs; dinner inside the park, sunset ~19:05 + evening lights/shows; peak day — consider Express Pass)
+- [ ] 19:45–20:05 — Sentosa Express Waterfront → Beach Station + walk to Siloso Beach
+- [ ] 20:40–21:00 — Wings of Time, 20:40 show (arrive ~20:05 for good seats)
+- [ ] ~21:15 — Grab back to hotel (~15 min)
 
-> Note: Four Sentosa attractions in one day is ambitious. If USS deserves more time (open until 9pm), consider skipping Harry Potter or catching it earlier/later at your own pace.
+> **USS evening vs Wings of Time:** they are different shows. Wings of Time is Sentosa's nightly outdoor water/light/fireworks show at Siloso Beach (19:40 & 20:40, ~20 min, separate ticket from S$22). USS's evening entertainment is inside the park (A Universal Christmas until 3 Jan — The Universal Jingle Jam, Universal Star Power Parade, festive lights). USS's "Universal Fireworks Spectacular" runs only on select nights (16–25 Dec except 21 Dec, and 1–2 Jan) — **no USS fireworks on Dec 28**. This plan keeps you in USS until ~19:45, then catches the 20:40 Wings of Time, so you get both.
+>
+> **Harry Potter:** deliberately left out of the fixed plan — peak-period timeslots sell out fast. Treat it as optional only if you already have a ticket; the natural swap is to shorten Oceanarium or USS time.
+>
+> **Alternative (USS rope drop):** if you'd rather hit USS at opening for shorter queues, do USS 10:00–16:30 → Oceanarium 16:45–19:00 → dinner at RWS → 20:40 Wings of Time. You trade USS evening lights for lighter queues.
 
 ---
 
