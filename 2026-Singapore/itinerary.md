@@ -24,39 +24,75 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 | Free Movie Theatre | T2/T3 transit (24h, latest films) | pick one | Free |
 
 - [ ] 15:20 — Arrive Changi Airport (T2/T3)
-- [ ] 15:45 — Clear immigration, head to Jewel
-- [ ] 16:00 — Explore Rain Vortex + Forest Valley
-- [ ] 16:30 — Optional: Butterfly Garden (T3) or Canopy Park (Jewel L5)
-- [ ] 17:00 — Move to hotel, check in
-- [ ] Evening: explore Geylang area (food, walk around)
+- [ ] 15:20–16:00 — Buy SIM (Singtel/hola!), top up EZ-Link, change money at the airport
+- [ ] 16:00 — Explore Jewel: Rain Vortex + Forest Valley; optional Butterfly Garden (T3) or Canopy Park (Jewel L5)
+- [ ] ~17:00 — Grab to Hotel 81 Star, check in
+- [ ] Evening — explore Geylang food scene
 
 ---
 
-## Day 2 — Dec 27 (Sun)
+## Day 2 — Dec 27 (Sun) — Gardens by the Bay · Christmas Wonderland · Spectra
 
-- [ ] _to be planned_
+- [ ] 08:30–08:45 — Depart hotel
+- [ ] 09:00–10:00 — Breakfast: 126 Dim Sum (366m from hotel, ~5 min walk)
+- [ ] 10:00–10:30 — Grab to Gardens by the Bay
+- [ ] 10:30–14:00 — Gardens by the Bay
+  - [ ] 10:30–13:00 — Cloud Forest + Flower Dome
+  - [ ] 13:00–14:00 — Disney Garden of Wonder (Floral Fantasy)
+- [ ] 14:00–17:00 — Back to hotel for a midday rest
+- [ ] 18:30–19:30 — Christmas Wonderland (market + lights)
+- [ ] 19:45–20:00 — Garden Rhapsody light show (Supertree Grove, free)
+- [ ] 20:00–20:45 — Dinner + cocktail at Hopscotch (Gardens by the Bay)
+- [ ] 20:45–21:00 — Walk to Marina Bay Sands Event Plaza (~10 min)
+- [ ] 21:00–21:15 — Spectra light & water show (free)
+- [ ] ~21:45 — Grab back to hotel
+
+> Note: Garden Rhapsody (19:45 & 20:45) and Spectra (20:00 & 21:00) overlap if you try the late Rhapsody — this plan uses the 19:45 Rhapsody so you reach Spectra's 21:00 show on time.
 
 ---
 
-## Day 3 — Dec 28 (Mon)
+## Day 3 — Dec 28 (Mon) — Universal Studios Singapore
 
-- [ ] _to be planned_
+- [ ] 07:30–07:45 — Depart hotel
+- [ ] 08:00–09:00 — Breakfast: 126 Dim Sum
+- [ ] 09:00–10:00 — MRT to Sentosa (EW9 Aljunied → Outram Park → NE1 HarbourFront → Sentosa Express → Resorts World), ~57 min
+- [ ] 10:00–18:00 — Universal Studios Singapore (Minion Land, roller coasters, etc.)
+- [ ] 18:00–20:00 — Dinner at Ocean Restaurant (Michelin, beside the aquarium)
+- [ ] ~20:30 — Grab back to hotel (~16 min)
 
 ---
 
-## Day 4 — Dec 29 (Tue)
+## Day 4 — Dec 29 (Tue) — Sentosa: Oceanarium · Harry Potter · Dopamine Land
 
-- [ ] _to be planned_
+- [ ] 09:30–10:30 — Breakfast near hotel, then Grab to Sentosa (~16 min)
+- [ ] 11:00–14:00 — Singapore Oceanarium (22 zones, 40,000+ creatures)
+- [ ] 14:00–16:00 — Harry Potter: Visions of Magic
+- [ ] 16:00–17:00 — Dopamine Land (if still have energy)
+- [ ] ~18:00 — Grab back to hotel
 
 ---
 
-## Day 5 — Dec 30 (Wed)
+## Day 5 — Dec 30 (Wed) — Haji Lane · Merlion · PORTALS · Frog Porridge
 
-- [ ] _to be planned_
+- [ ] 08:00–08:30 — Breakfast near hotel
+- [ ] 09:00–10:30 — Haji Lane (street art, early-morning photos)
+- [ ] 11:00–12:00 — Lunch: Song Fa Bak Kut Teh
+- [ ] 12:15–12:45 — Merlion Park (quick photo stop, ~12 min walk from Song Fa)
+- [ ] 13:30–15:30 — PORTALS: Fantasy & Sci-Fi (air-conditioned immersive exhibition)
+- [ ] 15:30–17:30 — Back to hotel to rest
+- [ ] 18:00–19:00 — Dinner: Lor 9 Frog Porridge (near hotel)
+- [ ] ~19:30 — Walk (1.3 km) or Grab back to hotel
 
 ---
 
 ## Day 6 — Dec 31 (Thu) — Departure
 
-- [ ] 12:00 — Check out
-- [ ] 13:50 — SIN → SGN (flight)
+- [ ] 08:30–08:45 — Depart hotel
+- [ ] 09:00–10:00 — Breakfast: Chin Mee Chin Confectionery (kaya toast, Katong)
+- [ ] ~10:30 — Back to hotel, check out
+- [ ] ~10:45 — Taxi/Grab to Changi Airport (~15 min; arrive ~11:00, ~2h50 before flight)
+- [ ] 13:50–15:00 — SIN → SGN (Singapore Airlines)
+
+---
+
+See also: [plan-overview.html](plan-overview.html) (interactive map), [hotel-area.md](hotel-area.md) (nearby MRT & food), [README.md](README.md) (trip info).

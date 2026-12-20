@@ -1,7 +1,7 @@
 # Hotel Area Reference
 
 ## Hotel 81 (Premier) Star
-- **Address:** 31 Lorong 18 Geylang, Singapore 398828
+- **Address:** 31 Lorong 18 Geylang, Singapore 398820
 - **Neighbourhood:** Geylang (Aljunied area)
 
 ## Nearby MRT Stations
@@ -26,5 +26,5 @@
 | Marina Bay | Aljunied → Raffles Place | ~20 min |
 | Chinatown | Aljunied → Outram Park | ~20 min |
 | Orchard Road | Aljunied → Orchard (via Dhoby Ghaut) | ~25 min |
-| Changi Airport | Aljunied → Changi (direct EW line) | ~20 min |
-| Sentosa | Aljunied → HarbourFront | ~30 min |
+| Changi Airport | Aljunied → Tanah Merah → transfer to CG branch (Changi Airport) | ~35–40 min |
+| Sentosa | Aljunied → HarbourFront → Sentosa Express | ~35 min |
