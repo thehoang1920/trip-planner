@@ -1,7 +1,7 @@
 # Hotel Area Reference
 
 ## Hotel 81 (Premier) Star
-- **Address:** 31 Lorong 18 Geylang, Singapore 398820
+- **Address:** 31 Lorong 18 Geylang, Singapore 398828
 - **Neighbourhood:** Geylang (Aljunied area)
 
 ## Nearby MRT Stations

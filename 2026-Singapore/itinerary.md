@@ -51,24 +51,29 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 3 — Dec 28 (Mon) — Universal Studios Singapore
+## Day 3 — Dec 28 (Mon) — Sentosa: Oceanarium · Harry Potter · USS · Wings of Time
 
-- [ ] 07:30–07:45 — Depart hotel
-- [ ] 08:00–09:00 — Breakfast: 126 Dim Sum
-- [ ] 09:00–10:00 — MRT to Sentosa (EW9 Aljunied → Outram Park → NE1 HarbourFront → Sentosa Express → Resorts World), ~57 min
-- [ ] 10:00–18:00 — Universal Studios Singapore (Minion Land, roller coasters, etc.)
-- [ ] 18:00–20:00 — Dinner at Ocean Restaurant (Michelin, beside the aquarium)
-- [ ] ~20:30 — Grab back to hotel (~16 min)
+- [ ] 07:45–08:00 — Depart hotel
+- [ ] 08:00–08:45 — Breakfast: 126 Dim Sum (366m, ~5 min walk from hotel)
+- [ ] 08:45–09:50 — MRT + Sentosa Express to Resorts World (EW9 Aljunied → Outram Park → NE1 HarbourFront → Sentosa Express), ~57 min
+- [ ] 10:00–12:30 — Singapore Oceanarium (24 Sentosa Gateway; opens 9am–9pm in Dec 2026, 22 zones, 40,000+ creatures)
+- [ ] 12:30–13:30 — Quick lunch at Resorts World Sentosa (food court / quick bite)
+- [ ] 13:30–15:15 — Harry Potter: Visions of Magic (WEAVE B1, ~5 min walk from Oceanarium; book a timeslot in advance)
+- [ ] 15:15–15:30 — Walk to Universal Studios Singapore (~12–15 min)
+- [ ] 15:30–18:30 — Universal Studios Singapore (highlights + evening atmosphere; ~3 hrs is tight — consider Express Pass)
+- [ ] 18:30–19:00 — Sentosa Express Resorts World → Beach Station + walk to Siloso Beach
+- [ ] 19:40–20:05 — Wings of Time at Siloso Beach (arrive ~30–45 min early for good seats)
+- [ ] ~20:15 — Grab back to hotel (~15 min)
+
+> Note: Four Sentosa attractions in one day is ambitious. If USS deserves more time (open until 9pm), consider skipping Harry Potter or catching it earlier/later at your own pace.
 
 ---
 
-## Day 4 — Dec 29 (Tue) — Sentosa: Oceanarium · Harry Potter · Dopamine Land
+## Day 4 — Dec 29 (Tue) — Free / rest day
 
-- [ ] 09:30–10:30 — Breakfast near hotel, then Grab to Sentosa (~16 min)
-- [ ] 11:00–14:00 — Singapore Oceanarium (22 zones, 40,000+ creatures)
-- [ ] 14:00–16:00 — Harry Potter: Visions of Magic
-- [ ] 16:00–17:00 — Dopamine Land (if still have energy)
-- [ ] ~18:00 — Grab back to hotel
+- [ ] Sleep in, rest at the hotel, laundry, pack
+- [ ] Flexible: breakfast or lunch around Geylang at your own pace
+- [ ] Optional: light walk around Geylang / nearby mall, early night before Day 5
 
 ---
 
