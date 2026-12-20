@@ -15,7 +15,7 @@ The live GitHub Pages site must reflect local changes at all times. The user acc
 
 - **Core tool:** `osm_tools.py` — Python CLI. Supports two providers:
   - `osm` (default): Nominatim (geocoding), OSRM (routing), Overpass (POIs). No API key needed.
-  - `geoapify`: Geoapify API. Requires the `GEOAPIFY_KEY` env var — **never hardcode the key in source**, this repo is public. Without it, `--provider geoapify` exits with a clear error; `--provider osm` keeps working.
+  - `geoapify`: Geoapify API. Free-tier key is stored as the default fallback in `osm_tools.py` (no billing attached — worst case if abused is the 3,000 req/day quota runs out). Set the `GEOAPIFY_KEY` env var to override it locally.
 - **Trip data:** `<year>-<city>/` folders with itinerary, hotel info, README
 - **Skill references:**
   - `osm-planner` — OpenCode skill for OSM APIs (Nominatim, OSRM, Overpass) and Leaflet map templates
