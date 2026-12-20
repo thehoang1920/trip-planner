@@ -34,7 +34,10 @@ OVERPASS = "https://overpass-api.de/api/interpreter"
 GEOAPIFY_V1 = "https://api.geoapify.com/v1"
 GEOAPIFY_V2 = "https://api.geoapify.com/v2"
 
-GEOAPIFY_KEY = os.environ.get("GEOAPIFY_KEY", "REDACTED_GEOAPIFY_KEY")
+# Never hardcode the key here — this repo is public. Set it in the environment:
+#   PowerShell:  $env:GEOAPIFY_KEY = "..."
+#   bash:        export GEOAPIFY_KEY="..."
+GEOAPIFY_KEY = os.environ.get("GEOAPIFY_KEY", "").strip()
 
 def _fetch(url, headers=None):
     req = urllib.request.Request(url, headers=headers or {"User-Agent": "osm-trip-planner/1.0"})
@@ -42,6 +45,11 @@ def _fetch(url, headers=None):
         return json.loads(r.read().decode())
 
 def _geoapify(path, params, base=GEOAPIFY_V1):
+    if not GEOAPIFY_KEY:
+        raise RuntimeError(
+            "GEOAPIFY_KEY is not set. Get a free key at https://myprojects.geoapify.com "
+            "and set the GEOAPIFY_KEY environment variable (or use --provider osm)."
+        )
     params["apiKey"] = GEOAPIFY_KEY
     qs = urllib.parse.urlencode(params)
     url = f"{base}/{path}?{qs}"
