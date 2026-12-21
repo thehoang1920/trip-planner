@@ -3,9 +3,9 @@
 > Hotel: Hotel 81 (Premier) Star — 31 Lorong 18 Geylang (Geylang area)
 
 > **Tickets & passes — ketnoi order #70898** (2 adults · total **7,995,684 VND** incl. 2.5% Mastercard surcharge + **400,000 VND refundable EZ-Link deposit**):
-> - **USS** — fixed **Mon 28/12** (13:05–19:45)
+> - **USS** — fixed **Mon 28/12** (order lists 13:05–19:45)
 > - **Singapore Oceanarium** — flexible date
-> - **Wings of Time 20:40** — flexible date (reserve the Dec 28, 20:40 timeslot in advance)
+> - **Wings of Time 19:40** — flexible date (reserve the Dec 28, 19:40 timeslot in advance)
 > - **Harry Potter: Visions of Magic** — Super Peak, flexible date (book timeslot at sentosa.com.sg/sentosareservation)
 > - **2× StarHub 5G 500GB/30-day physical SIM** — collect at Changi T1–T4
 > - **2× EZ-Link cards** — 200,000đ/card deposit refunded when cards returned; use for MRT/bus
@@ -77,43 +77,49 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 > **Monday breakfast fix:** 126 Dim Sum is **closed for breakfast on Mondays** (Mon hours: 00:00–05:30 and 11:00–24:00). Do **Old Airport Road Food Centre** instead — open from ~06:00, 1.3 km / 3–5 min by Grab. Ho Kee Pau (24h, next to Aljunied MRT) and Geylang East Market are fallbacks.
 
-- [ ] 07:15–07:25 — Grab to Old Airport Road Food Centre (1.3 km, ~3–5 min; walking 1.0 km/14 min)
-- [ ] 07:25–08:10 — Breakfast: Old Airport Road Food Centre (hawker classics, open early)
-- [ ] 08:10–08:30 — Grab to VivoCity L3 (9.7 km, ~13–18 min morning traffic)
-- [ ] 08:30–08:45 — Sentosa Express, VivoCity L3 Lobby L → Resorts World (S$4 with your ticket; wait 4–8 min + 4 min ride)
-- [ ] 08:45–08:55 — Walk Resorts World Station → Singapore Oceanarium (0.47 km, ~6 min)
-- [ ] 09:00–11:15 — Singapore Oceanarium (opens 9am in Dec 2026; 22 zones, 40,000+ creatures)
-- [ ] 11:15–11:25 — Walk to WEAVE B1 (0.32 km, ~4 min + bag check)
-- [ ] 11:30–12:20 — Harry Potter: Visions of Magic (WEAVE B1, Resorts World; Super Peak ticket — book the 11:30 timeslot; 45–60 min, no time limit inside)
-- [ ] 12:20–13:00 — Quick lunch at Resorts World Sentosa (food court / quick bite)
-- [ ] 13:00–13:05 — Walk WEAVE → USS globe/entrance (0.21 km, ~3 min + security)
-- [ ] 13:05–19:45 — Universal Studios Singapore (~6h40; dinner inside the park, sunset ~19:05 + evening lights/shows; peak day — consider Express Pass)
-- [ ] 19:45–19:55 — Walk out of USS to Resorts World Station (~0.2 km, ~5 min incl. park exit)
-- [ ] 19:55–20:07 — Sentosa Express Resorts World → Beach Station (wait 4–8 min + 4 min ride; free between island stations)
-- [ ] 20:07–20:25 — Funpass snack at Central Beach Bazaar (hotdog/chips + drink; kiosks open to 10pm)
-- [ ] 20:25–20:35 — Walk to Wings of Time seating (0.17 km, ~2 min + settle)
-- [ ] 20:40–21:00 — Wings of Time, 20:40 show
-- [ ] 21:00–21:10 — Walk to Beach Station (0.17 km, ~2 min + queue for Sentosa Express)
-- [ ] 21:10–21:35 — Sentosa Express Beach → VivoCity (free outbound; queue 10–20 min after show + ~8 min ride)
-- [ ] 21:35–21:42 — Walk VivoCity L3 → HarbourFront MRT (NE1/CC29, ~5–7 min inside mall)
-- [ ] 21:42–21:50 — MRT North East Line: HarbourFront NE1 → Outram Park NE3 (~6–8 min)
-- [ ] 21:50–22:15 — Transfer at Outram Park to East-West Line: EW16 → Aljunied EW9 (towards Pasir Ris, ~20–25 min)
-- [ ] 22:15–22:25 — Walk Aljunied MRT → hotel (~10 min, ~0.8 km)
-- [ ] ~22:25 — Arrive hotel by MRT (~S$2.20/pax with EZ-Link; last trains: HarbourFront NE ~23:55, Outram Park EW ~00:03, Aljunied ~00:20)
+- [ ] 07:45–07:55 — Grab to Old Airport Road Food Centre (1.3 km, ~3–5 min; walking 1.0 km/14 min)
+- [ ] 07:55–08:35 — Breakfast: Old Airport Road Food Centre (hawker classics, open early)
+- [ ] 08:35–08:55 — Grab to VivoCity L3 (9.7 km, ~13–18 min morning traffic)
+- [ ] 08:55–09:15 — Sentosa Express, VivoCity L3 Lobby L → Resorts World (S$4 with your ticket; wait 4–8 min + 4 min ride)
+- [ ] 09:15–09:40 — Buffer at Resorts World (photos at USS globe / explore WEAVE / restroom)
+- [ ] 09:40–09:50 — Walk Resorts World Station → Singapore Oceanarium (0.47 km, ~6 min)
+- [ ] 09:50–10:00 — Entry / security / bag check
+- [ ] 10:00–12:00 — Singapore Oceanarium (~2 hrs; 22 zones, 40,000+ creatures)
+- [ ] 12:00–12:10 — Walk to WEAVE B1 (0.32 km, ~4 min + bag check)
+- [ ] 12:10–12:30 — Buffer / quick bite (or go straight in if the 12:00 HP slot is confirmed)
+- [ ] 12:30–14:30 — Harry Potter: Visions of Magic (~2 hrs; WEAVE B1, Resorts World; Super Peak ticket — book the **12:30 timeslot**; no time limit inside)
+- [ ] 14:30–15:00 — Late lunch at Resorts World Sentosa (food court / quick bite)
+- [ ] 15:00–15:05 — Walk WEAVE → USS globe/entrance (0.21 km, ~3 min + security)
+- [ ] 15:05–18:35 — Universal Studios Singapore (~3h30; peak day — consider Express Pass; grab a quick bite inside before leaving if still hungry)
+- [ ] 18:35–18:45 — Walk out of USS to Resorts World Station (~0.2 km, ~5 min incl. park exit)
+- [ ] 18:45–19:00 — Sentosa Express Resorts World → Beach Station (wait 4–8 min + 4 min ride; free between island stations)
+- [ ] 19:00–19:10 — Walk to Wings of Time entrance (0.17 km, ~2 min + queue; gates open 19:25)
+- [ ] 19:10–19:25 — Buffer / settle / restroom before gates open
+- [ ] 19:40–20:00 — Wings of Time, 19:40 show
+- [ ] 20:00–20:20 — Funpass snack at Central Beach Bazaar (hotdog/chips + drink; kiosks open to 10pm)
+- [ ] 20:20–20:25 — Walk to Beach Station (0.17 km, ~2 min)
+- [ ] 20:25–20:50 — Sentosa Express Beach → VivoCity (free outbound; queue 10–20 min after show + ~8 min ride)
+- [ ] 20:50–20:57 — Walk VivoCity L3 → HarbourFront MRT (NE1/CC29, ~5–7 min inside mall)
+- [ ] 20:57–21:05 — MRT North East Line: HarbourFront NE1 → Outram Park NE3 (~6–8 min)
+- [ ] 21:05–21:30 — Transfer at Outram Park to East-West Line: EW16 → Aljunied EW9 (towards Pasir Ris, ~20–25 min)
+- [ ] 21:30–21:40 — Walk Aljunied MRT → hotel (~10 min, ~0.8 km)
+- [ ] ~21:40 — Arrive hotel by MRT (~S$2.20/pax with EZ-Link; last trains: HarbourFront NE ~23:55, Outram Park EW ~00:03, Aljunied ~00:20)
 
-> **Return by MRT after Wings of Time:** Sentosa Express outbound to VivoCity is free and runs until midnight (last train from Beach ~00:00). After the 20:40 show (ends 21:00) you reach the hotel around 22:25 — plenty of buffer before the last trains. If the Beach Station queue is very long, walk to Imbiah or Resorts World station and board there. Fallback: public bus 123 from Beach Station Bus Terminal toward Bukit Merah (last bus ~23:45) to HarbourFront/Mt Faber, then MRT; or Grab from VivoCity (~S$20–26, no Sentosa surcharges once off the island).
-
-> **USS evening vs Wings of Time:** they are different shows. Wings of Time is Sentosa's nightly ticketed outdoor water/light/fireworks show at Siloso Beach (19:40 & 20:40, ~20 min, separate ticket from S$22). USS's evening entertainment is inside the park (A Universal Christmas until 3 Jan — The Universal Jingle Jam, Universal Star Power Parade, festive lights; plus BTS THE CITY ARIRANG Lightscape projection on Revenge of the Mummy nightly from 19:30). USS fireworks (BTS THE CITY ARIRANG Fireworks / Universal Fireworks Spectacular) run only on select nights — 4, 5, 11, 12 Dec and 16–26 Dec (except 21 Dec, Night Out ticket only) and 1–2 Jan; **no fireworks at USS 27–31 Dec, so none on Dec 28**. This plan keeps you in USS until ~19:45, then catches the 20:40 Wings of Time, so you get USS evening shows + Sentosa's fireworks show.
+> **Return by MRT after Wings of Time:** Sentosa Express outbound to VivoCity is free and runs until midnight (last train from Beach ~00:00). After the 19:40 show (ends 20:00) you reach the hotel around 21:40 — plenty of buffer before the last trains. If the Beach Station queue is very long, walk to Imbiah or Resorts World station and board there. Fallback: public bus 123 from Beach Station Bus Terminal toward Bukit Merah (last bus ~23:45) to HarbourFront/Mt Faber, then MRT; or Grab from VivoCity (~S$20–26, no Sentosa surcharges once off the island).
 >
-> **Wings of Time reservation (do before trip):** from 1 Oct 2026, dated/slot tickets require a confirmed reservation for date + showtime — reserve **Mon 28 Dec, 20:40** via the reservation link on the Sentosa/Mount Faber ticket page (gates open 20:25, free seating first-come). If running late, skip the Funpass snack and go straight to the gate; food/drink is not allowed inside the show.
+> **USS entry time check:** the ketnoi order lists USS as 13:05–19:45; this revised plan enters USS around 15:05. USS dated one-day tickets normally allow entry any time on the chosen date, but if 13:05 is a fixed entry slot, message ketnoi/USS to confirm or change it before the trip.
 >
-> **Sentosa Express:** "Waterfront" is the old name — the station is now **Resorts World**. VivoCity L3 Lobby L (HarbourFront MRT Exit E) → Resorts World → Imbiah → Beach. Runs 7am–midnight, every 4–8 min, full line ~8 min. S$4 entry from VivoCity; free between island stations and free return. Peak queues can add 10–20 min — the 08:30 ride is before the worst of it.
+> **USS evening vs Wings of Time:** they are different shows. Wings of Time is Sentosa's nightly ticketed outdoor water/light/fireworks show at Siloso Beach (19:40 & 20:40, ~20 min, separate ticket from S$22). USS's evening entertainment is inside the park (A Universal Christmas until 3 Jan — The Universal Jingle Jam, Universal Star Power Parade, festive lights; plus BTS THE CITY ARIRANG Lightscape projection on Revenge of the Mummy nightly from 19:30). USS fireworks (BTS THE CITY ARIRANG Fireworks / Universal Fireworks Spectacular) run only on select nights — 4, 5, 11, 12 Dec and 16–26 Dec (except 21 Dec, Night Out ticket only) and 1–2 Jan; **no fireworks at USS 27–31 Dec, so none on Dec 28**. This plan leaves USS at ~18:35 to catch the 19:40 Wings of Time.
 >
-> **Harry Potter (booked):** Super Peak ticket ×2 purchased (flexible date). Book the 11:30 timeslot at sentosa.com.sg/sentosareservation. It fits right after Oceanarium (same RWS/WEAVE complex). If you prefer 2+ hrs at Oceanarium, swap HP to Day 4 (free day) — the ticket is flexible-date.
+> **Wings of Time reservation (do before trip):** from 1 Oct 2026, dated/slot tickets require a confirmed reservation for date + showtime — reserve **Mon 28 Dec, 19:40** via the reservation link on the Sentosa/Mount Faber ticket page (gates open 19:25, free seating first-come). Food/drink is not allowed inside the show — have the Funpass snack after the show (20:00–20:20).
 >
-> **Grab vs MRT:** Aljunied → Outram Park → HarbourFront is ~25–30 min in-system plus 7 min walk to VivoCity — roughly 45 min door-to-door. Grab straight to VivoCity is 13–18 min and worth it on this tight morning. RWS taxi surcharge is S$3 at all times; Sentosa gantry fee is S$2 after 5:01pm (S$6 during 7–11:29am and 1:31–5pm).
+> **Sentosa Express:** "Waterfront" is the old name — the station is now **Resorts World**. VivoCity L3 Lobby L (HarbourFront MRT Exit E) → Resorts World → Imbiah → Beach. Runs 7am–midnight, every 4–8 min, full line ~8 min. S$4 entry from VivoCity; free between island stations and free return. Peak queues can add 10–20 min — the 08:55 ride is before the worst of it.
 >
-> **Alternative (USS rope drop):** if you'd rather hit USS at opening for shorter queues, do USS 10:00–16:30 → Oceanarium 16:45–19:00 → dinner at RWS → 20:40 Wings of Time. You trade USS evening lights for lighter queues.
+> **Harry Potter (booked):** Super Peak ticket ×2 purchased (flexible date). Book the **12:30 timeslot** at sentosa.com.sg/sentosareservation for Mon 28 Dec (HP hours 11am–10pm, last entry 8pm; half-hour slots). It fits right after Oceanarium (~2 hrs) with a 20-min buffer for the walk + bag check. If you prefer to start HP at 12:00, book the 12:00 slot instead and go straight from Oceanarium.
+>
+> **Grab vs MRT:** Aljunied → Outram Park → HarbourFront is ~25–30 min in-system plus 7 min walk to VivoCity — roughly 45 min door-to-door. Grab straight to VivoCity is 13–18 min and worth it on this morning. RWS taxi surcharge is S$3 at all times; Sentosa gantry fee is S$2 after 5:01pm (S$6 during 7–11:29am and 1:31–5pm).
+>
+> **Alternative (USS rope drop):** if you'd rather hit USS at opening for shorter queues, do USS 10:00–15:00 → Oceanarium 15:15–17:15 → Harry Potter 17:30–19:15 → 19:40 Wings of Time. You trade USS evening lights for lighter queues, but the fixed HP/Oceanarium times above are the preferred plan.
 
 ---
 
