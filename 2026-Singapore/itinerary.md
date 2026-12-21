@@ -2,6 +2,20 @@
 
 > Hotel: Hotel 81 (Premier) Star — 31 Lorong 18 Geylang (Geylang area)
 
+> **Tickets & passes — ketnoi order #70898** (2 adults · total **7,995,684 VND** incl. 2.5% Mastercard surcharge + **400,000 VND refundable EZ-Link deposit**):
+> - **USS** — fixed **Mon 28/12** (13:15–19:45)
+> - **Singapore Oceanarium** — flexible date
+> - **Wings of Time 20:40** — flexible date
+> - **Harry Potter: Visions of Magic** — Super Peak, flexible date (book timeslot at sentosa.com.sg/sentosareservation)
+> - **2× StarHub 5G 500GB/30-day physical SIM** — collect at Changi T1–T4
+> - **2× EZ-Link cards** — 200,000đ/card deposit refunded when cards returned; use for MRT/bus
+> - **2× Funpass 5 tokens** — hotdog/chips + drink @ Central Beach Bazaar
+> - **2× Sentosa Express** — VivoCity → Sentosa
+> - **2× 4D AdventureLand** — redeem at Sentosa 4D AdventureLand
+> - **1× Singapore Shiok! guide book** — collect in Vietnam
+>
+> *Note: the final PDF still shows “Chưa thanh toán” (unpaid) — keep your bank receipt and ask ketnoi to confirm/update; e-ticket arrives within 24h after payment.*
+
 ---
 
 ## Day 1 — Dec 26 (Sat) — Arrival
@@ -24,7 +38,7 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 | Free Movie Theatre | T2/T3 transit (24h, latest films) | pick one | Free |
 
 - [ ] 15:20 — Arrive Changi Airport (T2/T3)
-- [ ] 15:20–16:00 — Buy SIM (Singtel/hola!), top up EZ-Link, change money at the airport
+- [ ] 15:20–16:00 — Collect StarHub 5G SIM (ketnoi order #70898 @ Changi T1–T4), top up EZ-Link (already received in VN; cash top-up only if balance < S$3), change money at the airport
 - [ ] 16:00 — Explore Jewel: Rain Vortex + Forest Valley; optional Butterfly Garden (T3) or Canopy Park (Jewel L5)
 - [ ] ~17:00 — Grab to Hotel 81 Star, check in
 - [ ] Evening — explore Geylang food scene
@@ -55,18 +69,20 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 - [ ] 07:45–08:00 — Depart hotel
 - [ ] 08:00–08:45 — Breakfast: 126 Dim Sum (366m, ~5 min walk from hotel)
-- [ ] 08:45–09:50 — MRT + Sentosa Express to Resorts World (EW9 Aljunied → Outram Park → NE1 HarbourFront → Sentosa Express), ~57 min
-- [ ] 10:00–12:15 — Singapore Oceanarium (24 Sentosa Gateway; 9am–9pm in Dec 2026, 22 zones, 40,000+ creatures)
+- [ ] 08:45–09:50 — MRT + Sentosa Express to Resorts World (EW9 Aljunied → Outram Park → NE1 HarbourFront → Sentosa Express, free ticket), ~57 min
+- [ ] 10:00–11:30 — Singapore Oceanarium (24 Sentosa Gateway; 9am–9pm in Dec 2026, 22 zones, 40,000+ creatures)
+- [ ] 11:30–12:15 — Harry Potter: Visions of Magic (WEAVE B1, Resorts World Sentosa; Super Peak ticket — book timeslot)
 - [ ] 12:15–13:00 — Quick lunch at Resorts World Sentosa (food court / quick bite)
 - [ ] 13:00–13:15 — Walk to Universal Studios Singapore (~12–15 min)
 - [ ] 13:15–19:45 — Universal Studios Singapore (~6.5 hrs; dinner inside the park, sunset ~19:05 + evening lights/shows; peak day — consider Express Pass)
 - [ ] 19:45–20:05 — Sentosa Express Waterfront → Beach Station + walk to Siloso Beach
-- [ ] 20:40–21:00 — Wings of Time, 20:40 show (arrive ~20:05 for good seats)
+- [ ] 20:05–20:25 — Funpass snack at Central Beach Bazaar (free hotdog/chips + drink)
+- [ ] 20:40–21:00 — Wings of Time, 20:40 show (snack 20:05–20:25, then seats ~20:25)
 - [ ] ~21:15 — Grab back to hotel (~15 min)
 
 > **USS evening vs Wings of Time:** they are different shows. Wings of Time is Sentosa's nightly outdoor water/light/fireworks show at Siloso Beach (19:40 & 20:40, ~20 min, separate ticket from S$22). USS's evening entertainment is inside the park (A Universal Christmas until 3 Jan — The Universal Jingle Jam, Universal Star Power Parade, festive lights). USS's "Universal Fireworks Spectacular" runs only on select nights (16–25 Dec except 21 Dec, and 1–2 Jan) — **no USS fireworks on Dec 28**. This plan keeps you in USS until ~19:45, then catches the 20:40 Wings of Time, so you get both.
 >
-> **Harry Potter:** deliberately left out of the fixed plan — peak-period timeslots sell out fast. Treat it as optional only if you already have a ticket; the natural swap is to shorten Oceanarium or USS time.
+> **Harry Potter (booked):** Super Peak ticket ×2 purchased (flexible date). Book a timeslot at sentosa.com.sg/sentosareservation. It fits at 11:30–12:15 right after Oceanarium (same RWS/WEAVE complex); this shortens Oceanarium to 1.5 hrs. If you prefer the full 2+ hrs at Oceanarium, swap HP to Day 4 (free day) — the ticket is flexible-date.
 >
 > **Alternative (USS rope drop):** if you'd rather hit USS at opening for shorter queues, do USS 10:00–16:30 → Oceanarium 16:45–19:00 → dinner at RWS → 20:40 Wings of Time. You trade USS evening lights for lighter queues.
 
@@ -77,6 +93,7 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] Sleep in, rest at the hotel, laundry, pack
 - [ ] Flexible: breakfast or lunch around Geylang at your own pace
 - [ ] Optional: light walk around Geylang / nearby mall, early night before Day 5
+- [ ] Optional: use the free 4D AdventureLand ticket (Imbiah, Sentosa) — walk via Sentosa Boardwalk from VivoCity if not using Sentosa Express; otherwise keep it a rest day
 
 ---
 
