@@ -15,7 +15,7 @@
 |------|-----|------|-------|
 | Dec 26 (Sat) | Day 1 | Arrival · Changi / Jewel | Arrive 15:20, explore Jewel, Grab to hotel 20–25 min (~17:30), Geylang food |
 | Dec 27 (Sun) | Day 2 | Gardens by the Bay · Christmas Wonderland · Spectra | 126 Dim Sum 09:00 (0.56 km/8 min walk), Grab to GBTB 15–20 min, Disney Garden of Wonder, Garden Rhapsody 19:45, Spectra 21:00 |
-| Dec 28 (Mon) | Day 3 | Sentosa — Oceanarium · Harry Potter · USS · Wings of Time | Old Airport Road breakfast 07:55 (126 Dim Sum closed Mon breakfast), Oceanarium 10:00–11:50 (~2 hrs), Harry Potter 12:00–14:00 (~2 hrs; book 12:00 slot), USS 14:10–18:35 (~4h25), Wings of Time 19:40–20:00, Funpass snack 20:00–20:20, then Sentosa Express + MRT home (~21:40); no USS fireworks on Dec 28 |
+| Dec 28 (Mon) | Day 3 | Sentosa — Oceanarium · Harry Potter · USS · Wings of Time | Breakfast near hotel 08:15–08:55 (Ho Kee Pau 24h by Aljunied MRT; 126 Dim Sum closed Mon breakfast), depart 09:00, Oceanarium 10:00–11:50 (~2 hrs), Harry Potter 12:00–14:00 (~2 hrs; book 12:00 slot), USS 14:10–18:35 (~4h25), Wings of Time 19:40–20:00, Funpass snack 20:00–20:20, then Sentosa Express + MRT home (~21:40); no USS fireworks on Dec 28 |
 | Dec 29 (Tue) | Day 4 | Free / rest day | Sleep in, relax at hotel, flexible Geylang food / shopping |
 | Dec 30 (Wed) | Day 5 | Haji Lane · Merlion · National Gallery · Frog Porridge | Last full day (PORTALS closed — replaced by National Gallery Singapore) |
 | Dec 31 (Thu) | Day 6 | Departure | Chin Mee Chin breakfast (4.1 km/10–15 min Grab), checkout ~10:30, Changi T3 20–25 min, flight 13:50 |
