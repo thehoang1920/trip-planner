@@ -16,8 +16,8 @@
 
 - Lor 9 Geylang Frog Porridge (0.6 km, ~8 min walk)
 - 126 Dim Sum Wen Dao Shi (0.56 km, ~8 min walk; **Mon closed for breakfast** — opens 11am; Sat–Sun 24h)
-- Old Airport Road Food Centre (1.3 km, ~4 min Grab; open ~6am–10:30pm — good breakfast, but doesn't fit Day 3's 09:00 departure; eat near the hotel instead)
-- Ho Kee Pau (24h, next to Aljunied MRT — quick breakfast before Day 3's 09:00 departure)
+- Old Airport Road Food Centre (1.3 km, ~4 min Grab; open ~6am–10:30pm — good breakfast, but doesn't fit Day 3's 08:20 MRT departure; eat near the hotel instead)
+- Ho Kee Pau (24h, next to Aljunied MRT — quick breakfast before Day 3's 08:20 MRT departure)
 - Geylang Serai Market (Malay food centre)
 - Sin Huat Eating House (famous crab bee hoon)
 - Durian stalls along Geylang Road (seasonal)
@@ -36,7 +36,7 @@
 | Changi Airport T3 | Grab ~16.8 km | ~20–25 min |
 | Changi Airport T3 | MRT Aljunied → Tanah Merah → CG | ~45–50 min with luggage |
 | Sentosa / Resorts World | Grab ~11–12 km | ~15–20 min (+ S$3 RWS surcharge; gantry S$2 after 5:01pm) |
-| Sentosa / Resorts World | Aljunied → Outram Park → HarbourFront → Sentosa Express | ~45 min door-to-door |
+| Sentosa / Resorts World | Aljunied → Outram Park → HarbourFront → Sentosa Express | ~50–60 min door-to-door (~60–65 min to Oceanarium) |
 
 > **Sentosa Express:** VivoCity L3 Lobby L (HarbourFront MRT Exit E) → Resorts World → Imbiah → Beach. 7am–midnight, every 4–8 min, full line ~8 min. "Waterfront" is the old name for Resorts World station. S$4 from VivoCity; free between island stations and free return.
 >
