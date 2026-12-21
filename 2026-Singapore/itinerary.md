@@ -93,8 +93,15 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] 20:07–20:25 — Funpass snack at Central Beach Bazaar (hotdog/chips + drink; kiosks open to 10pm)
 - [ ] 20:25–20:35 — Walk to Wings of Time seating (0.17 km, ~2 min + settle)
 - [ ] 20:40–21:00 — Wings of Time, 20:40 show
-- [ ] 21:00–21:20 — Walk to Beach Station taxi stand / Grab pickup (queue after show)
-- [ ] 21:20–21:40 — Grab back to hotel (12.4 km, ~17 min + S$3 RWS surcharge if picking up at RWS; Sentosa gantry S$2 after 5:01pm)
+- [ ] 21:00–21:10 — Walk to Beach Station (0.17 km, ~2 min + queue for Sentosa Express)
+- [ ] 21:10–21:35 — Sentosa Express Beach → VivoCity (free outbound; queue 10–20 min after show + ~8 min ride)
+- [ ] 21:35–21:42 — Walk VivoCity L3 → HarbourFront MRT (NE1/CC29, ~5–7 min inside mall)
+- [ ] 21:42–21:50 — MRT North East Line: HarbourFront NE1 → Outram Park NE3 (~6–8 min)
+- [ ] 21:50–22:15 — Transfer at Outram Park to East-West Line: EW16 → Aljunied EW9 (towards Pasir Ris, ~20–25 min)
+- [ ] 22:15–22:25 — Walk Aljunied MRT → hotel (~10 min, ~0.8 km)
+- [ ] ~22:25 — Arrive hotel by MRT (~S$2.20/pax with EZ-Link; last trains: HarbourFront NE ~23:55, Outram Park EW ~00:03, Aljunied ~00:20)
+
+> **Return by MRT after Wings of Time:** Sentosa Express outbound to VivoCity is free and runs until midnight (last train from Beach ~00:00). After the 20:40 show (ends 21:00) you reach the hotel around 22:25 — plenty of buffer before the last trains. If the Beach Station queue is very long, walk to Imbiah or Resorts World station and board there. Fallback: public bus 123 from Beach Station Bus Terminal toward Bukit Merah (last bus ~23:45) to HarbourFront/Mt Faber, then MRT; or Grab from VivoCity (~S$20–26, no Sentosa surcharges once off the island).
 
 > **USS evening vs Wings of Time:** they are different shows. Wings of Time is Sentosa's nightly ticketed outdoor water/light/fireworks show at Siloso Beach (19:40 & 20:40, ~20 min, separate ticket from S$22). USS's evening entertainment is inside the park (A Universal Christmas until 3 Jan — The Universal Jingle Jam, Universal Star Power Parade, festive lights; plus BTS THE CITY ARIRANG Lightscape projection on Revenge of the Mummy nightly from 19:30). USS fireworks (BTS THE CITY ARIRANG Fireworks / Universal Fireworks Spectacular) run only on select nights — 4, 5, 11, 12 Dec and 16–26 Dec (except 21 Dec, Night Out ticket only) and 1–2 Jan; **no fireworks at USS 27–31 Dec, so none on Dec 28**. This plan keeps you in USS until ~19:45, then catches the 20:40 Wings of Time, so you get USS evening shows + Sentosa's fireworks show.
 >

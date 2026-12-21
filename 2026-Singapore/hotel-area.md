@@ -39,4 +39,4 @@
 
 > **Sentosa Express:** VivoCity L3 Lobby L (HarbourFront MRT Exit E) → Resorts World → Imbiah → Beach. 7am–midnight, every 4–8 min, full line ~8 min. "Waterfront" is the old name for Resorts World station. S$4 from VivoCity; free between island stations and free return.
 >
-> **Grab on Sentosa:** Resorts World pickup has a S$3 surcharge at all times; Sentosa gantry fee is S$2 after 5:01pm (S$6 during 7–11:29am and 1:31–5pm). After Wings of Time (21:00) expect 10–20 min queue — option: Sentosa Express Beach → VivoCity (free) then Grab.
+> **Grab on Sentosa:** Resorts World pickup has a S$3 surcharge at all times; Sentosa gantry fee is S$2 after 5:01pm (S$6 during 7–11:29am and 1:31–5pm). After Wings of Time (ends 21:00), the plan goes home by **Sentosa Express Beach → VivoCity (free, last train ~00:00) + MRT HarbourFront → Outram Park → Aljunied** (~22:25 at hotel; last trains HarbourFront NE ~23:55, Outram Park EW ~00:03, Aljunied ~00:20). Expect a 10–20 min Sentosa Express queue after the show; if it is very long, walk to Imbiah/Resorts World station, or take bus 123 from Beach Station Bus Terminal (last bus ~23:45) to HarbourFront/Mt Faber then MRT.
