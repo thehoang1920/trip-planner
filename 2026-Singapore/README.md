@@ -26,7 +26,7 @@
 |---|---|---|
 | USS | **Fixed Mon 28/12** | 13:05–19:45 |
 | Singapore Oceanarium | Flexible | 09:00–11:15 on Day 3 (opens 9am) |
-| Wings of Time 20:40 | Flexible | 20:40 show |
+| Wings of Time 20:40 | Flexible | 20:40 show — reserve Dec 28, 20:40 timeslot before trip |
 | Harry Potter: Visions of Magic — Super Peak | Flexible | Book timeslot at sentosa.com.sg/sentosareservation; Day 3 11:30–12:20 |
 | StarHub 5G 500GB/30-day SIM ×2 | — | Free; collect at Changi T1–T4 |
 | EZ-Link cards ×2 | — | Deposit 200,000đ/card (refunded when cards returned); use for MRT/bus |

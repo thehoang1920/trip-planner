@@ -5,7 +5,7 @@
 > **Tickets & passes — ketnoi order #70898** (2 adults · total **7,995,684 VND** incl. 2.5% Mastercard surcharge + **400,000 VND refundable EZ-Link deposit**):
 > - **USS** — fixed **Mon 28/12** (13:05–19:45)
 > - **Singapore Oceanarium** — flexible date
-> - **Wings of Time 20:40** — flexible date
+> - **Wings of Time 20:40** — flexible date (reserve the Dec 28, 20:40 timeslot in advance)
 > - **Harry Potter: Visions of Magic** — Super Peak, flexible date (book timeslot at sentosa.com.sg/sentosareservation)
 > - **2× StarHub 5G 500GB/30-day physical SIM** — collect at Changi T1–T4
 > - **2× EZ-Link cards** — 200,000đ/card deposit refunded when cards returned; use for MRT/bus
@@ -96,7 +96,9 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] 21:00–21:20 — Walk to Beach Station taxi stand / Grab pickup (queue after show)
 - [ ] 21:20–21:40 — Grab back to hotel (12.4 km, ~17 min + S$3 RWS surcharge if picking up at RWS; Sentosa gantry S$2 after 5:01pm)
 
-> **USS evening vs Wings of Time:** they are different shows. Wings of Time is Sentosa's nightly outdoor water/light/fireworks show at Siloso Beach (19:40 & 20:40, ~20 min, separate ticket from S$22). USS's evening entertainment is inside the park (A Universal Christmas until 3 Jan — The Universal Jingle Jam, Universal Star Power Parade, festive lights). USS's "Universal Fireworks Spectacular" runs only on select nights (16–25 Dec except 21 Dec, and 1–2 Jan) — **no USS fireworks on Dec 28**. This plan keeps you in USS until ~19:45, then catches the 20:40 Wings of Time, so you get both.
+> **USS evening vs Wings of Time:** they are different shows. Wings of Time is Sentosa's nightly ticketed outdoor water/light/fireworks show at Siloso Beach (19:40 & 20:40, ~20 min, separate ticket from S$22). USS's evening entertainment is inside the park (A Universal Christmas until 3 Jan — The Universal Jingle Jam, Universal Star Power Parade, festive lights; plus BTS THE CITY ARIRANG Lightscape projection on Revenge of the Mummy nightly from 19:30). USS fireworks (BTS THE CITY ARIRANG Fireworks / Universal Fireworks Spectacular) run only on select nights — 4, 5, 11, 12 Dec and 16–26 Dec (except 21 Dec, Night Out ticket only) and 1–2 Jan; **no fireworks at USS 27–31 Dec, so none on Dec 28**. This plan keeps you in USS until ~19:45, then catches the 20:40 Wings of Time, so you get USS evening shows + Sentosa's fireworks show.
+>
+> **Wings of Time reservation (do before trip):** from 1 Oct 2026, dated/slot tickets require a confirmed reservation for date + showtime — reserve **Mon 28 Dec, 20:40** via the reservation link on the Sentosa/Mount Faber ticket page (gates open 20:25, free seating first-come). If running late, skip the Funpass snack and go straight to the gate; food/drink is not allowed inside the show.
 >
 > **Sentosa Express:** "Waterfront" is the old name — the station is now **Resorts World**. VivoCity L3 Lobby L (HarbourFront MRT Exit E) → Resorts World → Imbiah → Beach. Runs 7am–midnight, every 4–8 min, full line ~8 min. S$4 entry from VivoCity; free between island stations and free return. Peak queues can add 10–20 min — the 08:30 ride is before the worst of it.
 >
