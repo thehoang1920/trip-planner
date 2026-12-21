@@ -25,4 +25,5 @@
 - [Interactive Trip Planner (visual map)](plan-overview.html)
 - [Itinerary](itinerary.md)
 - [Hotel Area Reference](hotel-area.md)
+- [Ticket & SIM Price Research (incl. confirmed ketnoi order #70898)](ticket-pricing-research.html)
 - [OSM CLI Tools](../osm_tools.py)
