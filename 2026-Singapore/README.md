@@ -15,7 +15,7 @@
 |------|-----|------|-------|
 | Dec 26 (Sat) | Day 1 | Arrival · Changi / Jewel | Arrive 15:20, explore Jewel, Grab to hotel 20–25 min (~17:30), Geylang food |
 | Dec 27 (Sun) | Day 2 | Gardens by the Bay · Christmas Wonderland · Spectra | 126 Dim Sum 09:00 (0.56 km/8 min walk), Grab to GBTB 15–20 min, Disney Garden of Wonder, Garden Rhapsody 19:45, Spectra 21:00 |
-| Dec 28 (Mon) | Day 3 | Sentosa — Oceanarium · Harry Potter · USS · Wings of Time | Old Airport Road breakfast 07:55 (126 Dim Sum closed Mon breakfast), Oceanarium 10:00–12:00 (~2 hrs), Harry Potter 12:30–14:30 (~2 hrs; book 12:30 slot), lunch 14:30–15:00, USS 15:05–18:35, Wings of Time 19:40–20:00, Funpass snack 20:00–20:20, then Sentosa Express + MRT home (~21:40); no USS fireworks on Dec 28 |
+| Dec 28 (Mon) | Day 3 | Sentosa — Oceanarium · Harry Potter · USS · Wings of Time | Old Airport Road breakfast 07:55 (126 Dim Sum closed Mon breakfast), Oceanarium 10:00–11:50 (~2 hrs), Harry Potter 12:00–14:00 (~2 hrs; book 12:00 slot), USS 14:10–18:35 (~4h25), Wings of Time 19:40–20:00, Funpass snack 20:00–20:20, then Sentosa Express + MRT home (~21:40); no USS fireworks on Dec 28 |
 | Dec 29 (Tue) | Day 4 | Free / rest day | Sleep in, relax at hotel, flexible Geylang food / shopping |
 | Dec 30 (Wed) | Day 5 | Haji Lane · Merlion · National Gallery · Frog Porridge | Last full day (PORTALS closed — replaced by National Gallery Singapore) |
 | Dec 31 (Thu) | Day 6 | Departure | Chin Mee Chin breakfast (4.1 km/10–15 min Grab), checkout ~10:30, Changi T3 20–25 min, flight 13:50 |
@@ -24,10 +24,10 @@
 
 | Item | Date | Notes |
 |---|---|---|
-| USS | **Fixed Mon 28/12** | Order lists 13:05–19:45; revised plan enters ~15:05 (confirm entry time flexibility with ketnoi if needed) |
-| Singapore Oceanarium | Flexible | 10:00–12:00 (~2 hrs) on Day 3 (opens 9am) |
+| USS | **Fixed Mon 28/12** | Order lists 13:05–19:45; revised plan enters ~14:10 (confirm entry time flexibility with ketnoi if needed) |
+| Singapore Oceanarium | Flexible | 10:00–11:50 (~2 hrs) on Day 3 (opens 9am) |
 | Wings of Time 19:40 | Flexible | 19:40 show — reserve Dec 28, 19:40 timeslot before trip |
-| Harry Potter: Visions of Magic — Super Peak | Flexible | Book 12:30 timeslot at sentosa.com.sg/sentosareservation; Day 3 12:30–14:30 (~2 hrs) |
+| Harry Potter: Visions of Magic — Super Peak | Flexible | Book 12:00 timeslot at sentosa.com.sg/sentosareservation; Day 3 12:00–14:00 (~2 hrs) |
 | StarHub 5G 500GB/30-day SIM ×2 | — | Free; collect at Changi T1–T4 |
 | EZ-Link cards ×2 | — | Deposit 200,000đ/card (refunded when cards returned); use for MRT/bus |
 | Funpass 5 tokens ×2 | — | Hotdog/chips + drink @ Central Beach Bazaar |
