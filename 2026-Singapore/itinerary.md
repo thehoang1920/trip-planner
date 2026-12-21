@@ -3,7 +3,7 @@
 > Hotel: Hotel 81 (Premier) Star — 31 Lorong 18 Geylang (Geylang area)
 
 > **Tickets & passes — ketnoi order #70898** (2 adults · total **7,995,684 VND** incl. 2.5% Mastercard surcharge + **400,000 VND refundable EZ-Link deposit**):
-> - **USS** — fixed **Mon 28/12** (13:15–19:45)
+> - **USS** — fixed **Mon 28/12** (13:05–19:45)
 > - **Singapore Oceanarium** — flexible date
 > - **Wings of Time 20:40** — flexible date
 > - **Harry Potter: Visions of Magic** — Super Peak, flexible date (book timeslot at sentosa.com.sg/sentosareservation)
@@ -16,6 +16,8 @@
 >
 > *Payment: ✅ paid (confirmed). The PDF still displays “Chưa thanh toán” — keep your bank receipt; e-ticket arrives within 24h after payment.*
 
+> **Travel-time basis:** walking times from OSRM foot routing; car times from OSRM car routing + typical traffic; MRT/monorail times include waiting. Realistic door-to-door, not straight-line.
+
 ---
 
 ## Day 1 — Dec 26 (Sat) — Arrival
@@ -24,7 +26,7 @@
 
 ### Airport exploration
 
-Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs to **Jewel Changi** (connected via link bridge, 5 min walk).
+Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs to **Jewel Changi** (connected via link bridge, 5–10 min walk). Jewel is landside — keep bags with you or use early check-in.
 
 | Activity | Where | Time | Cost |
 |----------|-------|------|------|
@@ -39,27 +41,33 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 - [ ] 15:20 — Arrive Changi Airport (T2/T3)
 - [ ] 15:20–16:00 — Collect StarHub 5G SIM (ketnoi order #70898 @ Changi T1–T4), top up EZ-Link (already received in VN; cash top-up only if balance < S$3), change money at the airport
-- [ ] 16:00 — Explore Jewel: Rain Vortex + Forest Valley; optional Butterfly Garden (T3) or Canopy Park (Jewel L5)
-- [ ] ~17:00 — Grab to Hotel 81 Star, check in
-- [ ] Evening — explore Geylang food scene
+- [ ] 16:00–17:00 — Explore Jewel: Rain Vortex + Forest Valley (walk 5–10 min from T2/T3); optional Butterfly Garden (T3) or Canopy Park (Jewel L5)
+- [ ] 17:00–17:25 — Grab to Hotel 81 Star (16.8 km, ~20–25 min), check in ~17:30
+- [ ] Evening — explore Geylang food scene (walking distance)
+
+> **Grab note:** Changi → Geylang is ~16.8 km, not 10 km. Off-peak 20 min, evening peak 25–30 min. MRT alternative: T3 → Tanah Merah → EW to Aljunied, ~45 min with luggage.
 
 ---
 
 ## Day 2 — Dec 27 (Sun) — Gardens by the Bay · Christmas Wonderland · Spectra
 
 - [ ] 08:30–08:45 — Depart hotel
-- [ ] 09:00–10:00 — Breakfast: 126 Dim Sum (366m from hotel, ~5 min walk)
-- [ ] 10:00–10:30 — Grab to Gardens by the Bay
-- [ ] 10:30–14:00 — Gardens by the Bay
+- [ ] 08:45–08:55 — Walk to 126 Dim Sum (0.56 km, ~8 min)
+- [ ] 09:00–10:00 — Breakfast: 126 Dim Sum (open 24h Sat–Sun)
+- [ ] 10:00–10:20 — Grab to Gardens by the Bay (~5.5 km, ~15–20 min)
+- [ ] 10:20–14:00 — Gardens by the Bay
   - [ ] 10:30–13:00 — Cloud Forest + Flower Dome
   - [ ] 13:00–14:00 — Disney Garden of Wonder (Floral Fantasy)
-- [ ] 14:00–17:00 — Back to hotel for a midday rest
+- [ ] 14:00–14:20 — Grab back to hotel for a midday rest (~15–20 min)
+- [ ] 14:20–18:10 — Rest at hotel
+- [ ] 18:10–18:30 — Grab to Christmas Wonderland (~15–20 min in evening traffic)
 - [ ] 18:30–19:30 — Christmas Wonderland (market + lights)
-- [ ] 19:45–20:00 — Garden Rhapsody light show (Supertree Grove, free)
-- [ ] 20:00–20:45 — Dinner + cocktail at Hopscotch (Gardens by the Bay)
-- [ ] 20:45–21:00 — Walk to Marina Bay Sands Event Plaza (~10 min)
+- [ ] 19:30–19:45 — Walk to Supertree Grove (~5–10 min inside Gardens)
+- [ ] 19:45–20:00 — Garden Rhapsody light show (free)
+- [ ] 20:00–20:45 — Dinner + cocktail at Hopscotch (Gardens by the Bay, ~5 min walk)
+- [ ] 20:45–20:52 — Walk to Marina Bay Sands Event Plaza (0.47 km, ~6 min)
 - [ ] 21:00–21:15 — Spectra light & water show (free)
-- [ ] ~21:45 — Grab back to hotel
+- [ ] 21:15–21:40 — Grab back to hotel (~5.3 km, ~7 min + pickup wait)
 
 > Note: Garden Rhapsody (19:45 & 20:45) and Spectra (20:00 & 21:00) overlap if you try the late Rhapsody — this plan uses the 19:45 Rhapsody so you reach Spectra's 21:00 show on time.
 
@@ -67,22 +75,34 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ## Day 3 — Dec 28 (Mon) — Sentosa: Oceanarium · USS · Wings of Time
 
-- [ ] 07:45–08:00 — Depart hotel
-- [ ] 08:00–08:45 — Breakfast: 126 Dim Sum (366m, ~5 min walk from hotel)
-- [ ] 08:45–09:50 — MRT + Sentosa Express to Resorts World (EW9 Aljunied → Outram Park → NE1 HarbourFront → Sentosa Express, free ticket), ~57 min
-- [ ] 10:00–11:30 — Singapore Oceanarium (24 Sentosa Gateway; 9am–9pm in Dec 2026, 22 zones, 40,000+ creatures)
-- [ ] 11:30–12:15 — Harry Potter: Visions of Magic (WEAVE B1, Resorts World Sentosa; Super Peak ticket — book timeslot)
-- [ ] 12:15–13:00 — Quick lunch at Resorts World Sentosa (food court / quick bite)
-- [ ] 13:00–13:15 — Walk to Universal Studios Singapore (~12–15 min)
-- [ ] 13:15–19:45 — Universal Studios Singapore (~6.5 hrs; dinner inside the park, sunset ~19:05 + evening lights/shows; peak day — consider Express Pass)
-- [ ] 19:45–20:05 — Sentosa Express Waterfront → Beach Station + walk to Siloso Beach
-- [ ] 20:05–20:25 — Funpass snack at Central Beach Bazaar (free hotdog/chips + drink)
-- [ ] 20:40–21:00 — Wings of Time, 20:40 show (snack 20:05–20:25, then seats ~20:25)
-- [ ] ~21:15 — Grab back to hotel (~15 min)
+> **Monday breakfast fix:** 126 Dim Sum is **closed for breakfast on Mondays** (Mon hours: 00:00–05:30 and 11:00–24:00). Do **Old Airport Road Food Centre** instead — open from ~06:00, 1.3 km / 3–5 min by Grab. Ho Kee Pau (24h, next to Aljunied MRT) and Geylang East Market are fallbacks.
+
+- [ ] 07:15–07:25 — Grab to Old Airport Road Food Centre (1.3 km, ~3–5 min; walking 1.0 km/14 min)
+- [ ] 07:25–08:10 — Breakfast: Old Airport Road Food Centre (hawker classics, open early)
+- [ ] 08:10–08:30 — Grab to VivoCity L3 (9.7 km, ~13–18 min morning traffic)
+- [ ] 08:30–08:45 — Sentosa Express, VivoCity L3 Lobby L → Resorts World (S$4 with your ticket; wait 4–8 min + 4 min ride)
+- [ ] 08:45–08:55 — Walk Resorts World Station → Singapore Oceanarium (0.47 km, ~6 min)
+- [ ] 09:00–11:15 — Singapore Oceanarium (opens 9am in Dec 2026; 22 zones, 40,000+ creatures)
+- [ ] 11:15–11:25 — Walk to WEAVE B1 (0.32 km, ~4 min + bag check)
+- [ ] 11:30–12:20 — Harry Potter: Visions of Magic (WEAVE B1, Resorts World; Super Peak ticket — book the 11:30 timeslot; 45–60 min, no time limit inside)
+- [ ] 12:20–13:00 — Quick lunch at Resorts World Sentosa (food court / quick bite)
+- [ ] 13:00–13:05 — Walk WEAVE → USS globe/entrance (0.21 km, ~3 min + security)
+- [ ] 13:05–19:45 — Universal Studios Singapore (~6h40; dinner inside the park, sunset ~19:05 + evening lights/shows; peak day — consider Express Pass)
+- [ ] 19:45–19:55 — Walk out of USS to Resorts World Station (~0.2 km, ~5 min incl. park exit)
+- [ ] 19:55–20:07 — Sentosa Express Resorts World → Beach Station (wait 4–8 min + 4 min ride; free between island stations)
+- [ ] 20:07–20:25 — Funpass snack at Central Beach Bazaar (hotdog/chips + drink; kiosks open to 10pm)
+- [ ] 20:25–20:35 — Walk to Wings of Time seating (0.17 km, ~2 min + settle)
+- [ ] 20:40–21:00 — Wings of Time, 20:40 show
+- [ ] 21:00–21:20 — Walk to Beach Station taxi stand / Grab pickup (queue after show)
+- [ ] 21:20–21:40 — Grab back to hotel (12.4 km, ~17 min + S$3 RWS surcharge if picking up at RWS; Sentosa gantry S$2 after 5:01pm)
 
 > **USS evening vs Wings of Time:** they are different shows. Wings of Time is Sentosa's nightly outdoor water/light/fireworks show at Siloso Beach (19:40 & 20:40, ~20 min, separate ticket from S$22). USS's evening entertainment is inside the park (A Universal Christmas until 3 Jan — The Universal Jingle Jam, Universal Star Power Parade, festive lights). USS's "Universal Fireworks Spectacular" runs only on select nights (16–25 Dec except 21 Dec, and 1–2 Jan) — **no USS fireworks on Dec 28**. This plan keeps you in USS until ~19:45, then catches the 20:40 Wings of Time, so you get both.
 >
-> **Harry Potter (booked):** Super Peak ticket ×2 purchased (flexible date). Book a timeslot at sentosa.com.sg/sentosareservation. It fits at 11:30–12:15 right after Oceanarium (same RWS/WEAVE complex); this shortens Oceanarium to 1.5 hrs. If you prefer the full 2+ hrs at Oceanarium, swap HP to Day 4 (free day) — the ticket is flexible-date.
+> **Sentosa Express:** "Waterfront" is the old name — the station is now **Resorts World**. VivoCity L3 Lobby L (HarbourFront MRT Exit E) → Resorts World → Imbiah → Beach. Runs 7am–midnight, every 4–8 min, full line ~8 min. S$4 entry from VivoCity; free between island stations and free return. Peak queues can add 10–20 min — the 08:30 ride is before the worst of it.
+>
+> **Harry Potter (booked):** Super Peak ticket ×2 purchased (flexible date). Book the 11:30 timeslot at sentosa.com.sg/sentosareservation. It fits right after Oceanarium (same RWS/WEAVE complex). If you prefer 2+ hrs at Oceanarium, swap HP to Day 4 (free day) — the ticket is flexible-date.
+>
+> **Grab vs MRT:** Aljunied → Outram Park → HarbourFront is ~25–30 min in-system plus 7 min walk to VivoCity — roughly 45 min door-to-door. Grab straight to VivoCity is 13–18 min and worth it on this tight morning. RWS taxi surcharge is S$3 at all times; Sentosa gantry fee is S$2 after 5:01pm (S$6 during 7–11:29am and 1:31–5pm).
 >
 > **Alternative (USS rope drop):** if you'd rather hit USS at opening for shorter queues, do USS 10:00–16:30 → Oceanarium 16:45–19:00 → dinner at RWS → 20:40 Wings of Time. You trade USS evening lights for lighter queues.
 
@@ -93,29 +113,40 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] Sleep in, rest at the hotel, laundry, pack
 - [ ] Flexible: breakfast or lunch around Geylang at your own pace
 - [ ] Optional: light walk around Geylang / nearby mall, early night before Day 5
-- [ ] Optional: use the free 4D AdventureLand ticket (Imbiah, Sentosa) — walk via Sentosa Boardwalk from VivoCity if not using Sentosa Express; otherwise keep it a rest day
+- [ ] Optional: use the free 4D AdventureLand ticket (Imbiah, Sentosa) — Sentosa Express from VivoCity or walk the Boardwalk; otherwise keep it a rest day
 
 ---
 
-## Day 5 — Dec 30 (Wed) — Haji Lane · Merlion · PORTALS · Frog Porridge
+## Day 5 — Dec 30 (Wed) — Haji Lane · Merlion · National Gallery · Frog Porridge
+
+> **PORTALS is closed:** the Fever exhibition ran 1 Jun–2 Sep 2026 only. Replaced with **National Gallery Singapore** — air-conditioned, 7 min walk from Merlion, open daily 10am–7pm (last admission 6:30pm), S$20 international adult.
 
 - [ ] 08:00–08:30 — Breakfast near hotel
-- [ ] 09:00–10:30 — Haji Lane (street art, early-morning photos)
+- [ ] 08:30–08:45 — Grab to Haji Lane (~3.2 km, ~8–12 min). MRT alternative: Aljunied → Bugis (3 stops, ~7 min) + 10 min walk, ~30 min door-to-door
+- [ ] 08:45–10:15 — Haji Lane (street art anytime; shops open ~10am)
+- [ ] 10:15–10:25 — Grab to Song Fa Bak Kut Teh (~2.6 km, ~6–8 min; walking 35 min)
+- [ ] 10:30–11:00 — Buffer / coffee near New Bridge Road
 - [ ] 11:00–12:00 — Lunch: Song Fa Bak Kut Teh
-- [ ] 12:15–12:45 — Merlion Park (quick photo stop, ~12 min walk from Song Fa)
-- [ ] 13:30–15:30 — PORTALS: Fantasy & Sci-Fi (air-conditioned immersive exhibition)
-- [ ] 15:30–17:30 — Back to hotel to rest
-- [ ] 18:00–19:00 — Dinner: Lor 9 Frog Porridge (near hotel)
-- [ ] ~19:30 — Walk (1.3 km) or Grab back to hotel
+- [ ] 12:00–12:25 — Walk to Merlion Park (1.6 km, ~22 min via Boat Quay)
+- [ ] 12:25–12:50 — Merlion Park (photo stop)
+- [ ] 12:50–13:00 — Walk to National Gallery Singapore (0.55 km, ~7 min)
+- [ ] 13:00–15:00 — National Gallery Singapore (air-conditioned; 2 hrs)
+- [ ] 15:00–15:15 — Grab back to hotel (~6 km, ~12–15 min)
+- [ ] 15:15–17:45 — Rest at hotel
+- [ ] 17:45–17:55 — Walk to Lor 9 Frog Porridge (0.6 km, ~8 min)
+- [ ] 18:00–19:00 — Dinner: Lor 9 Frog Porridge
+- [ ] 19:00–19:10 — Walk back to hotel
 
 ---
 
 ## Day 6 — Dec 31 (Thu) — Departure
 
 - [ ] 08:30–08:45 — Depart hotel
-- [ ] 09:00–10:00 — Breakfast: Chin Mee Chin Confectionery (kaya toast, Katong)
-- [ ] ~10:30 — Back to hotel, check out
-- [ ] ~10:45 — Taxi/Grab to Changi Airport (~15 min; arrive ~11:00, ~2h50 before flight)
+- [ ] 08:45–09:00 — Grab to Chin Mee Chin Confectionery (4.1 km, ~10–15 min; not 2.5 km)
+- [ ] 09:00–10:00 — Breakfast: Chin Mee Chin (kaya toast, Katong)
+- [ ] 10:00–10:15 — Grab back to hotel (~4 km, ~10–15 min)
+- [ ] 10:15–10:30 — Check out
+- [ ] 10:30–10:55 — Grab to Changi T3 (16.8 km, ~20–25 min; arrive ~11:00, ~2h50 before flight)
 - [ ] 13:50–15:00 — SIN → SGN (Singapore Airlines)
 
 ---

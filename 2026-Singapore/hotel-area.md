@@ -14,17 +14,29 @@
 
 ## Nearby Food (Geylang)
 
-- Lor 9 Geylang Frog Porridge
+- Lor 9 Geylang Frog Porridge (0.6 km, ~8 min walk)
+- 126 Dim Sum Wen Dao Shi (0.56 km, ~8 min walk; **Mon closed for breakfast** — opens 11am; Sat–Sun 24h)
+- Old Airport Road Food Centre (1.3 km, ~4 min Grab; open ~6am–10:30pm — best Monday breakfast)
 - Geylang Serai Market (Malay food centre)
 - Sin Huat Eating House (famous crab bee hoon)
 - Durian stalls along Geylang Road (seasonal)
 
 ## Quick Access To
 
-| Area | MRT | Est. Time |
-|------|-----|-----------|
-| Marina Bay | Aljunied → Raffles Place | ~20 min |
-| Chinatown | Aljunied → Outram Park | ~20 min |
+| Area | Mode | Est. Time |
+|------|------|-----------|
+| Marina Bay / Spectra | Grab ~5.3 km | ~10 min |
+| Gardens by the Bay | Grab ~8.5 km | ~15–20 min |
+| Haji Lane / Kampong Glam | Grab ~3.2 km | ~8–12 min |
+| Merlion Park / National Gallery | Grab ~4.8–5 km | ~10–12 min |
+| Chinatown | Aljunied → Outram Park (EW) | ~20 min |
 | Orchard Road | Aljunied → Orchard (via Dhoby Ghaut) | ~25 min |
-| Changi Airport | Aljunied → Tanah Merah → transfer to CG branch (Changi Airport) | ~35–40 min |
-| Sentosa | Aljunied → HarbourFront → Sentosa Express | ~35 min |
+| Old Airport Road Food Centre | Grab ~1.3 km | ~3–5 min (walk 14 min) |
+| Changi Airport T3 | Grab ~16.8 km | ~20–25 min |
+| Changi Airport T3 | MRT Aljunied → Tanah Merah → CG | ~45–50 min with luggage |
+| Sentosa / Resorts World | Grab ~11–12 km | ~15–20 min (+ S$3 RWS surcharge; gantry S$2 after 5:01pm) |
+| Sentosa / Resorts World | Aljunied → Outram Park → HarbourFront → Sentosa Express | ~45 min door-to-door |
+
+> **Sentosa Express:** VivoCity L3 Lobby L (HarbourFront MRT Exit E) → Resorts World → Imbiah → Beach. 7am–midnight, every 4–8 min, full line ~8 min. "Waterfront" is the old name for Resorts World station. S$4 from VivoCity; free between island stations and free return.
+>
+> **Grab on Sentosa:** Resorts World pickup has a S$3 surcharge at all times; Sentosa gantry fee is S$2 after 5:01pm (S$6 during 7–11:29am and 1:31–5pm). After Wings of Time (21:00) expect 10–20 min queue — option: Sentosa Express Beach → VivoCity (free) then Grab.
