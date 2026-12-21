@@ -14,7 +14,7 @@
 > - **2× 4D AdventureLand** — redeem at Sentosa 4D AdventureLand
 > - **1× Singapore Shiok! guide book** — collect in Vietnam
 >
-> *Note: the final PDF still shows “Chưa thanh toán” (unpaid) — keep your bank receipt and ask ketnoi to confirm/update; e-ticket arrives within 24h after payment.*
+> *Payment: ✅ paid (confirmed). The PDF still displays “Chưa thanh toán” — keep your bank receipt; e-ticket arrives within 24h after payment.*
 
 ---
 

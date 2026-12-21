@@ -36,7 +36,7 @@
 | Singapore Shiok! guide book | — | Collect in Vietnam |
 
 - **Total:** 7,995,684 VND (incl. 2.5% Mastercard surcharge 195,082) + 400,000 VND refundable EZ-Link deposit.
-- **Payment status:** final PDF still shows “Chưa thanh toán” (unpaid) — if already paid, keep the bank receipt and ask ketnoi to confirm; e-ticket arrives within 24h after payment.
+- **Payment status:** ✅ Paid (confirmed). Final PDF still displays “Chưa thanh toán” — keep your bank receipt; e-ticket arrives within 24h after payment.
 
 ## Useful Links
 
