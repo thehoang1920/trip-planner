@@ -140,6 +140,7 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
 .food-wl h2 { color: #fb923c; }
 .food-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .food-card { background: #0f172a; border-radius: 8px; padding: 12px; border: 1px solid #334155; display: flex; gap: 10px; align-items: flex-start; }
+.food-card[data-plan-day] { border-color: #166534; }
 .food-card .food-emoji { font-size: 1.3rem; flex-shrink: 0; }
 .food-card .food-info { flex: 1; min-width: 0; }
 .food-card .food-name { font-size: 0.85rem; font-weight: 600; color: #f1f5f9; margin-bottom: 2px; }
@@ -1075,12 +1076,12 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
 
 <div class="food-wl">
   <h2>Ẩm thực — Cần thử</h2>
-  <p class="wl-sub">Nhà hàng và quán cà phê gần khách sạn, chọn ngày bất kỳ</p>
+  <p class="wl-sub">Nhà hàng và quán cà phê gần khách sạn, chọn ngày bất kỳ · <span class="wl-plan-badge">✅ Trong lịch</span> = đã có trong lịch trình</p>
   <div class="food-grid">
-    <div class="food-card" data-address="126 Sims Avenue, Singapore 387449" data-dist="~0.56 km from hotel · ~8 min walk" data-price="💰 ~S$3–8/món" data-gmaps="https://www.google.com/maps/search/126+Dim+Sum+Wen+Dao+Shi+Geylang" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Dim_Sum_Breakfast.jpg/500px-Dim_Sum_Breakfast.jpg" data-video="https://www.youtube.com/watch?v=pDAupdn86j4" data-caption="126 Dim Sum Wen Dao Shi — Geylang" data-food-lat="1.31414" data-food-lng="103.87844">
+    <div class="food-card" data-plan-day="2" data-address="126 Sims Avenue, Singapore 387449" data-dist="~0.56 km from hotel · ~8 min walk" data-price="💰 ~S$3–8/món" data-gmaps="https://www.google.com/maps/search/126+Dim+Sum+Wen+Dao+Shi+Geylang" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Dim_Sum_Breakfast.jpg/500px-Dim_Sum_Breakfast.jpg" data-video="https://www.youtube.com/watch?v=pDAupdn86j4" data-caption="126 Dim Sum Wen Dao Shi — Geylang" data-food-lat="1.31414" data-food-lng="103.87844">
       <span class="food-emoji">🥟</span>
       <div class="food-info">
-        <div class="food-name">126 Dim Sum Wen Dao Shi 揾到食</div>
+        <div class="food-name">126 Dim Sum Wen Dao Shi 揾到食 <span class="wl-plan-badge">✅ Trong lịch · Day 2</span></div>
         <div class="food-type">Dim Sum · Chinese · Cantonese</div>
         <div class="food-loc">126 Sims Avenue, Singapore 387449</div>
         <div class="food-rating"><span class="stars">⭐ 3.9/5</span> <span class="count">(3,761 đánh giá)</span></div>
@@ -1118,10 +1119,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="food-video-btn">▶ Xem video</div>
       </div>
     </div>
-    <div class="food-card" data-address="Chin Mee Chin Confectionery, 204 E Coast Rd, Singapore 428903" data-dist="~4.1 km from hotel · ~12 min Grab" data-price="💰 ~S$4–8/người" data-gmaps="https://www.google.com/maps/search/Chin+Mee+Chin+Confectionery+Katong" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Kaya_toast_from_Ya_Kun_Kaya_Toast%2C_Singapore_-_20160813.jpg/500px-Kaya_toast_from_Ya_Kun_Kaya_Toast%2C_Singapore_-_20160813.jpg" data-video="https://www.youtube.com/watch?v=yIgTwyIj94w" data-caption="Kaya Toast — Chin Mee Chin Confectionery" data-food-lat="1.30725" data-food-lng="103.90712">
+    <div class="food-card" data-plan-day="6" data-address="Chin Mee Chin Confectionery, 204 E Coast Rd, Singapore 428903" data-dist="~4.1 km from hotel · ~12 min Grab" data-price="💰 ~S$4–8/người" data-gmaps="https://www.google.com/maps/search/Chin+Mee+Chin+Confectionery+Katong" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Kaya_toast_from_Ya_Kun_Kaya_Toast%2C_Singapore_-_20160813.jpg/500px-Kaya_toast_from_Ya_Kun_Kaya_Toast%2C_Singapore_-_20160813.jpg" data-video="https://www.youtube.com/watch?v=yIgTwyIj94w" data-caption="Kaya Toast — Chin Mee Chin Confectionery" data-food-lat="1.30725" data-food-lng="103.90712">
       <span class="food-emoji">🧇</span>
       <div class="food-info">
-        <div class="food-name">Chin Mee Chin Confectionery 真美珍</div>
+        <div class="food-name">Chin Mee Chin Confectionery 真美珍 <span class="wl-plan-badge">✅ Trong lịch · Day 6</span></div>
         <div class="food-type">Kopitiam · Bánh mì Kaya · Tiệm bánh cổ điển</div>
         <div class="food-loc">204 East Coast Road, Singapore 428903</div>
         <div class="food-rating"><span class="stars">⭐ 4.3/5</span> <span class="count">(2,100+ đánh giá Google)</span></div>
@@ -1161,10 +1162,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="food-video-btn">▶ Xem video</div>
       </div>
     </div>
-    <div class="food-card" data-address="11 New Bridge Road, Singapore 059383" data-dist="~4.9 km from hotel · ~9 min Grab" data-price="💰 ~S$8–14/người" data-gmaps="https://www.google.com/maps/search/Song+Fa+Bak+Kut+Teh+11+New+Bridge+Road+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Bak_kut_teh.jpg/500px-Bak_kut_teh.jpg" data-video="https://www.youtube.com/watch?v=zdx_QD_t_8k" data-caption="Bak Kut Teh — Song Fa" data-food-lat="1.28902" data-food-lng="103.84771">
+    <div class="food-card" data-plan-day="5" data-address="11 New Bridge Road, Singapore 059383" data-dist="~4.9 km from hotel · ~9 min Grab" data-price="💰 ~S$8–14/người" data-gmaps="https://www.google.com/maps/search/Song+Fa+Bak+Kut+Teh+11+New+Bridge+Road+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Bak_kut_teh.jpg/500px-Bak_kut_teh.jpg" data-video="https://www.youtube.com/watch?v=zdx_QD_t_8k" data-caption="Bak Kut Teh — Song Fa" data-food-lat="1.28902" data-food-lng="103.84771">
       <span class="food-emoji">🍖</span>
       <div class="food-info">
-        <div class="food-name">Song Fa Bak Kut Teh 松发肉骨茶</div>
+        <div class="food-name">Song Fa Bak Kut Teh 松发肉骨茶 <span class="wl-plan-badge">✅ Trong lịch · Day 5</span></div>
         <div class="food-type">Bak Kut Teh · Teochew · Michelin Bib Gourmand</div>
         <div class="food-loc">11 New Bridge Road, Clarke Quay, Singapore 059383</div>
         <div class="food-rating"><span class="stars">⭐ 4.2/5</span> <span class="count">(2,500+ đánh giá)</span></div>
@@ -1175,10 +1176,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="food-video-btn">▶ Xem video</div>
       </div>
     </div>
-    <div class="food-card" data-address="18 Marina Gardens Dr, #01-21 Bayfront Plaza, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-price="💰 ~S$24–42/người (ăn + uống)" data-gmaps="https://www.google.com/maps/search/Hopscotch+Gardens+by+the+Bay+Singapore" data-img="https://www.hopscotch.sg/wp-content/uploads/2023/01/GBTB_InteriorDaylight-10.webp" data-video="https://www.youtube.com/watch?v=fbdGGWROfpQ" data-caption="Hopscotch — Craft Cocktail Bar @ Gardens by the Bay" data-food-lat="1.2819" data-food-lng="103.8646">
+    <div class="food-card" data-plan-day="2" data-address="18 Marina Gardens Dr, #01-21 Bayfront Plaza, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-price="💰 ~S$24–42/người (ăn + uống)" data-gmaps="https://www.google.com/maps/search/Hopscotch+Gardens+by+the+Bay+Singapore" data-img="https://www.hopscotch.sg/wp-content/uploads/2023/01/GBTB_InteriorDaylight-10.webp" data-video="https://www.youtube.com/watch?v=fbdGGWROfpQ" data-caption="Hopscotch — Craft Cocktail Bar @ Gardens by the Bay" data-food-lat="1.2819" data-food-lng="103.8646">
       <span class="food-emoji">🍸</span>
       <div class="food-info">
-        <div class="food-name">Hopscotch @ Gardens by the Bay</div>
+        <div class="food-name">Hopscotch @ Gardens by the Bay <span class="wl-plan-badge">✅ Trong lịch · Day 2</span></div>
         <div class="food-type">Craft Cocktail Bar · Fusion · Lãng mạn</div>
         <div class="food-loc">18 Marina Gardens Dr, #01-21 Bayfront Plaza, Singapore 018953</div>
         <div class="food-rating"><span class="stars">⭐ 4.5/5</span> <span class="count">(395 đánh giá)</span></div>
@@ -1202,10 +1203,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="food-link"><a href="https://www.google.com/maps/search/People+People+Brewing+Co+Sentosa" target="_blank">Xem trên Google Maps</a></div>
       </div>
     </div>
-    <div class="food-card" data-address="235 Geylang Road (Lor 9), Singapore 389294" data-dist="~0.6 km from hotel · ~8 min walk" data-price="💰 ~S$6–12/người (claypot)" data-gmaps="https://www.google.com/maps/search/Geylang+Lor+9+Fresh+Frog+Porridge+235+Geylang+Road" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Herbal_frog_leg_soup%2C_Zi_Yean_Restaurant%2C_Singapore_-_20090714.jpg/500px-Herbal_frog_leg_soup%2C_Zi_Yean_Restaurant%2C_Singapore_-_20090714.jpg" data-video="https://www.youtube.com/watch?v=_modQqeaihU" data-caption="Lor 9 Frog Porridge — Geylang Lor 9 Fresh Frog Porridge (芽笼九巷活田鸡)" data-food-lat="1.31218" data-food-lng="103.87655">
+    <div class="food-card" data-plan-day="5" data-address="235 Geylang Road (Lor 9), Singapore 389294" data-dist="~0.6 km from hotel · ~8 min walk" data-price="💰 ~S$6–12/người (claypot)" data-gmaps="https://www.google.com/maps/search/Geylang+Lor+9+Fresh+Frog+Porridge+235+Geylang+Road" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Herbal_frog_leg_soup%2C_Zi_Yean_Restaurant%2C_Singapore_-_20090714.jpg/500px-Herbal_frog_leg_soup%2C_Zi_Yean_Restaurant%2C_Singapore_-_20090714.jpg" data-video="https://www.youtube.com/watch?v=_modQqeaihU" data-caption="Lor 9 Frog Porridge — Geylang Lor 9 Fresh Frog Porridge (芽笼九巷活田鸡)" data-food-lat="1.31218" data-food-lng="103.87655">
       <span class="food-emoji">🐸</span>
       <div class="food-info">
-        <div class="food-name">Geylang Lor 9 Fresh Frog Porridge 芽笼九巷活田鸡</div>
+        <div class="food-name">Geylang Lor 9 Fresh Frog Porridge 芽笼九巷活田鸡 <span class="wl-plan-badge">✅ Trong lịch · Day 5</span></div>
         <div class="food-type">Cháo ếch · Geylang · Mở đến 4am</div>
         <div class="food-loc">235 Geylang Road (Lor 9), Singapore 389294</div>
         <div class="food-rating"><span class="stars">⭐ 4.0/5</span> <span class="count">(2,000+ đánh giá)</span></div>
@@ -1214,6 +1215,48 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="food-note">Quán cháo ếch nổi tiếng nhất Geylang, mở tới 4am — lý tưởng cho bữa tối sau USS. Cháo ếch nấu trong nồi đất, thịt ếch tươi. Phải thử: Frog Porridge claypot, Frog in ginger & spring onion.</div>
         <div class="food-link"><a href="https://www.google.com/maps/search/Geylang+Lor+9+Fresh+Frog+Porridge+235+Geylang+Road" target="_blank">Xem trên Google Maps</a></div>
         <div class="food-video-btn">▶ Xem video</div>
+      </div>
+    </div>
+
+    <div class="food-card" data-address="2 Cook Street, Maxwell Reserve, Singapore 078857" data-dist="~5.5 km from hotel · ~12 min Grab" data-price="💰 ~S$50–120/người (lunch set từ ~S$47)" data-gmaps="https://www.google.com/maps/search/Shikar+Maxwell+Reserve+2+Cook+Street+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg/500px-Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg" data-caption="Shikar — Fine Indian Dining at Maxwell Reserve" data-food-lat="1.27906" data-food-lng="103.84438">
+      <span class="food-emoji">🍛</span>
+      <div class="food-info">
+        <div class="food-name">Shikar</div>
+        <div class="food-type">Fine dining Ấn Độ · Maxwell Reserve · Chef Jolly</div>
+        <div class="food-loc">2 Cook Street, Maxwell Reserve, Singapore 078857</div>
+        <div class="food-rating"><span class="stars">⭐ Fine dining</span> <span class="count">· nên đặt bàn trước</span></div>
+        <div class="food-dist">~5.5 km from hotel · ~12 min Grab</div>
+        <div class="food-price">💰 ~S$50–120/người (lunch set từ ~S$47)</div>
+        <div class="food-note">Nhà hàng Ấn Độ fine dining trong Maxwell Reserve (Autograph Collection) của Chef Jolly — không gian lấy cảm hứng từ lễ hội hoàng gia Ấn, menu hiện đại với tandoor, cà ri và set lunch. Giờ: lunch daily 12–3pm (last order 2:30pm); dinner Sun–Thu 6–10pm (last order 9:30pm), Fri–Sat 6–11pm (last order 10:30pm). Nên đặt bàn trước; smart casual. Gần Maxwell Food Centre và Chinatown.</div>
+        <div class="food-link"><a href="https://www.google.com/maps/search/Shikar+Maxwell+Reserve+2+Cook+Street+Singapore" target="_blank">Xem trên Google Maps</a></div>
+      </div>
+    </div>
+
+    <div class="food-card" data-address="168 Robinson Rd, Level 52 Capital Tower, Singapore 068912" data-dist="~5.4 km from hotel · ~12 min Grab" data-price="💰 ~S$60–120/người (ăn + uống)" data-gmaps="https://www.google.com/maps/search/SUSHISAMBA+Singapore+Capital+Tower+Level+52" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/500px-Sushi_platter.jpg" data-caption="SUSHISAMBA Singapore — Level 52, Capital Tower" data-food-lat="1.27768" data-food-lng="103.84765">
+      <span class="food-emoji">🍣</span>
+      <div class="food-info">
+        <div class="food-name">SUSHISAMBA Singapore</div>
+        <div class="food-type">Japanese · Brazilian · Peruvian · Sky dining Level 52</div>
+        <div class="food-loc">168 Robinson Rd, Level 52 Capital Tower, Singapore 068912</div>
+        <div class="food-rating"><span class="stars">⭐ View 360°</span> <span class="count">· nên đặt bàn trước</span></div>
+        <div class="food-dist">~5.4 km from hotel · ~12 min Grab</div>
+        <div class="food-price">💰 ~S$60–120/người (ăn + uống)</div>
+        <div class="food-note">Nhà hàng Nhật–Brazil–Peru trên tầng 52 Capital Tower với view 360° toàn thành phố và vịnh Marina. Nổi tiếng với sushi/sashimi, robata grill, ceviche và cocktail; có samba dancers vào tối cuối tuần. Giờ: Mon–Sat lunch 11:30am–2:30pm · dinner từ 6pm (Fri–Sat đến 1am) · Sun closed. Nên đặt bàn trước và xin bàn cạnh cửa sổ; smart casual.</div>
+        <div class="food-link"><a href="https://www.google.com/maps/search/SUSHISAMBA+Singapore+Capital+Tower+Level+52" target="_blank">Xem trên Google Maps</a></div>
+      </div>
+    </div>
+
+    <div class="food-card" data-address="83 Neil Rd, #01-07 Access via Mondrian Hotel Lobby, Singapore 089813" data-dist="~5.6 km from hotel · ~13 min Grab" data-price="💰 ~S$30–70/người (wine + món nhẹ)" data-gmaps="https://www.google.com/maps/search/temper+Wine+Room+Lounge+Mondrian+Singapore+Duxton" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/15-09-26-RalfR-WLC-0084.jpg/500px-15-09-26-RalfR-WLC-0084.jpg" data-caption="temper. Wine Room &amp; Lounge — Mondrian Singapore Duxton" data-food-lat="1.2789434" data-food-lng="103.842068">
+      <span class="food-emoji">🍷</span>
+      <div class="food-info">
+        <div class="food-name">temper. Wine Room &amp; Lounge</div>
+        <div class="food-type">Wine Room · Cocktail Lounge · Mondrian Duxton</div>
+        <div class="food-loc">83 Neil Rd, #01-07, Access via Mondrian Hotel Lobby, Singapore 089813</div>
+        <div class="food-rating"><span class="stars">⭐ Wine &amp; cocktail</span> <span class="count">· nên đặt bàn trước</span></div>
+        <div class="food-dist">~5.6 km from hotel · ~13 min Grab</div>
+        <div class="food-price">💰 ~S$30–70/người (wine + món nhẹ)</div>
+        <div class="food-note">Wine room, restaurant và cocktail lounge hai tầng trong Mondrian Singapore Duxton — không gian tối, nhạc hay, thực đơn wine phong phú cùng cocktail chơi chữ và món chia sẻ. Giờ: Mon–Thu 5pm–1am · Fri 12pm–1am · Sat 3pm–1am · Sun closed. Vào qua sảnh khách sạn Mondrian; nên đặt bàn trước cho tối cuối tuần.</div>
+        <div class="food-link"><a href="https://www.google.com/maps/search/temper+Wine+Room+Lounge+Mondrian+Singapore+Duxton" target="_blank">Xem trên Google Maps</a></div>
       </div>
     </div>
   </div>
@@ -2022,7 +2065,7 @@ function getYoutubeId(url) {
 }
 
 function getCardName(card, fallback) {
-  const nameEl = card.querySelector('.wl-name');
+  const nameEl = card.querySelector('.wl-name, .food-name');
   if (!nameEl) return fallback || '';
   const clone = nameEl.cloneNode(true);
   clone.querySelectorAll('.wl-plan-badge, .sub-count').forEach(n => n.remove());
@@ -2264,10 +2307,14 @@ document.querySelectorAll('.food-card').forEach(card => {
   const lat = parseFloat(card.dataset.foodLat);
   const lng = parseFloat(card.dataset.foodLng);
   if (isNaN(lat) || isNaN(lng)) return;
-  const name = card.querySelector('.food-name')?.textContent || 'Food';
+  const name = getCardName(card, 'Food');
   const emoji = card.querySelector('.food-emoji')?.textContent || '🍽️';
-  const icon = L.divIcon({ className: '', html: '<div style="font-size:18px;line-height:1;text-align:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.5));">' + emoji + '</div>', iconSize: [22,22], iconAnchor: [11,11] });
-  const m = L.marker([lat, lng], { icon }).bindTooltip(name, { direction: 'top' });
+  const planDay = card.dataset.planDay || '';
+  const planCheck = planDay ? '<span style="position:absolute;top:-5px;right:-7px;width:13px;height:13px;border-radius:50%;background:#22c55e;color:#052e16;border:1px solid #fff;font-size:9px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(0,0,0,0.4);">✓</span>' : '';
+  const markerHtml = '<div style="position:relative;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.5));">' + emoji + planCheck + '</div>';
+  const icon = L.divIcon({ className: '', html: markerHtml, iconSize: [22,22], iconAnchor: [11,11] });
+  const tooltip = planDay ? name + ' · ✅ Trong lịch (Day ' + planDay + ')' : name;
+  const m = L.marker([lat, lng], { icon }).bindTooltip(tooltip, { direction: 'top' });
   m.on('mouseover', () => { if (pinnedEl) return; clearTimeout(hideTimeout); showPreview(card); });
   m.on('mouseout', () => { if (pinnedEl) return; hideTimeout = setTimeout(hidePreview, 150); });
   m.on('click', function() {
