@@ -14,10 +14,10 @@
 | Date | Day | Plan | Notes |
 |------|-----|------|-------|
 | Dec 26 (Sat) | Day 1 | Arrival · Changi / Jewel | Arrive 15:20, explore Jewel, Grab to hotel 20–25 min (~17:30), Geylang food |
-| Dec 27 (Sun) | Day 2 | Gardens by the Bay · Christmas Wonderland · Spectra | 126 Dim Sum 09:00 (0.56 km/8 min walk), Grab to GBTB 15–20 min, Disney Garden of Wonder, Garden Rhapsody 19:45, Spectra 21:00 |
+| Dec 27 (Sun) | Day 2 | Gardens by the Bay · ArtScience Museum · LV Island · Christmas Wonderland · Spectra | 126 Dim Sum 09:00 (0.56 km/8 min walk), GBTB 10:20–14:00 (Cloud Forest + Flower Dome, Disney Garden of Wonder), free photos at ArtScience Museum exterior + Louis Vuitton Island Store 14:10–15:25, hotel rest, Christmas Wonderland 18:30, Garden Rhapsody 19:45 (free), Hopscotch 20:05, Spectra 21:00 (free) |
 | Dec 28 (Mon) | Day 3 | Sentosa — Oceanarium · Harry Potter · 4D AdventureLand · USS · Wings of Time | Breakfast near hotel 07:15–07:45 (Ho Kee Pau 24h by Aljunied MRT; 126 Dim Sum closed Mon breakfast), depart 07:50, travel Hotel → Oceanarium ~1h10 (MRT + Sentosa Express), Oceanarium 09:00–11:05 (~2h05), Harry Potter 11:30–12:30 (~1 hr; reserve 11:30 slot, arrive WEAVE ~11:15), 4D AdventureLand 12:50–13:30 (Imbiah; Sentosa Discovery Choice Pass, 1 ride/person), USS 13:50–18:35 (~4h45), Wings of Time 19:40–20:00, Funpass snack 20:05–20:20, then travel home ~1h20 (~21:40); no USS fireworks on Dec 28 |
-| Dec 29 (Tue) | Day 4 | Free / rest day | Sleep in, relax at hotel, flexible Geylang food / shopping |
-| Dec 30 (Wed) | Day 5 | Haji Lane · Merlion · National Gallery · Frog Porridge | Last full day (PORTALS closed — replaced by National Gallery Singapore) |
+| Dec 29 (Tue) | Day 4 | Free photo day: CapitaSpring · Merlion · Victoria Theatre · Raffles · Chinatown · Shikar · SUSHISAMBA · Marina One | Free photo spots (CapitaSpring 08:45–10:00, Merlion, Victoria Theatre exterior, Raffles grounds, Chinatown, Marina One); paid food stops Shikar lunch 12:30–14:00 and SUSHISAMBA sunset dinner 18:00–19:45 (smart casual, book ahead); hotel rest 15:50–17:45; home ~20:45 |
+| Dec 30 (Wed) | Day 5 | Joo Chiat · Haji Lane · Bugis Street · Fort Canning · CHIJMES · Song Fa · Frog Porridge | Last full day — free photo morning/afternoon: Joo Chiat Road 08:30, Haji Lane 09:50, Bugis Street 11:00, Song Fa lunch 12:05, Fort Canning Park 13:20, CHIJMES 14:35; hotel rest 15:35–17:45; Lor 9 Frog Porridge 18:00; home ~19:10. National Gallery (S$20) optional/unplanned |
 | Dec 31 (Thu) | Day 6 | Departure | Chin Mee Chin breakfast (4.1 km/10–15 min Grab), checkout ~10:30, Changi T3 20–25 min, flight 13:50 |
 
 ## Booked tickets — ketnoi order #70898 (2 adults)

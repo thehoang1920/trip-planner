@@ -51,7 +51,7 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 2 — Dec 27 (Sun) — Gardens by the Bay · Christmas Wonderland · Spectra
+## Day 2 — Dec 27 (Sun) — Gardens by the Bay · ArtScience Museum · LV Island · Christmas Wonderland · Spectra
 
 - [ ] 08:30–08:45 — Get ready / depart hotel
 - [ ] **Travel · 08:45–08:55 (~10 min)** — Start stop: Hotel 81 Star · End stop: 126 Dim Sum · Total travel time: **~10 min** (walk)
@@ -60,8 +60,12 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] 10:20–14:00 — Gardens by the Bay
   - [ ] 10:30–13:00 — Cloud Forest + Flower Dome
   - [ ] 13:00–14:00 — Disney Garden of Wonder (Floral Fantasy)
-- [ ] **Travel · 14:00–14:20 (~20 min)** — Start stop: Gardens by the Bay · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
-- [ ] 14:20–18:10 — Rest at hotel
+- [ ] **Travel · 14:00–14:10 (~10 min)** — Start stop: Gardens by the Bay · End stop: ArtScience Museum · Total travel time: **~10 min** (Grab)
+- [ ] 14:10–14:40 — ArtScience Museum exterior photo stop (free; paid museum entry optional)
+- [ ] **Travel · 14:40–14:45 (~5 min)** — Start stop: ArtScience Museum · End stop: Louis Vuitton Island Store · Total travel time: **~5 min** (walk)
+- [ ] 14:45–15:25 — Louis Vuitton Island Store (free entry; glass pavilion photo stop, air-conditioned)
+- [ ] **Travel · 15:25–15:45 (~20 min)** — Start stop: Louis Vuitton Island Store · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
+- [ ] 15:45–18:10 — Rest at hotel
 - [ ] **Travel · 18:10–18:30 (~20 min)** — Start stop: Hotel 81 Star · End stop: Christmas Wonderland (Gardens by the Bay) · Total travel time: **~20 min** (Grab)
 - [ ] 18:30–19:30 — Christmas Wonderland (market + lights)
 - [ ] **Travel · 19:30–19:45 (~10 min)** — Start stop: Christmas Wonderland · End stop: Supertree Grove · Total travel time: **~10 min** (walk; 15-min block includes buffer)
@@ -116,36 +120,63 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 4 — Dec 29 (Tue) — Free / rest day
+## Day 4 — Dec 29 (Tue) — Free photo day: CapitaSpring · Merlion · Victoria Theatre · Raffles · Chinatown · Shikar · SUSHISAMBA · Marina One
 
-- [ ] Sleep in, rest at the hotel, laundry, pack
-- [ ] Flexible: breakfast or lunch around Geylang at your own pace
-- [ ] Optional: light walk around Geylang / nearby mall, early night before Day 5
-- [ ] Optional: light Sentosa outing (beach / Imbiah) — 4D AdventureLand was already used on Day 3; otherwise keep it a rest day
+> **Free-photo priority:** most stops today are free — CapitaSpring Sky Garden, Merlion Park, Victoria Theatre exterior, Raffles Singapore grounds, Chinatown and Marina One. Shikar lunch and SUSHISAMBA sunset dinner are the two paid food stops; book both ahead. SUSHISAMBA dress code is smart casual (men: no shorts or open-toe shoes). CapitaSpring's morning public slot is 8:30–10:30am; some weekdays require advance booking.
 
-> **No fixed travel blocks today** — use Google Maps for any optional outing.
+- [ ] 08:00–08:30 — Quick breakfast near hotel
+- [ ] **Travel · 08:30–08:45 (~15 min)** — Start stop: Hotel 81 Star · End stop: CapitaSpring · Total travel time: **~15 min** (Grab)
+- [ ] 08:45–10:00 — CapitaSpring Sky Garden & Green Oasis (free; L51 Sky Garden + L17–20 Green Oasis)
+- [ ] **Travel · 10:00–10:15 (~15 min)** — Start stop: CapitaSpring · End stop: Merlion Park · Total travel time: **~15 min** (walk)
+- [ ] 10:15–10:45 — Merlion Park (free photo stop by the bay)
+- [ ] **Travel · 10:45–10:55 (~10 min)** — Start stop: Merlion Park · End stop: Victoria Theatre · Total travel time: **~10 min** (walk)
+- [ ] 10:55–11:20 — Victoria Theatre (free exterior / 54m clock tower photos)
+- [ ] **Travel · 11:20–11:35 (~15 min)** — Start stop: Victoria Theatre · End stop: Raffles Singapore · Total travel time: **~15 min** (walk)
+- [ ] 11:35–12:15 — Raffles Singapore (free lobby, courtyards & gardens; Long Bar/dining paid)
+- [ ] **Travel · 12:15–12:30 (~15 min)** — Start stop: Raffles Singapore · End stop: Shikar (Maxwell Reserve) · Total travel time: **~15 min** (Grab)
+- [ ] 12:30–14:00 — Lunch: Shikar (fine Indian dining; lunch daily 12–3pm, last order 2:30pm)
+- [ ] **Travel · 14:00–14:10 (~10 min)** — Start stop: Shikar · End stop: Chinatown · Total travel time: **~10 min** (walk)
+- [ ] 14:10–15:30 — Chinatown free photo walk (Pagoda / Smith / Temple / Trengganu streets, Buddha Tooth Relic Temple, lanterns)
+- [ ] **Travel · 15:30–15:50 (~20 min)** — Start stop: Chinatown · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
+- [ ] 15:50–17:45 — Rest at hotel
+- [ ] **Travel · 17:45–18:00 (~15 min)** — Start stop: Hotel 81 Star · End stop: SUSHISAMBA (Level 52, Capital Tower) · Total travel time: **~15 min** (Grab)
+- [ ] 18:00–19:45 — Dinner: SUSHISAMBA Singapore (skyline sunset view; smart casual; book ahead)
+- [ ] **Travel · 19:45–19:55 (~10 min)** — Start stop: SUSHISAMBA · End stop: Marina One · Total travel time: **~10 min** (walk)
+- [ ] 19:55–20:25 — Marina One — The Green Heart (free, open 24/7; architecture & garden photos after dark)
+- [ ] **Travel · 20:25–20:45 (~20 min)** — Start stop: Marina One · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
+- [ ] ~20:45 — Arrive hotel
+
+> **Optional nightcap:** temper. Wine Room & Lounge (Mondrian Duxton, 83 Neil Rd) is open Tue 5pm–1am and is ~1.2 km / ~5 min Grab from Marina One if you want a drink after dinner.
+>
+> **National Gallery Singapore (S$20)** was on the earlier Day 5 plan and is now unplanned because today prioritizes free photo spots. Add it back only if you prefer air-conditioned museum time.
 
 ---
 
-## Day 5 — Dec 30 (Wed) — Haji Lane · Merlion · National Gallery · Frog Porridge
+## Day 5 — Dec 30 (Wed) — Joo Chiat · Haji Lane · Bugis Street · Fort Canning · CHIJMES · Song Fa · Frog Porridge
 
-> **PORTALS is closed:** the Fever exhibition ran 1 Jun–2 Sep 2026 only. Replaced with **National Gallery Singapore** — air-conditioned, 7 min walk from Merlion, open daily 10am–7pm (last admission 6:30pm), S$20 international adult.
+> **Free-photo morning + afternoon:** Joo Chiat Road, Haji Lane, Bugis Street (free entry), Fort Canning Park and CHIJMES are all free to walk and photograph. Joo Chiat is quietest early morning; Haji Lane shops open ~10am and Bugis Street stalls mostly from ~10–11am. Fort Canning has slopes/stairs — wear comfortable shoes.
+>
+> **National Gallery Singapore (S$20)** is optional only if you prefer air-conditioned museum time over the free outdoor stops. PORTALS (Fever exhibition) is closed permanently — it ran 1 Jun–2 Sep 2026 only.
 
-- [ ] 08:00–08:30 — Breakfast near hotel
-- [ ] **Travel · 08:30–08:45 (~15 min)** — Start stop: Hotel 81 Star · End stop: Haji Lane · Total travel time: **~15 min** (Grab)
-- [ ] 08:45–10:15 — Haji Lane (street art anytime; shops open ~10am)
-- [ ] **Travel · 10:15–10:25 (~10 min)** — Start stop: Haji Lane · End stop: Song Fa Bak Kut Teh · Total travel time: **~10 min** (Grab)
-- [ ] 10:25–11:00 — Buffer / coffee near New Bridge Road
-- [ ] 11:00–12:00 — Lunch: Song Fa Bak Kut Teh
-- [ ] **Travel · 12:00–12:25 (~25 min)** — Start stop: Song Fa Bak Kut Teh · End stop: Merlion Park · Total travel time: **~25 min** (walk)
-- [ ] 12:25–12:50 — Merlion Park (photo stop)
-- [ ] **Travel · 12:50–13:00 (~10 min)** — Start stop: Merlion Park · End stop: National Gallery Singapore · Total travel time: **~10 min** (walk)
-- [ ] 13:00–15:00 — National Gallery Singapore (air-conditioned; 2 hrs)
-- [ ] **Travel · 15:00–15:15 (~15 min)** — Start stop: National Gallery Singapore · End stop: Hotel 81 Star · Total travel time: **~15 min** (Grab)
-- [ ] 15:15–17:45 — Rest at hotel
+- [ ] 07:45–08:15 — Quick breakfast near hotel
+- [ ] **Travel · 08:15–08:30 (~15 min)** — Start stop: Hotel 81 Star · End stop: Joo Chiat Road · Total travel time: **~15 min** (Grab)
+- [ ] 08:30–09:30 — Joo Chiat Road (colorful Peranakan shophouses, Koon Seng Road; free street photos)
+- [ ] **Travel · 09:30–09:50 (~20 min)** — Start stop: Joo Chiat Road · End stop: Haji Lane · Total travel time: **~20 min** (Grab)
+- [ ] 09:50–10:50 — Haji Lane (street art/murals; shops open ~10am)
+- [ ] **Travel · 10:50–11:00 (~10 min)** — Start stop: Haji Lane · End stop: Bugis Street · Total travel time: **~10 min** (walk)
+- [ ] 11:00–11:50 — Bugis Street (free entry; market stalls mostly open from ~10–11am)
+- [ ] **Travel · 11:50–12:05 (~15 min)** — Start stop: Bugis Street · End stop: Song Fa Bak Kut Teh · Total travel time: **~15 min** (Grab)
+- [ ] 12:05–13:05 — Lunch: Song Fa Bak Kut Teh (opens 11am; arrive before peak)
+- [ ] **Travel · 13:05–13:20 (~15 min)** — Start stop: Song Fa Bak Kut Teh · End stop: Fort Canning Park · Total travel time: **~15 min** (walk)
+- [ ] 13:20–14:20 — Fort Canning Park (free; Tree Tunnel, Fort Gate, Spice Garden)
+- [ ] **Travel · 14:20–14:35 (~15 min)** — Start stop: Fort Canning Park · End stop: CHIJMES · Total travel time: **~15 min** (walk)
+- [ ] 14:35–15:15 — CHIJMES (free courtyard & white Gothic chapel photos)
+- [ ] **Travel · 15:15–15:35 (~20 min)** — Start stop: CHIJMES · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
+- [ ] 15:35–17:45 — Rest at hotel
 - [ ] **Travel · 17:45–17:55 (~10 min)** — Start stop: Hotel 81 Star · End stop: Lor 9 Frog Porridge · Total travel time: **~10 min** (walk)
 - [ ] 18:00–19:00 — Dinner: Lor 9 Frog Porridge
 - [ ] **Travel · 19:00–19:10 (~10 min)** — Start stop: Lor 9 Frog Porridge · End stop: Hotel 81 Star · Total travel time: **~10 min** (walk)
+- [ ] ~19:10 — Arrive hotel
 
 ---
 
