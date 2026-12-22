@@ -16,8 +16,8 @@
 
 - Lor 9 Geylang Frog Porridge (0.6 km, ~8 min walk)
 - 126 Dim Sum Wen Dao Shi (0.56 km, ~8 min walk; **Mon closed for breakfast** — opens 11am; Sat–Sun 24h)
-- Old Airport Road Food Centre (1.3 km, ~4 min Grab; open ~6am–10:30pm — good breakfast, but doesn't fit Day 3's 08:20 MRT departure; eat near the hotel instead)
-- Ho Kee Pau (24h, next to Aljunied MRT — quick breakfast before Day 3's 08:20 MRT departure)
+- Old Airport Road Food Centre (1.3 km, ~4 min Grab; open ~6am–10:30pm — good breakfast, but doesn't fit Day 3's 07:50 MRT departure; eat near the hotel instead)
+- Ho Kee Pau (24h, next to Aljunied MRT — quick breakfast before Day 3's 07:50 MRT departure)
 - Geylang Serai Market (Malay food centre)
 - Sin Huat Eating House (famous crab bee hoon)
 - Durian stalls along Geylang Road (seasonal)
