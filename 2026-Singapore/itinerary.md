@@ -16,7 +16,7 @@
 >
 > *Payment: ✅ paid (confirmed). The PDF still displays “Chưa thanh toán” — keep your bank receipt; e-ticket arrives within 24h after payment.*
 
-> **Travel-time basis:** each travel block is one door-to-door leg with start stop, end stop, and total travel time. Use Google Maps for live routing; times include waiting and walking.
+> **Travel-time basis:** each travel block is one door-to-door leg with start stop, end stop, and total travel time. Times include waiting and walking. **Transport priority: bus/MRT/walk by default; use Grab only when it is too late at night (bus/MRT no longer running) or the destination is unreachable by bus/MRT.**
 
 ---
 
@@ -43,11 +43,11 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] 15:20–15:50 — Collect StarHub 5G SIM (ketnoi order #70898 @ Changi T1–T4), top up EZ-Link (already received in VN; cash top-up only if balance < S$3), change money at the airport
 - [ ] **Travel · 15:50–16:00 (~10 min)** — Start stop: Changi Airport Arrival Hall (T2/T3) · End stop: Jewel Changi · Total travel time: **~10 min** (walk)
 - [ ] 16:00–17:00 — Explore Jewel: Rain Vortex + Forest Valley; optional Butterfly Garden (T3) or Canopy Park (Jewel L5)
-- [ ] **Travel · 17:00–17:25 (~25 min)** — Start stop: Jewel Changi · End stop: Hotel 81 Star · Total travel time: **~25 min** (Grab)
-- [ ] 17:25–17:30 — Check in at Hotel 81 Star
+- [ ] **Travel · 17:00–17:50 (~45 min)** — Start stop: Jewel Changi · End stop: Hotel 81 Star · Total travel time: **~45 min** (MRT + walk)
+- [ ] 17:50–18:00 — Check in at Hotel 81 Star
 - [ ] Evening — Explore Geylang food scene (short walk from hotel; use Google Maps)
 
-> **Grab note:** Changi → Geylang is ~16.8 km; allow 20–30 min depending on traffic. Use Grab for luggage; public transport takes ~45 min.
+> **Transit note:** Changi Airport MRT (CG2, at T2/T3) → Tanah Merah (change to East-West line) → Aljunied (EW9) → ~10 min walk to hotel. ~45 min door-to-door incl. waiting/walking; use EZ-Link. MRT runs until ~23:30. Grab is only a fallback if arrival is delayed past MRT hours or the route is unavailable.
 
 ---
 
@@ -56,17 +56,17 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] 08:30–08:45 — Get ready / depart hotel
 - [ ] **Travel · 08:45–08:55 (~10 min)** — Start stop: Hotel 81 Star · End stop: 126 Dim Sum · Total travel time: **~10 min** (walk)
 - [ ] 09:00–10:00 — Breakfast: 126 Dim Sum (open 24h Sat–Sun)
-- [ ] **Travel · 10:00–10:20 (~20 min)** — Start stop: 126 Dim Sum · End stop: Gardens by the Bay · Total travel time: **~20 min** (Grab)
-- [ ] 10:20–14:00 — Gardens by the Bay
-  - [ ] 10:30–13:00 — Cloud Forest + Flower Dome
+- [ ] **Travel · 10:00–10:40 (~40 min)** — Start stop: 126 Dim Sum · End stop: Gardens by the Bay · Total travel time: **~40 min** (MRT + walk)
+- [ ] 10:40–14:00 — Gardens by the Bay
+  - [ ] 10:50–13:00 — Cloud Forest + Flower Dome
   - [ ] 13:00–14:00 — Disney Garden of Wonder (Floral Fantasy)
-- [ ] **Travel · 14:00–14:10 (~10 min)** — Start stop: Gardens by the Bay · End stop: ArtScience Museum · Total travel time: **~10 min** (Grab)
-- [ ] 14:10–14:40 — ArtScience Museum exterior photo stop (free; paid museum entry optional)
-- [ ] **Travel · 14:40–14:45 (~5 min)** — Start stop: ArtScience Museum · End stop: Louis Vuitton Island Store · Total travel time: **~5 min** (walk)
-- [ ] 14:45–15:25 — Louis Vuitton Island Store (free entry; glass pavilion photo stop, air-conditioned)
-- [ ] **Travel · 15:25–15:45 (~20 min)** — Start stop: Louis Vuitton Island Store · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
-- [ ] 15:45–18:10 — Rest at hotel
-- [ ] **Travel · 18:10–18:30 (~20 min)** — Start stop: Hotel 81 Star · End stop: Christmas Wonderland (Gardens by the Bay) · Total travel time: **~20 min** (Grab)
+- [ ] **Travel · 14:00–14:20 (~20 min)** — Start stop: Gardens by the Bay · End stop: ArtScience Museum · Total travel time: **~20 min** (walk)
+- [ ] 14:20–14:45 — ArtScience Museum exterior photo stop (free; paid museum entry optional)
+- [ ] **Travel · 14:45–14:50 (~5 min)** — Start stop: ArtScience Museum · End stop: Louis Vuitton Island Store · Total travel time: **~5 min** (walk)
+- [ ] 14:50–15:25 — Louis Vuitton Island Store (free entry; glass pavilion photo stop, air-conditioned)
+- [ ] **Travel · 15:25–16:00 (~35 min)** — Start stop: Louis Vuitton Island Store · End stop: Hotel 81 Star · Total travel time: **~35 min** (MRT + walk)
+- [ ] 16:00–17:50 — Rest at hotel
+- [ ] **Travel · 17:50–18:30 (~40 min)** — Start stop: Hotel 81 Star · End stop: Christmas Wonderland (Gardens by the Bay) · Total travel time: **~40 min** (MRT + walk)
 - [ ] 18:30–19:30 — Christmas Wonderland (market + lights)
 - [ ] **Travel · 19:30–19:45 (~10 min)** — Start stop: Christmas Wonderland · End stop: Supertree Grove · Total travel time: **~10 min** (walk; 15-min block includes buffer)
 - [ ] 19:45–20:00 — Garden Rhapsody light show (free)
@@ -74,9 +74,12 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] 20:05–20:45 — Dinner + cocktail at Hopscotch (Gardens by the Bay)
 - [ ] **Travel · 20:45–20:52 (~7 min)** — Start stop: Hopscotch · End stop: Marina Bay Sands Event Plaza · Total travel time: **~7 min** (walk)
 - [ ] 21:00–21:15 — Spectra light & water show (free)
-- [ ] **Travel · 21:15–21:40 (~25 min)** — Start stop: Marina Bay Sands Event Plaza · End stop: Hotel 81 Star · Total travel time: **~25 min** (Grab incl. pickup wait)
+- [ ] **Travel · 21:15–21:50 (~35 min)** — Start stop: Marina Bay Sands Event Plaza · End stop: Hotel 81 Star · Total travel time: **~35 min** (MRT + walk)
+- [ ] ~21:50 — Arrive hotel
 
 > Note: Garden Rhapsody (19:45 & 20:45) and Spectra (20:00 & 21:00) overlap if you try the late Rhapsody — this plan uses the 19:45 Rhapsody so you reach Spectra's 21:00 show on time.
+>
+> **Day 2 transit:** MRT/walk all day — Aljunied (EW9) ↔ Bugis (EW12/DT14) ↔ Bayfront (DT16). After Spectra at 21:15, MRT from Bayfront still runs (last train ~23:30), so no Grab needed.
 
 ---
 
@@ -102,7 +105,7 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] **Travel · 20:20–21:40 (~1h20)** — Start stop: Central Beach Bazaar · End stop: Hotel 81 Star · Total travel time: **~1h20** (walk + Sentosa Express + MRT)
 - [ ] ~21:40 — Arrive hotel
 
-> **Return after Wings of Time:** Sentosa Express outbound to VivoCity is free and runs until midnight. After the 19:40 show you reach the hotel around 21:40 — plenty of buffer. If the Beach Station queue is very long, board at Imbiah or Resorts World. Fallback: Grab from VivoCity (~S$20–26).
+> **Return after Wings of Time:** Sentosa Express outbound to VivoCity is free and runs until midnight. After the 19:40 show you reach the hotel around 21:40 — plenty of buffer. If the Beach Station queue is very long, board at Imbiah or Resorts World. Fallback: continue by MRT from HarbourFront (last trains ~23:55); Grab only if MRT/bus has stopped.
 >
 > **USS entry time check:** the ketnoi order lists USS as 13:05–19:45; this revised plan enters USS around 13:50. USS dated one-day tickets normally allow entry any time on the chosen date, but if 13:05 is a fixed entry slot, message ketnoi/USS to confirm or change it before the trip.
 >
@@ -110,13 +113,13 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 >
 > **Wings of Time reservation (do before trip):** from 1 Oct 2026, dated/slot tickets require a confirmed reservation for date + showtime — reserve **Mon 28 Dec, 19:40** via the reservation link on the Sentosa/Mount Faber ticket page (gates open 19:25, free seating first-come). Food/drink is not allowed inside the show — have the Funpass snack after the show.
 >
-> **07:50 departure — enough time for 09:00 Oceanarium?** Yes: total door-to-door is **~1h10** (MRT + Sentosa Express + walk). Leaving at 07:50 gets you to the Oceanarium around **08:55–09:00**, ready for the 09:00 opening. A later Grab to VivoCity (~08:00, 13–18 min) also works if you prefer 10–15 min more sleep. EZ-Link fare ~S$2.20/pax; Sentosa Express S$4 is covered by your ticket.
+> **07:50 departure — enough time for 09:00 Oceanarium?** Yes: total door-to-door is **~1h10** (MRT + Sentosa Express + walk). Leaving at 07:50 gets you to the Oceanarium around **08:55–09:00**, ready for the 09:00 opening. EZ-Link fare ~S$2.20/pax; Sentosa Express S$4 is covered by your ticket.
 >
 > **Harry Potter (reserve 11:30):** Super Peak ticket ×2 purchased (flexible date / valid any day). Reserve the **11:30 timeslot** at sentosa.com.sg/sentosareservation for Mon 28 Dec (HP hours 11am–10pm, last entry 8pm; half-hour slots). Arrive WEAVE B1 by ~11:15. Official visit duration is **45–60 min**; no time limit inside but aim to exit by ~12:30 for 4D. If the 11:30 reservation is unavailable, the ticket is **first-come-first-served** — join the queue from ~10:45 for the 11:00 opening, or fall back to a 12:00 slot with the original Oceanarium timing (10:00–11:50).
 >
 > **4D AdventureLand (Sentosa Discovery Choice Pass):** Free pass for 2 — **one 4D ride per person**, not the 4-in-1 combo; some passes restrict the choice to Chaos in Wonderland 4D, so check the e-ticket. Exchange the e-ticket for a physical ticket at a Sentosa ticketing counter (VivoCity L3, Resorts World Station, Imbiah Lookout, Beach Station, or Sensoryscape) — bring passports; some hotel versions also require hotel key/booking confirmation, and some say Beach Station only. Suggested: redeem at Resorts World Station on arrival or at Imbiah Lookout before the ride. Holiday hours Dec 21–Jan 1: **11am–7pm, last admission 6pm**; it is at Imbiah Lookout (51B Imbiah Road).
 >
-> **Grab vs MRT:** The plan uses MRT + Sentosa Express (~1h10 door-to-door). Grab straight to VivoCity is the fallback for a slower start. RWS taxi surcharge is S$3 at all times; Sentosa gantry fee is S$2 after 5:01pm (S$6 during 7–11:29am and 1:31–5pm).
+> **Day 3 transit & Grab fallback:** The plan uses MRT + Sentosa Express (~1h10 door-to-door). If you are running very late, or the MRT/Sentosa Express is disrupted, Grab straight to VivoCity is the fallback (RWS taxi surcharge S$3 at all times; Sentosa gantry fee S$2 after 5:01pm, S$6 during 7–11:29am and 1:31–5pm).
 
 ---
 
@@ -124,29 +127,31 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 > **Free-photo priority:** most stops today are free — CapitaSpring Sky Garden, Merlion Park, Victoria Theatre exterior, Raffles Singapore grounds, Chinatown and Marina One. Shikar lunch and SUSHISAMBA sunset dinner are the two paid food stops; book both ahead. SUSHISAMBA dress code is smart casual (men: no shorts or open-toe shoes). CapitaSpring's morning public slot is 8:30–10:30am; some weekdays require advance booking.
 
-- [ ] 08:00–08:30 — Quick breakfast near hotel
-- [ ] **Travel · 08:30–08:45 (~15 min)** — Start stop: Hotel 81 Star · End stop: CapitaSpring · Total travel time: **~15 min** (Grab)
+- [ ] 07:45–08:15 — Quick breakfast near hotel
+- [ ] **Travel · 08:15–08:45 (~30 min)** — Start stop: Hotel 81 Star · End stop: CapitaSpring · Total travel time: **~30 min** (MRT + walk)
 - [ ] 08:45–10:00 — CapitaSpring Sky Garden & Green Oasis (free; L51 Sky Garden + L17–20 Green Oasis)
 - [ ] **Travel · 10:00–10:15 (~15 min)** — Start stop: CapitaSpring · End stop: Merlion Park · Total travel time: **~15 min** (walk)
 - [ ] 10:15–10:45 — Merlion Park (free photo stop by the bay)
 - [ ] **Travel · 10:45–10:55 (~10 min)** — Start stop: Merlion Park · End stop: Victoria Theatre · Total travel time: **~10 min** (walk)
 - [ ] 10:55–11:20 — Victoria Theatre (free exterior / 54m clock tower photos)
 - [ ] **Travel · 11:20–11:35 (~15 min)** — Start stop: Victoria Theatre · End stop: Raffles Singapore · Total travel time: **~15 min** (walk)
-- [ ] 11:35–12:15 — Raffles Singapore (free lobby, courtyards & gardens; Long Bar/dining paid)
-- [ ] **Travel · 12:15–12:30 (~15 min)** — Start stop: Raffles Singapore · End stop: Shikar (Maxwell Reserve) · Total travel time: **~15 min** (Grab)
+- [ ] 11:35–12:05 — Raffles Singapore (free lobby, courtyards & gardens; Long Bar/dining paid)
+- [ ] **Travel · 12:05–12:30 (~25 min)** — Start stop: Raffles Singapore · End stop: Shikar (Maxwell Reserve) · Total travel time: **~25 min** (MRT + walk)
 - [ ] 12:30–14:00 — Lunch: Shikar (fine Indian dining; lunch daily 12–3pm, last order 2:30pm)
 - [ ] **Travel · 14:00–14:10 (~10 min)** — Start stop: Shikar · End stop: Chinatown · Total travel time: **~10 min** (walk)
 - [ ] 14:10–15:30 — Chinatown free photo walk (Pagoda / Smith / Temple / Trengganu streets, Buddha Tooth Relic Temple, lanterns)
-- [ ] **Travel · 15:30–15:50 (~20 min)** — Start stop: Chinatown · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
-- [ ] 15:50–17:45 — Rest at hotel
-- [ ] **Travel · 17:45–18:00 (~15 min)** — Start stop: Hotel 81 Star · End stop: SUSHISAMBA (Level 52, Capital Tower) · Total travel time: **~15 min** (Grab)
+- [ ] **Travel · 15:30–16:10 (~40 min)** — Start stop: Chinatown · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
+- [ ] 16:10–17:25 — Rest at hotel
+- [ ] **Travel · 17:25–18:00 (~35 min)** — Start stop: Hotel 81 Star · End stop: SUSHISAMBA (Level 52, Capital Tower) · Total travel time: **~35 min** (MRT + walk)
 - [ ] 18:00–19:45 — Dinner: SUSHISAMBA Singapore (skyline sunset view; smart casual; book ahead)
 - [ ] **Travel · 19:45–19:55 (~10 min)** — Start stop: SUSHISAMBA · End stop: Marina One · Total travel time: **~10 min** (walk)
 - [ ] 19:55–20:25 — Marina One — The Green Heart (free, open 24/7; architecture & garden photos after dark)
-- [ ] **Travel · 20:25–20:45 (~20 min)** — Start stop: Marina One · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
-- [ ] ~20:45 — Arrive hotel
+- [ ] **Travel · 20:25–21:05 (~40 min)** — Start stop: Marina One · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
+- [ ] ~21:05 — Arrive hotel
 
-> **Optional nightcap:** temper. Wine Room & Lounge (Mondrian Duxton, 83 Neil Rd) is open Tue 5pm–1am and is ~1.2 km / ~5 min Grab from Marina One if you want a drink after dinner.
+> **Day 4 transit:** Aljunied (EW9) → Raffles Place → walk to CapitaSpring; Raffles Singapore → walk to City Hall (EW13) → Tanjong Pagar (EW15) → walk to Shikar; Chinatown (DT19) → Bugis (DT14/EW12) → Aljunied (EW9); Aljunied → Raffles Place → Tanjong Pagar for SUSHISAMBA; Downtown (DT17) → Bugis → Aljunied after Marina One.
+>
+> **Optional nightcap:** temper. Wine Room & Lounge (Mondrian Duxton, 83 Neil Rd) is open Tue 5pm–1am and is ~1.2 km / ~15 min walk or ~5 min Grab from Marina One if you want a late-night drink.
 >
 > **National Gallery Singapore (S$20)** was on the earlier Day 5 plan and is now unplanned because today prioritizes free photo spots. Add it back only if you prefer air-conditioned museum time.
 
@@ -159,36 +164,41 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 > **National Gallery Singapore (S$20)** is optional only if you prefer air-conditioned museum time over the free outdoor stops. PORTALS (Fever exhibition) is closed permanently — it ran 1 Jun–2 Sep 2026 only.
 
 - [ ] 07:45–08:15 — Quick breakfast near hotel
-- [ ] **Travel · 08:15–08:30 (~15 min)** — Start stop: Hotel 81 Star · End stop: Joo Chiat Road · Total travel time: **~15 min** (Grab)
-- [ ] 08:30–09:30 — Joo Chiat Road (colorful Peranakan shophouses, Koon Seng Road; free street photos)
-- [ ] **Travel · 09:30–09:50 (~20 min)** — Start stop: Joo Chiat Road · End stop: Haji Lane · Total travel time: **~20 min** (Grab)
-- [ ] 09:50–10:50 — Haji Lane (street art/murals; shops open ~10am)
-- [ ] **Travel · 10:50–11:00 (~10 min)** — Start stop: Haji Lane · End stop: Bugis Street · Total travel time: **~10 min** (walk)
-- [ ] 11:00–11:50 — Bugis Street (free entry; market stalls mostly open from ~10–11am)
-- [ ] **Travel · 11:50–12:05 (~15 min)** — Start stop: Bugis Street · End stop: Song Fa Bak Kut Teh · Total travel time: **~15 min** (Grab)
-- [ ] 12:05–13:05 — Lunch: Song Fa Bak Kut Teh (opens 11am; arrive before peak)
-- [ ] **Travel · 13:05–13:20 (~15 min)** — Start stop: Song Fa Bak Kut Teh · End stop: Fort Canning Park · Total travel time: **~15 min** (walk)
-- [ ] 13:20–14:20 — Fort Canning Park (free; Tree Tunnel, Fort Gate, Spice Garden)
+- [ ] **Travel · 08:15–08:55 (~40 min)** — Start stop: Hotel 81 Star · End stop: Joo Chiat Road · Total travel time: **~40 min** (Bus 33 + walk)
+- [ ] 08:55–09:40 — Joo Chiat Road (colorful Peranakan shophouses, Koon Seng Road; free street photos)
+- [ ] **Travel · 09:40–10:20 (~40 min)** — Start stop: Joo Chiat Road · End stop: Haji Lane · Total travel time: **~40 min** (Bus 33 + walk)
+- [ ] 10:20–11:00 — Haji Lane (street art/murals; shops open ~10am)
+- [ ] **Travel · 11:00–11:10 (~10 min)** — Start stop: Haji Lane · End stop: Bugis Street · Total travel time: **~10 min** (walk)
+- [ ] 11:10–11:50 — Bugis Street (free entry; market stalls mostly open from ~10–11am)
+- [ ] **Travel · 11:50–12:15 (~25 min)** — Start stop: Bugis Street · End stop: Song Fa Bak Kut Teh · Total travel time: **~25 min** (Bus 33 + walk)
+- [ ] 12:15–13:10 — Lunch: Song Fa Bak Kut Teh (opens 11am; arrive before peak)
+- [ ] **Travel · 13:10–13:25 (~15 min)** — Start stop: Song Fa Bak Kut Teh · End stop: Fort Canning Park · Total travel time: **~15 min** (walk)
+- [ ] 13:25–14:20 — Fort Canning Park (free; Tree Tunnel, Fort Gate, Spice Garden)
 - [ ] **Travel · 14:20–14:35 (~15 min)** — Start stop: Fort Canning Park · End stop: CHIJMES · Total travel time: **~15 min** (walk)
 - [ ] 14:35–15:15 — CHIJMES (free courtyard & white Gothic chapel photos)
-- [ ] **Travel · 15:15–15:35 (~20 min)** — Start stop: CHIJMES · End stop: Hotel 81 Star · Total travel time: **~20 min** (Grab)
-- [ ] 15:35–17:45 — Rest at hotel
+- [ ] **Travel · 15:15–15:50 (~35 min)** — Start stop: CHIJMES · End stop: Hotel 81 Star · Total travel time: **~35 min** (Bus 2 + walk)
+- [ ] 15:50–17:45 — Rest at hotel
 - [ ] **Travel · 17:45–17:55 (~10 min)** — Start stop: Hotel 81 Star · End stop: Lor 9 Frog Porridge · Total travel time: **~10 min** (walk)
 - [ ] 18:00–19:00 — Dinner: Lor 9 Frog Porridge
 - [ ] **Travel · 19:00–19:10 (~10 min)** — Start stop: Lor 9 Frog Porridge · End stop: Hotel 81 Star · Total travel time: **~10 min** (walk)
 - [ ] ~19:10 — Arrive hotel
 
+> **Day 5 transit:** Bus 33 eastbound from Kallang Stn / Aft Geylang Rd (Sims Way) → alight Aft Koon Seng Rd (Tembeling Rd), ~4 min walk to Joo Chiat Rd. From Joo Chiat Rd board Bus 33 westbound at Bef Koon Seng Rd → Bugis Stn Exit B for Haji Lane; same stop → Opp Clarke Quay Stn for Song Fa. CHIJMES → Hotel Grand Pacific (Victoria St, ~3 min walk) on Bus 2 → Aft Aljunied Stn, then ~8 min walk to hotel.
+
 ---
 
 ## Day 6 — Dec 31 (Thu) — Departure
 
-- [ ] 08:30–08:45 — Get ready / depart hotel
-- [ ] **Travel · 08:45–09:00 (~15 min)** — Start stop: Hotel 81 Star · End stop: Chin Mee Chin Confectionery · Total travel time: **~15 min** (Grab)
-- [ ] 09:00–10:00 — Breakfast: Chin Mee Chin (kaya toast, Katong)
-- [ ] **Travel · 10:00–10:15 (~15 min)** — Start stop: Chin Mee Chin Confectionery · End stop: Hotel 81 Star · Total travel time: **~15 min** (Grab)
-- [ ] 10:15–10:30 — Check out
-- [ ] **Travel · 10:30–10:55 (~25 min)** — Start stop: Hotel 81 Star · End stop: Changi Airport T3 · Total travel time: **~25 min** (Grab)
+- [ ] 07:45–08:00 — Get ready / depart hotel
+- [ ] **Travel · 08:00–08:35 (~35 min)** — Start stop: Hotel 81 Star · End stop: Chin Mee Chin Confectionery · Total travel time: **~35 min** (Bus 40 + walk)
+- [ ] 08:35–09:25 — Breakfast: Chin Mee Chin (kaya toast, Katong)
+- [ ] **Travel · 09:25–09:55 (~30 min)** — Start stop: Chin Mee Chin Confectionery · End stop: Hotel 81 Star · Total travel time: **~30 min** (Bus 40 + walk)
+- [ ] 09:55–10:10 — Check out
+- [ ] **Travel · 10:10–10:55 (~45 min)** — Start stop: Hotel 81 Star · End stop: Changi Airport T3 · Total travel time: **~45 min** (MRT + walk)
+- [ ] ~10:55 — Arrive Changi Airport T3 (~3h before flight)
 - [ ] 13:50–15:00 — SIN → SGN (Singapore Airlines)
+
+> **Day 6 transit:** Bus 40 from Aft Aljunied Stn (Sims Ave) → alight Opp The Holy Family Ch (East Coast Rd), right by Chin Mee Chin. Return from The Holy Family Ch → Aft Lor 28 Geylang (Geylang Rd), then ~5 min walk to hotel. Hotel → Changi T3: walk to Aljunied (EW9) → Tanah Merah (EW4) → transfer to Changi Airport (CG2), then walk to T3; allow ~45 min with luggage.
 
 ---
 
