@@ -121,6 +121,9 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
 .wl-card .wl-emoji { font-size: 1.3rem; flex-shrink: 0; }
 .wl-card .wl-info { flex: 1; min-width: 0; }
 .wl-card .wl-name { font-size: 0.85rem; font-weight: 600; color: #f1f5f9; margin-bottom: 2px; }
+.wl-plan-badge { display: inline-block; font-size: 0.6rem; font-weight: 600; color: #86efac; background: #052e16; border: 1px solid #22c55e; border-radius: 999px; padding: 1px 6px; margin-left: 5px; vertical-align: middle; white-space: nowrap; line-height: 1.4; }
+.wl-card[data-plan-day] { border-color: #166534; }
+.wl-location-block .wl-card.parent[data-plan-day] { border: none; }
 .wl-card .wl-loc { font-size: 0.75rem; color: #94a3b8; }
 .wl-card .wl-dist { font-size: 0.7rem; color: #60a5fa; margin-top: 4px; }
 .wl-card .wl-coord { font-size: 0.65rem; color: #475569; font-family: monospace; margin-top: 2px; }
@@ -373,7 +376,7 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
       <span class="time">10:20–14:00</span>
     </div>
     <div class="sub-events open">
-      <div class="stop" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Cloud_Forest_Singapore.jpg/500px-Cloud_Forest_Singapore.jpg" data-caption="Cloud Forest — Gardens by the Bay">
+      <div class="stop" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cloud_Forest%2C_Gardens_by_the_Bay%2C_Singapore.jpg/500px-Cloud_Forest%2C_Gardens_by_the_Bay%2C_Singapore.jpg" data-caption="Cloud Forest — Gardens by the Bay">
         <span class="emoji">🌿</span>
         <span class="name">Cloud Forest + Flower Dome (mát lạnh)</span>
         <span class="time">10:30–13:00</span>
@@ -732,12 +735,12 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
 
 <div class="wishlist">
   <h2>Danh sách yêu thích — Cần sắp xếp</h2>
-  <p class="wl-sub">Những nơi muốn đến, kéo vào ngày bất kỳ khi sẵn sàng</p>
+  <p class="wl-sub">Những nơi muốn đến, kéo vào ngày bất kỳ khi sẵn sàng · <span class="wl-plan-badge">✅ Trong lịch</span> = đã có trong lịch trình</p>
   <div class="wishlist-grid">
-    <div class="wl-card" data-address="30 Sentosa Gateway, Singapore 098140" data-dist="~11 km from hotel · ~45 min MRT + Sentosa Express" data-time="Daily 10am–9pm (Dec 28: 10am–9pm)" data-price="💰 ~S$92/người (vé vào cổng; Express Pass mua thêm)" data-gmaps="https://www.google.com/maps/search/Universal+Studios+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Universal_Globe_Singapore.jpg/500px-Universal_Globe_Singapore.jpg" data-video="https://www.youtube.com/watch?v=kkqyRLX2PGk" data-caption="Universal Studios Singapore — Sentosa Island">
+    <div class="wl-card" data-plan-day="3" data-address="30 Sentosa Gateway, Singapore 098140" data-dist="~11 km from hotel · ~45 min MRT + Sentosa Express" data-time="Daily 10am–9pm (Dec 28: 10am–9pm)" data-price="💰 ~S$92/người (vé vào cổng; Express Pass mua thêm)" data-gmaps="https://www.google.com/maps/search/Universal+Studios+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Universal_Globe_Singapore.jpg/500px-Universal_Globe_Singapore.jpg" data-video="https://www.youtube.com/watch?v=kkqyRLX2PGk" data-caption="Universal Studios Singapore — Sentosa Island">
       <span class="wl-emoji">🎢</span>
       <div class="wl-info">
-        <div class="wl-name">Universal Studios Singapore</div>
+        <div class="wl-name">Universal Studios Singapore <span class="wl-plan-badge">✅ Trong lịch · Day 3</span></div>
         <div class="wl-loc">30 Sentosa Gateway, Singapore 098140</div>
         <div class="wl-dist">~11 km from hotel · ~45 min MRT + Sentosa Express</div>
         <div class="wl-time">🕐 Daily 10am–9pm (Dec 28: 10am–9pm)</div>
@@ -748,10 +751,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="wl-video-btn">▶ Xem video</div>
       </div>
     </div>
-    <div class="wl-card" data-address="24 Sentosa Gateway, Sentosa Island, Singapore 098137" data-dist="~11.7 km from hotel · ~45 min MRT + Sentosa Express" data-time="Daily 9am–9pm (Dec 2026; closed Dec 5, 15, 16 · early close 4pm Dec 11, 12, 14, 17, 30)" data-price="💰 From S$55/người lớn · S$43 trẻ em/người cao tuổi" data-gmaps="https://www.google.com/maps/search/Singapore+Oceanarium+Sentosa" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Resorts_World_Sentosa.jpg/500px-Resorts_World_Sentosa.jpg" data-video="https://www.youtube.com/watch?v=j0RCoul2rII" data-caption="Singapore Oceanarium — Resorts World Sentosa">
+    <div class="wl-card" data-plan-day="3" data-address="24 Sentosa Gateway, Sentosa Island, Singapore 098137" data-dist="~11.7 km from hotel · ~45 min MRT + Sentosa Express" data-time="Daily 9am–9pm (Dec 2026; closed Dec 5, 15, 16 · early close 4pm Dec 11, 12, 14, 17, 30)" data-price="💰 From S$55/người lớn · S$43 trẻ em/người cao tuổi" data-gmaps="https://www.google.com/maps/search/Singapore+Oceanarium+Sentosa" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Resorts_World_Sentosa.jpg/500px-Resorts_World_Sentosa.jpg" data-video="https://www.youtube.com/watch?v=j0RCoul2rII" data-caption="Singapore Oceanarium — Resorts World Sentosa">
       <span class="wl-emoji">🐠</span>
       <div class="wl-info">
-        <div class="wl-name">Singapore Oceanarium</div>
+        <div class="wl-name">Singapore Oceanarium <span class="wl-plan-badge">✅ Trong lịch · Day 3</span></div>
         <div class="wl-loc">24 Sentosa Gateway, Sentosa Island, Singapore 098137</div>
         <div class="wl-dist">~11.7 km from hotel · ~45 min MRT + Sentosa Express</div>
         <div class="wl-time">🕐 Daily 9am–9pm (Dec 2026)</div>
@@ -762,10 +765,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="wl-video-btn">▶ Xem video</div>
       </div>
     </div>
-    <div class="wl-card" data-address="WEAVE B1, Resorts World Sentosa, 8 Sentosa Gateway, Singapore 098269" data-dist="~11.5 km from hotel · ~14 min drive" data-time="Daily 11am–10pm (last entry 8pm · half-hour slots)" data-price="✅ ĐÃ MUA — Super Peak (ngày linh hoạt, 2 vé)" data-gmaps="https://www.google.com/maps/search/Harry+Potter+Visions+of+Magic+Singapore" data-img="https://dejiki.com/wp-content/uploads/2024/11/Harry-Potter-Visions-of-Magic-Singapore-The-Knight-Bus2.jpg" data-video="https://www.youtube.com/watch?v=Ru-_h3VDjm4" data-caption="Harry Potter: Visions of Magic — Resorts World Sentosa">
+    <div class="wl-card" data-plan-day="3" data-address="WEAVE B1, Resorts World Sentosa, 8 Sentosa Gateway, Singapore 098269" data-dist="~11.5 km from hotel · ~14 min drive" data-time="Daily 11am–10pm (last entry 8pm · half-hour slots)" data-price="✅ ĐÃ MUA — Super Peak (ngày linh hoạt, 2 vé)" data-gmaps="https://www.google.com/maps/search/Harry+Potter+Visions+of+Magic+Singapore" data-img="https://dejiki.com/wp-content/uploads/2024/11/Harry-Potter-Visions-of-Magic-Singapore-The-Knight-Bus2.jpg" data-video="https://www.youtube.com/watch?v=Ru-_h3VDjm4" data-caption="Harry Potter: Visions of Magic — Resorts World Sentosa">
       <span class="wl-emoji">⚡</span>
       <div class="wl-info">
-        <div class="wl-name">Harry Potter: Visions of Magic</div>
+        <div class="wl-name">Harry Potter: Visions of Magic <span class="wl-plan-badge">✅ Trong lịch · Day 3</span></div>
         <div class="wl-loc">WEAVE B1, Resorts World Sentosa, 8 Sentosa Gateway, Singapore 098269</div>
         <div class="wl-dist">~11.5 km from hotel · ~14 min drive</div>
         <div class="wl-time">🕐 Daily 11am–10pm (last entry 8pm · half-hour slots)</div>
@@ -776,10 +779,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="wl-video-btn">▶ Xem video</div>
       </div>
     </div>
-    <div class="wl-card" data-address="Siloso Beach View, Singapore 098604" data-dist="~11.6 km from hotel · ~15 min drive" data-time="Daily 7:40pm &amp; 8:40pm (arrive 30–45 min early)" data-price="💰 From S$22/người" data-gmaps="https://www.google.com/maps/search/Wings+of+Time+Sentosa" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Wings_of_Time_Fireworks_Symphony.jpg/500px-Wings_of_Time_Fireworks_Symphony.jpg" data-video="https://www.youtube.com/watch?v=VQ4fHx1eVLA" data-caption="Wings of Time — Siloso Beach, Sentosa">
+    <div class="wl-card" data-plan-day="3" data-address="Siloso Beach View, Singapore 098604" data-dist="~11.6 km from hotel · ~15 min drive" data-time="Daily 7:40pm &amp; 8:40pm (arrive 30–45 min early)" data-price="💰 From S$22/người" data-gmaps="https://www.google.com/maps/search/Wings+of+Time+Sentosa" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Wings_of_Time_Fireworks_Symphony.jpg/500px-Wings_of_Time_Fireworks_Symphony.jpg" data-video="https://www.youtube.com/watch?v=VQ4fHx1eVLA" data-caption="Wings of Time — Siloso Beach, Sentosa">
       <span class="wl-emoji">🎆</span>
       <div class="wl-info">
-        <div class="wl-name">Wings of Time</div>
+        <div class="wl-name">Wings of Time <span class="wl-plan-badge">✅ Trong lịch · Day 3</span></div>
         <div class="wl-loc">Siloso Beach View, Sentosa, Singapore 098604</div>
         <div class="wl-dist">~11.6 km from hotel · ~15 min drive</div>
         <div class="wl-time">🕐 Daily 7:40pm &amp; 8:40pm (arrive 30–45 min early)</div>
@@ -791,10 +794,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
       </div>
     </div>
 
-    <div class="wl-card" data-address="Clifford Pier, 1 Fullerton Promenade, Singapore 049215" data-dist="~4.8 km from hotel · ~10 min Grab" data-time="24/7 outdoor public space" data-price="💰 Miễn phí" data-gmaps="https://www.google.com/maps/search/Merlion+Park+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Singapore_Mini_Merlion.JPG/500px-Singapore_Mini_Merlion.JPG" data-video="https://www.youtube.com/watch?v=qaOnCIZ_1eY" data-caption="Merlion Park — Singapore Downtown Core">
+    <div class="wl-card" data-plan-day="5" data-address="Clifford Pier, 1 Fullerton Promenade, Singapore 049215" data-dist="~4.8 km from hotel · ~10 min Grab" data-time="24/7 outdoor public space" data-price="💰 Miễn phí" data-gmaps="https://www.google.com/maps/search/Merlion+Park+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Singapore_Mini_Merlion.JPG/500px-Singapore_Mini_Merlion.JPG" data-video="https://www.youtube.com/watch?v=qaOnCIZ_1eY" data-caption="Merlion Park — Singapore Downtown Core">
       <span class="wl-emoji">🦁</span>
       <div class="wl-info">
-        <div class="wl-name">Merlion Park</div>
+        <div class="wl-name">Merlion Park <span class="wl-plan-badge">✅ Trong lịch · Day 5</span></div>
         <div class="wl-loc">Clifford Pier, 1 Fullerton Promenade, Singapore 049215</div>
         <div class="wl-dist">~4.8 km from hotel · ~10 min Grab</div>
         <div class="wl-time">🕐 24/7 outdoor public space</div>
@@ -805,10 +808,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
       </div>
     </div>
 
-    <div class="wl-card" data-address="1 St Andrew's Road, Singapore 178957" data-dist="~5 km from hotel · ~12 min Grab" data-time="Daily 10am–7pm (last admission 6:30pm)" data-price="💰 ~S$20/người lớn quốc tế · miễn phí công dân/PR" data-gmaps="https://www.google.com/maps/search/National+Gallery+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Former_City_Hall%2C_National_Gallery_Singapore%2C_October_2025.jpg/500px-Former_City_Hall%2C_National_Gallery_Singapore%2C_October_2025.jpg" data-caption="National Gallery Singapore — Former City Hall">
+    <div class="wl-card" data-plan-day="5" data-address="1 St Andrew's Road, Singapore 178957" data-dist="~5 km from hotel · ~12 min Grab" data-time="Daily 10am–7pm (last admission 6:30pm)" data-price="💰 ~S$20/người lớn quốc tế · miễn phí công dân/PR" data-gmaps="https://www.google.com/maps/search/National+Gallery+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Former_City_Hall%2C_National_Gallery_Singapore%2C_October_2025.jpg/500px-Former_City_Hall%2C_National_Gallery_Singapore%2C_October_2025.jpg" data-caption="National Gallery Singapore — Former City Hall">
       <span class="wl-emoji">🖼️</span>
       <div class="wl-info">
-        <div class="wl-name">National Gallery Singapore</div>
+        <div class="wl-name">National Gallery Singapore <span class="wl-plan-badge">✅ Trong lịch · Day 5</span></div>
         <div class="wl-loc">1 St Andrew's Road, Singapore 178957</div>
         <div class="wl-dist">~5 km from hotel · ~7 min walk from Merlion</div>
         <div class="wl-time">🕐 Daily 10am–7pm (last admission 6:30pm)</div>
@@ -818,10 +821,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="wl-event-desc">Bảo tàng nghệ thuật lớn nhất Singapore trong toà City Hall &amp; Old Supreme Court cải tạo — máy lạnh, nhiều phòng trưng bày nghệ thuật Đông Nam Á hiện đại. Thay thế PORTALS (đã đóng từ 2/9/2026). Cách Merlion Park 0.55 km (~7 min đi bộ). Đến Day 5 13:00–15:00.</div>
       </div>
     </div>
-    <div class="wl-card" data-address="Haji Lane, Kampong Glam, Singapore" data-dist="~3.2 km from hotel · ~10 min Grab" data-time="24/7 · Shops typically 10am-9pm" data-price="💰 Miễn phí vào cửa" data-gmaps="https://www.google.com/maps/search/Haji+Lane+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Haji_Lane%2C_November_2016.jpg/500px-Haji_Lane%2C_November_2016.jpg" data-video="https://www.youtube.com/watch?v=sq0fi9y9iKY" data-caption="Haji Lane — Kampong Glam, Singapore">
+    <div class="wl-card" data-plan-day="5" data-address="Haji Lane, Kampong Glam, Singapore" data-dist="~3.2 km from hotel · ~10 min Grab" data-time="24/7 · Shops typically 10am-9pm" data-price="💰 Miễn phí vào cửa" data-gmaps="https://www.google.com/maps/search/Haji+Lane+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Haji_Lane%2C_November_2016.jpg/500px-Haji_Lane%2C_November_2016.jpg" data-video="https://www.youtube.com/watch?v=sq0fi9y9iKY" data-caption="Haji Lane — Kampong Glam, Singapore">
       <span class="wl-emoji">🎨</span>
       <div class="wl-info">
-        <div class="wl-name">Haji Lane — Kampong Glam</div>
+        <div class="wl-name">Haji Lane — Kampong Glam <span class="wl-plan-badge">✅ Trong lịch · Day 5</span></div>
         <div class="wl-loc">Haji Lane, Kampong Glam, Singapore</div>
         <div class="wl-dist">~3.2 km from hotel · ~10 min Grab</div>
         <div class="wl-time">🕐 24/7 · Shops typically 10am-9pm</div>
@@ -831,10 +834,10 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="wl-video-btn">▶ Xem video</div>
       </div>
     </div>
-    <div class="wl-card" data-address="Event Plaza, Marina Bay Sands, 10 Bayfront Ave, Singapore 018956" data-dist="~5.3 km from hotel · ~10 min Grab" data-time="Nightly 8pm & 9pm · Free" data-price="💰 Miễn phí" data-gmaps="https://www.google.com/maps/search/Spectra+Light+and+Water+Show+Marina+Bay+Sands" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Singapore_%28SG%29%2C_Spectra_--_2019_--_4711.jpg/500px-Singapore_(SG),_Spectra_--_2019_--_4711.jpg" data-video="https://www.youtube.com/watch?v=si6HVnV078E" data-caption="Spectra — Light &amp; Water Show at Marina Bay Sands">
+    <div class="wl-card" data-plan-day="2" data-address="Event Plaza, Marina Bay Sands, 10 Bayfront Ave, Singapore 018956" data-dist="~5.3 km from hotel · ~10 min Grab" data-time="Nightly 8pm & 9pm · Free" data-price="💰 Miễn phí" data-gmaps="https://www.google.com/maps/search/Spectra+Light+and+Water+Show+Marina+Bay+Sands" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Singapore_%28SG%29%2C_Spectra_--_2019_--_4711.jpg/500px-Singapore_(SG),_Spectra_--_2019_--_4711.jpg" data-video="https://www.youtube.com/watch?v=si6HVnV078E" data-caption="Spectra — Light &amp; Water Show at Marina Bay Sands">
       <span class="wl-emoji">🌊</span>
       <div class="wl-info">
-        <div class="wl-name">Spectra — Light &amp; Water Show</div>
+        <div class="wl-name">Spectra — Light &amp; Water Show <span class="wl-plan-badge">✅ Trong lịch · Day 2</span></div>
         <div class="wl-loc">Event Plaza, Marina Bay Sands, 10 Bayfront Ave, Singapore 018956</div>
         <div class="wl-dist">~5.3 km from hotel · ~10 min Grab</div>
         <div class="wl-time">🕐 Nightly 8pm & 9pm · Free</div>
@@ -845,11 +848,11 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
       </div>
     </div>
     <div class="wl-location-block">
-      <div class="wl-card parent expanded" onclick="toggleSub(this)" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-gmaps="https://www.google.com/maps/search/Gardens+by+the+Bay+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-video="https://www.youtube.com/watch?v=vM7Kyya2Or0" data-caption="Gardens by the Bay — Singapore">
+      <div class="wl-card parent expanded" onclick="toggleSub(this)" data-plan-day="2" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-gmaps="https://www.google.com/maps/search/Gardens+by+the+Bay+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-video="https://www.youtube.com/watch?v=vM7Kyya2Or0" data-caption="Gardens by the Bay — Singapore">
         <span class="expand-icon">▶</span>
         <span class="wl-emoji">🌳</span>
         <div class="wl-info">
-          <div class="wl-name">Gardens by the Bay <span class="sub-count">3 hoạt động</span></div>
+          <div class="wl-name">Gardens by the Bay <span class="sub-count">4 hoạt động</span> <span class="wl-plan-badge">✅ Trong lịch · Day 2</span></div>
           <div class="wl-loc">18 Marina Gardens Dr, Singapore 018953</div>
           <div class="wl-dist">~8.5 km from hotel · ~15 min Grab</div>
           <div class="wl-coord">1.2818, 103.8640</div>
@@ -858,30 +861,38 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         </div>
       </div>
       <div class="wl-sub-events open">
-        <div class="wl-card" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-time="Daily 9am-9pm" data-price="💰 ~S$15/người (vé Floral Fantasy)" data-img="https://dejiki.com/wp-content/uploads/2026/06/Disney-Garden-of-Wonder-Floral-Fantasy-Gardens-by-the-Bay_fb1.jpg" data-video="https://www.youtube.com/watch?v=mlJG58mhF-k" data-caption="🏰 Disney Garden of Wonder — Gardens by the Bay">
+        <div class="wl-card" data-plan-day="2" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-time="Daily 9am–9pm (last entry 8pm Cloud Forest · 8:30pm Flower Dome)" data-price="💰 ~S$46/người lớn (2 nhà kính, non-resident)" data-gmaps="https://www.google.com/maps/search/Cloud+Forest+Flower+Dome+Gardens+by+the+Bay" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Cloud_Forest%2C_Gardens_by_the_Bay%2C_Singapore.jpg/500px-Cloud_Forest%2C_Gardens_by_the_Bay%2C_Singapore.jpg" data-caption="🌿 Cloud Forest + Flower Dome — Gardens by the Bay">
+          <span class="wl-emoji">🌿</span>
+          <div class="wl-info">
+            <div class="wl-name">Cloud Forest + Flower Dome <span class="wl-plan-badge">✅ Trong lịch · Day 2</span></div>
+            <div class="wl-coord">1.28388, 103.86603</div>
+            <div class="wl-event-desc">Hai nhà kính lớn nhất thế giới trong Gardens by the Bay: Cloud Forest có thác nước trong nhà 35m, Flower Dome trồng hoa theo mùa. Đã xếp vào Day 2 lúc 10:30–13:00 (~2h30). Vé người lớn không cư trú ~S$46 cho cả 2 nhà kính; mở daily 9am–9pm, last entry 8pm (Cloud Forest) / 8:30pm (Flower Dome).</div>
+          </div>
+        </div>
+        <div class="wl-card" data-plan-day="2" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-time="Daily 9am-9pm" data-price="💰 ~S$15/người (vé Floral Fantasy)" data-img="https://dejiki.com/wp-content/uploads/2026/06/Disney-Garden-of-Wonder-Floral-Fantasy-Gardens-by-the-Bay_fb1.jpg" data-video="https://www.youtube.com/watch?v=mlJG58mhF-k" data-caption="🏰 Disney Garden of Wonder — Gardens by the Bay">
           <span class="wl-emoji">🏰</span>
           <div class="wl-info">
-            <div class="wl-name">Disney Garden of Wonder</div>
+            <div class="wl-name">Disney Garden of Wonder <span class="wl-plan-badge">✅ Trong lịch · Day 2</span></div>
             <div class="wl-time">🕐 Daily 9am-9pm</div>
             <div class="wl-price">💰 ~S$15/người (vé Floral Fantasy)</div>
             <div class="wl-event-desc">Triển lãm hoa Disney tại Floral Fantasy — các nhân vật Disney kinh điển tái hiện bằng hoa tươi. 4 khu vực: Disney Princess Garden, Pixar Friends Garden, Mickey & Friends Garden, Marvel Heroes Garden. Không gian chụp ảnh lý tưởng, thích hợp cho cả người lớn và trẻ em.</div>
             <div class="wl-video-btn" data-video="https://www.youtube.com/watch?v=mlJG58mhF-k">▶ Xem video</div>
           </div>
         </div>
-        <div class="wl-card" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-time="Daily ~6:30pm–11pm (until Jan 1)" data-price="💰 ~S$12/người (ticketed)" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-video="https://www.youtube.com/watch?v=TQs7vlbXNMA" data-caption="🎄 Christmas Wonderland — Gardens by the Bay">
+        <div class="wl-card" data-plan-day="2" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-time="Daily ~6:30pm–11pm (until Jan 1)" data-price="💰 ~S$12/người (ticketed)" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-video="https://www.youtube.com/watch?v=TQs7vlbXNMA" data-caption="🎄 Christmas Wonderland — Gardens by the Bay">
           <span class="wl-emoji">🎄</span>
           <div class="wl-info">
-            <div class="wl-name">Christmas Wonderland</div>
+            <div class="wl-name">Christmas Wonderland <span class="wl-plan-badge">✅ Trong lịch · Day 2</span></div>
             <div class="wl-time">🕐 Daily ~6:30pm–11pm (until Jan 1)</div>
             <div class="wl-price">💰 ~S$12/người (ticketed)</div>
             <div class="wl-event-desc">Lễ hội Giáng sinh với cây thông Noel khổng lồ, chợ đêm, Gingerbread House, vòng quay ngựa gỗ, và trình diễn ánh sáng. Không khí lãng mạn và rực rỡ, thích hợp cho các cặp đôi.</div>
             <div class="wl-video-btn" data-video="https://www.youtube.com/watch?v=TQs7vlbXNMA">▶ Xem video</div>
           </div>
         </div>
-        <div class="wl-card" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-time="Daily 7:45pm & 8:45pm" data-price="💰 Miễn phí" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-video="https://www.youtube.com/watch?v=VrocGcTqAiE" data-caption="✨ Garden Rhapsody — Gardens by the Bay Supertree Grove">
+        <div class="wl-card" data-plan-day="2" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~15 min Grab" data-time="Daily 7:45pm & 8:45pm" data-price="💰 Miễn phí" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-video="https://www.youtube.com/watch?v=VrocGcTqAiE" data-caption="✨ Garden Rhapsody — Gardens by the Bay Supertree Grove">
           <span class="wl-emoji">✨</span>
           <div class="wl-info">
-            <div class="wl-name">Garden Rhapsody</div>
+            <div class="wl-name">Garden Rhapsody <span class="wl-plan-badge">✅ Trong lịch · Day 2</span></div>
             <div class="wl-time">🕐 Daily 7:45pm & 8:45pm</div>
             <div class="wl-price">💰 Miễn phí</div>
             <div class="wl-event-desc">Trình diễn âm thanh và ánh sáng tại Supertree Grove. Hàng ngàn đèn LED trên những siêu cây cao 50m đồng bộ theo nhạc, kéo dài ~15 phút. Một trong những trải nghiệm free đẹp nhất Singapore.</div>
@@ -902,6 +913,160 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="wl-coord">1.2935, 103.8570</div>
         <div class="wl-link"><a href="https://www.google.com/maps/search/EOY+Music+Comics+Arts+Festival+Suntec+Singapore" target="_blank">Xem trên Google Maps</a></div>
         <div class="wl-video-btn">▶ Xem video</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="1 Beach Road, Singapore 189673" data-dist="~3.5 km from hotel · ~10 min Grab" data-time="Hotel 24/7 · Long Bar daily 11am–11pm (last order 10:30pm)" data-price="💰 Miễn phí khuôn viên; ăn/uống trả phí" data-gmaps="https://www.google.com/maps/search/Raffles+Hotel+Singapore+1+Beach+Road" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Wikimania_Singapore_2023_118.jpg/500px-Wikimania_Singapore_2023_118.jpg" data-caption="Raffles Singapore — 1 Beach Road">
+      <span class="wl-emoji">🏛️</span>
+      <div class="wl-info">
+        <div class="wl-name">Raffles Singapore</div>
+        <div class="wl-loc">1 Beach Road, Singapore 189673</div>
+        <div class="wl-dist">~3.5 km from hotel · ~10 min Grab</div>
+        <div class="wl-time">🕐 Hotel 24/7 · Long Bar daily 11am–11pm (last order 10:30pm)</div>
+        <div class="wl-price">💰 Miễn phí khuôn viên; ăn/uống trả phí</div>
+        <div class="wl-coord">1.29468, 103.85464</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/Raffles+Hotel+Singapore+1+Beach+Road" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Khách sạn lịch sử mở cửa 1887 của anh em Sarkies — biểu tượng thuộc địa với sân trong, hành lang trắng và Long Bar (nơi khai sinh Singapore Sling). Tham quan khuôn viên/sảnh miễn phí; Long Bar và nhà hàng trả phí, nên mặc smart casual. Gần City Hall MRT, CHIJMES và Victoria Theatre.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="Fort Canning Park, Singapore" data-dist="~4.3 km from hotel · ~12 min Grab" data-time="24/7 · một số điểm tham quan có giờ riêng" data-price="💰 Miễn phí" data-gmaps="https://www.google.com/maps/search/Fort+Canning+Park+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Fort_Canning_Park_09-11-2023%281%29.jpg/500px-Fort_Canning_Park_09-11-2023%281%29.jpg" data-caption="Fort Canning Park — Singapore">
+      <span class="wl-emoji">🏰</span>
+      <div class="wl-info">
+        <div class="wl-name">Fort Canning Park</div>
+        <div class="wl-loc">Fort Canning Park, Singapore</div>
+        <div class="wl-dist">~4.3 km from hotel · ~12 min Grab</div>
+        <div class="wl-time">🕐 24/7 · một số điểm tham quan có giờ riêng</div>
+        <div class="wl-price">💰 Miễn phí</div>
+        <div class="wl-coord">1.29402, 103.84601</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/Fort+Canning+Park+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Đồi lịch sử cao 48 m giữa trung tâm — pháo đài, vườn Spice Garden, Tree Tunnel và nhiều lối đi xanh mát. Có bậc thang/lối dốc; gần National Museum, CHIJMES và Victoria Theatre. Miễn phí, mở 24/7; Battlebox và một số điểm tham quan có giờ/vé riêng.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="2 Bayfront Avenue, #B2-36 Island Maison, Singapore 018972" data-dist="~3.9 km from hotel · ~10 min Grab" data-time="Daily 10:30am–11pm" data-price="💰 Miễn phí vào cửa" data-gmaps="https://www.google.com/maps/search/Louis+Vuitton+Island+Maison+Marina+Bay+Sands" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Lighted_polyhedral_building_Louis_Vuitton_in_Singapore.jpg/500px-Lighted_polyhedral_building_Louis_Vuitton_in_Singapore.jpg" data-caption="Louis Vuitton Island Maison — Marina Bay Sands">
+      <span class="wl-emoji">👜</span>
+      <div class="wl-info">
+        <div class="wl-name">Louis Vuitton Island Store</div>
+        <div class="wl-loc">2 Bayfront Avenue, #B2-36 Island Maison, Singapore 018972</div>
+        <div class="wl-dist">~3.9 km from hotel · ~10 min Grab</div>
+        <div class="wl-time">🕐 Daily 10:30am–11pm</div>
+        <div class="wl-price">💰 Miễn phí vào cửa</div>
+        <div class="wl-coord">1.28483, 103.85876</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/Louis+Vuitton+Island+Maison+Marina+Bay+Sands" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Pavilion kính nằm giữa Marina Bay — flagship Louis Vuitton độc đáo bậc nhất thế giới, nối với The Shoppes bằng cầu và đường hầm. Cửa hàng B2-36/B1-38/39 Island Maison, có Le Chocolat Maxime Frédéric. Ngắm kiến trúc và ánh đèn buổi tối từ bờ Marina Bay.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="6 Bayfront Avenue, Singapore 018974" data-dist="~3.7 km from hotel · ~10 min Grab" data-time="Daily 10am–7pm (last admission 6pm)" data-price="💰 ~S$22–26/người lớn tùy triển lãm" data-gmaps="https://www.google.com/maps/search/ArtScience+Museum+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg/500px-ArtScience_Museum%2C_Marina_Bay_Sands%2C_Singapore.jpg" data-caption="ArtScience Museum — Marina Bay Sands">
+      <span class="wl-emoji">🪷</span>
+      <div class="wl-info">
+        <div class="wl-name">ArtScience Museum</div>
+        <div class="wl-loc">6 Bayfront Avenue, Singapore 018974</div>
+        <div class="wl-dist">~3.7 km from hotel · ~10 min Grab</div>
+        <div class="wl-time">🕐 Daily 10am–7pm (last admission 6pm)</div>
+        <div class="wl-price">💰 ~S$22–26/người lớn tùy triển lãm</div>
+        <div class="wl-coord">1.28614, 103.85923</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/ArtScience+Museum+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Bảo tàng hình bông sen trắng bên Marina Bay — triển lãm giao thoa nghệ thuật, khoa học &amp; công nghệ (Future World và các show luân phiên). Vé ~S$22–26/người lớn tùy triển lãm; phù hợp tránh nắng/trời mưa. Cách LV Island Maison và MBS vài phút đi bộ.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="5 Straits View, Marina One, Singapore 018935" data-dist="~4.9 km from hotel · ~12 min Grab" data-time="Green Heart 24/7 · The Heart shops ~10am–10pm" data-price="💰 Miễn phí" data-gmaps="https://www.google.com/maps/search/Marina+One+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Marina_One.jpg/500px-Marina_One.jpg" data-caption="Marina One — The Green Heart, Marina Bay">
+      <span class="wl-emoji">🏢</span>
+      <div class="wl-info">
+        <div class="wl-name">Marina One</div>
+        <div class="wl-loc">5 Straits View, Marina One, Singapore 018935</div>
+        <div class="wl-dist">~4.9 km from hotel · ~12 min Grab</div>
+        <div class="wl-time">🕐 Green Heart 24/7 · The Heart shops ~10am–10pm</div>
+        <div class="wl-price">💰 Miễn phí</div>
+        <div class="wl-coord">1.27726, 103.85296</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/Marina+One+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Khu phức hợp 4 tháp + The Heart/Green Heart — khu vườn nhiều tầng rợp bóng cây, thác nước và đường đi bộ giữa CBD. Mở cửa 24/7, miễn phí; lý tưởng chụp kiến trúc và tránh nắng. Gần Downtown MRT.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="9 Empress Place, Singapore 179556" data-dist="~4.2 km from hotel · ~12 min Grab" data-time="Exterior 24/7 · show theo lịch diễn" data-price="💰 Miễn phí bên ngoài · vé show tùy sự kiện" data-gmaps="https://www.google.com/maps/search/Victoria+Theatre+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Victoria_Theatre_and_Victoria_Concert_Hall%2C_with_54m_high_Clock_Tower.jpg/500px-Victoria_Theatre_and_Victoria_Concert_Hall%2C_with_54m_high_Clock_Tower.jpg" data-caption="Victoria Theatre and Concert Hall — Empress Place">
+      <span class="wl-emoji">🎭</span>
+      <div class="wl-info">
+        <div class="wl-name">Victoria Theatre</div>
+        <div class="wl-loc">9 Empress Place, Singapore 179556</div>
+        <div class="wl-dist">~4.2 km from hotel · ~12 min Grab</div>
+        <div class="wl-time">🕐 Exterior 24/7 · show theo lịch diễn</div>
+        <div class="wl-price">💰 Miễn phí bên ngoài · vé show tùy sự kiện</div>
+        <div class="wl-coord">1.28836, 103.85141</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/Victoria+Theatre+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Nhà hát &amp; Phòng hòa nhạc Victoria lịch sử (1862) với tháp đồng hồ 54m bên bờ sông Singapore, cạnh Asian Civilisations Museum và Empress Place. Ngắm kiến trúc từ bên ngoài miễn phí; các buổi diễn mua vé theo lịch.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="88 Market Street, Singapore 048948" data-dist="~4.6 km from hotel · ~12 min Grab" data-time="Daily 8:30–10:30am &amp; 2:30–10pm (last entry 9:30pm)" data-price="💰 Miễn phí (một số weekday slot cần đặt trước)" data-gmaps="https://www.google.com/maps/search/CapitaSpring+Sky+Garden+Green+Oasis+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/CapitaSpring1.jpg/500px-CapitaSpring1.jpg" data-caption="CapitaSpring — Sky Garden &amp; Green Oasis">
+      <span class="wl-emoji">🏙️</span>
+      <div class="wl-info">
+        <div class="wl-name">Sky Garden &amp; Green Oasis — CapitaSpring</div>
+        <div class="wl-loc">88 Market Street, Singapore 048948</div>
+        <div class="wl-dist">~4.6 km from hotel · ~12 min Grab</div>
+        <div class="wl-time">🕐 Daily 8:30–10:30am &amp; 2:30–10pm (last entry 9:30pm)</div>
+        <div class="wl-price">💰 Miễn phí (một số weekday slot cần đặt trước)</div>
+        <div class="wl-coord">1.28422, 103.85013</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/CapitaSpring+Sky+Garden+Green+Oasis+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Tòa nhà 280m của BIG/Carlo Ratti — Green Oasis (L17–20) có vườn thẳng đứng &amp; mây xanh, Sky Garden (L51) nhìn toàn cảnh CBD và Marina Bay. Miễn phí; giờ công cộng 8:30–10:30am &amp; 2:30–10pm (last entry 9:30pm), 10:30am–2:30pm chỉ tenant. Một số ngày trong tuần cần đặt slot trước.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="30 Victoria Street, Singapore 187996" data-dist="~3.7 km from hotel · ~10 min Grab" data-time="Courtyard accessible daily · F&amp;B ~11am–10pm (cuối tuần muộn hơn)" data-price="💰 Miễn phí vào khuôn viên" data-gmaps="https://www.google.com/maps/search/CHIJMES+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/CHIJMES_3%2C_Jan_06.JPG/500px-CHIJMES_3%2C_Jan_06.JPG" data-caption="CHIJMES — 30 Victoria Street">
+      <span class="wl-emoji">⛪</span>
+      <div class="wl-info">
+        <div class="wl-name">CHIJMES</div>
+        <div class="wl-loc">30 Victoria Street, Singapore 187996</div>
+        <div class="wl-dist">~3.7 km from hotel · ~10 min Grab</div>
+        <div class="wl-time">🕐 Courtyard accessible daily · F&amp;B ~11am–10pm (cuối tuần muộn hơn)</div>
+        <div class="wl-price">💰 Miễn phí vào khuôn viên</div>
+        <div class="wl-coord">1.29521, 103.85211</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/CHIJMES+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Khu di tích tu viện Convent of the Holy Infant Jesus từ 1854 — nhà nguyện Gothic trắng, Caldwell House và sân trong nhiều nhà hàng/quán bar. Vào khuôn viên miễn phí; buổi tối đèn lên rất đẹp, gần Raffles Hotel và City Hall MRT.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="Joo Chiat Road, Katong, Singapore" data-dist="~2.5 km from hotel · ~8 min Grab" data-time="Street 24/7 · shops/cafés ~9am–10pm" data-price="💰 Miễn phí" data-gmaps="https://www.google.com/maps/search/Joo+Chiat+Road+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Joo_Chiat_Road%2C_Apr_06.JPG/500px-Joo_Chiat_Road%2C_Apr_06.JPG" data-caption="Joo Chiat Road — Katong conservation area">
+      <span class="wl-emoji">🏘️</span>
+      <div class="wl-info">
+        <div class="wl-name">Joo Chiat Road</div>
+        <div class="wl-loc">Joo Chiat Road, Katong, Singapore</div>
+        <div class="wl-dist">~2.5 km from hotel · ~8 min Grab</div>
+        <div class="wl-time">🕐 Street 24/7 · shops/cafés ~9am–10pm</div>
+        <div class="wl-price">💰 Miễn phí</div>
+        <div class="wl-coord">1.30825, 103.90324</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/Joo+Chiat+Road+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Khu bảo tồn Katong với dãy shophouse Peranakan màu sắc, cửa hiệu, quán cà phê và nhà hàng. Phù hợp đi bộ dạo phố, chụp hình; gần Chin Mee Chin, 328 Katong Laksa và Koon Seng Road. Đường công cộng 24/7, miễn phí.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="3 New Bugis Street, Singapore 188867" data-dist="~3.1 km from hotel · ~10 min Grab" data-time="Daily ~10am–10pm (nhiều sạp mở 11am)" data-price="💰 Miễn phí vào cửa" data-gmaps="https://www.google.com/maps/search/Bugis+Street+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/BugisStreet005.jpg/500px-BugisStreet005.jpg" data-caption="Bugis Street Market — Singapore">
+      <span class="wl-emoji">🛍️</span>
+      <div class="wl-info">
+        <div class="wl-name">Bugis Street</div>
+        <div class="wl-loc">3 New Bugis Street, Singapore 188867</div>
+        <div class="wl-dist">~3.1 km from hotel · ~10 min Grab</div>
+        <div class="wl-time">🕐 Daily ~10am–10pm (nhiều sạp mở 11am)</div>
+        <div class="wl-price">💰 Miễn phí vào cửa</div>
+        <div class="wl-coord">1.29938, 103.85579</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/Bugis+Street+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Khu chợ đường phố lớn nhất Singapore — hàng trăm sạp quần áo, quà lưu niệm, phụ kiện và đồ ăn. Mở daily ~10am–10pm, miễn phí vào cửa; gần Bugis MRT, Bugis Junction và Haji Lane. Đi buổi sáng sớm hoặc tối muộn cho đỡ đông.</div>
+      </div>
+    </div>
+
+    <div class="wl-card" data-address="Pagoda Street, Chinatown, Singapore" data-dist="~5.1 km from hotel · ~12 min Grab" data-time="Streets 24/7 · shops ~10am–10pm; temples ~7am–5pm" data-price="💰 Miễn phí" data-gmaps="https://www.google.com/maps/search/Chinatown+Singapore" data-img="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Aerial_perspective_of_Singapore%27s_Chinatown.jpg/500px-Aerial_perspective_of_Singapore%27s_Chinatown.jpg" data-caption="Chinatown — Pagoda Street, Singapore">
+      <span class="wl-emoji">🏮</span>
+      <div class="wl-info">
+        <div class="wl-name">Chinatown</div>
+        <div class="wl-loc">Pagoda Street, Chinatown, Singapore</div>
+        <div class="wl-dist">~5.1 km from hotel · ~12 min Grab</div>
+        <div class="wl-time">🕐 Streets 24/7 · shops ~10am–10pm; temples ~7am–5pm</div>
+        <div class="wl-price">💰 Miễn phí</div>
+        <div class="wl-coord">1.28347, 103.84422</div>
+        <div class="wl-link"><a href="https://www.google.com/maps/search/Chinatown+Singapore" target="_blank">Xem trên Google Maps</a></div>
+        <div class="wl-event-desc">Khu phố người Hoa lâu đời với Pagoda, Smith, Temple và Trengganu Street — đèn lồng, chùa Bà Thiên Hậu, Buddha Tooth Relic Temple, chợ Maxwell và quán ăn truyền thống. Miễn phí, phố đi bộ sôi động cả ngày; gần Chinatown MRT và Song Fa Bak Kut Teh.</div>
       </div>
     </div>
 
@@ -1856,6 +2021,14 @@ function getYoutubeId(url) {
   return m ? m[1] : null;
 }
 
+function getCardName(card, fallback) {
+  const nameEl = card.querySelector('.wl-name');
+  if (!nameEl) return fallback || '';
+  const clone = nameEl.cloneNode(true);
+  clone.querySelectorAll('.wl-plan-badge, .sub-count').forEach(n => n.remove());
+  return clone.textContent.trim() || fallback || '';
+}
+
 function showPreview(el, type) {
   const src = el.dataset.img;
   if (!src) return;
@@ -1911,7 +2084,7 @@ function showPreview(el, type) {
             const item = document.createElement('div');
             item.className = 'preview-sub-item';
             if (sub === currentPreviewEl) item.classList.add('active');
-            const name = sub.querySelector('.wl-name')?.textContent || '';
+            const name = getCardName(sub, '');
             const emoji = sub.querySelector('.wl-emoji')?.textContent || '📌';
             const time = sub.dataset.time || '';
             const price = sub.dataset.price || '';
@@ -2069,10 +2242,14 @@ document.querySelectorAll('.wl-card').forEach(card => {
   const lat = parseFloat(parts[0]);
   const lng = parseFloat(parts[1]);
   if (isNaN(lat) || isNaN(lng)) return;
-  const name = card.querySelector('.wl-name')?.textContent || 'Wishlist';
+  const name = getCardName(card, 'Wishlist');
   const emoji = card.querySelector('.wl-emoji')?.textContent || '⭐';
-  const icon = L.divIcon({ className: '', html: '<div style="font-size:18px;line-height:1;text-align:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.5));">' + emoji + '</div>', iconSize: [22,22], iconAnchor: [11,11] });
-  const m = L.marker([lat, lng], { icon }).bindTooltip(name, { direction: 'top' });
+  const planDay = card.dataset.planDay || '';
+  const planCheck = planDay ? '<span style="position:absolute;top:-5px;right:-7px;width:13px;height:13px;border-radius:50%;background:#22c55e;color:#052e16;border:1px solid #fff;font-size:9px;font-weight:700;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(0,0,0,0.4);">✓</span>' : '';
+  const markerHtml = '<div style="position:relative;width:22px;height:22px;display:flex;align-items:center;justify-content:center;font-size:18px;line-height:1;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.5));">' + emoji + planCheck + '</div>';
+  const icon = L.divIcon({ className: '', html: markerHtml, iconSize: [22,22], iconAnchor: [11,11] });
+  const tooltip = planDay ? name + ' · ✅ Trong lịch (Day ' + planDay + ')' : name;
+  const m = L.marker([lat, lng], { icon }).bindTooltip(tooltip, { direction: 'top' });
   m.on('mouseover', () => { if (pinnedEl) return; clearTimeout(hideTimeout); showPreview(card); });
   m.on('mouseout', () => { if (pinnedEl) return; hideTimeout = setTimeout(hidePreview, 150); });
   m.on('click', function() {
