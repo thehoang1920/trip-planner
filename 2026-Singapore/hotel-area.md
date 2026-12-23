@@ -40,6 +40,7 @@
 | Area | Mode | Est. Time |
 |------|------|-----------|
 | Marina Bay / Spectra | Aljunied (EW9) → Bugis (EW12/DT14) → Bayfront (DT16) + walk | ~35–40 min |
+| ArtScience Museum / Rasapura Masters (The Shoppes) | Aljunied → Bugis → Bayfront (DT16/CE1) + walk ~5–8 min | ~30–35 min |
 | Gardens by the Bay / World of Plants (Garden Rhapsody) | Aljunied → Bugis → Bayfront + walk ~15 min to World of Plants; 27 Nov–3 Jan non-ticket holders watch Garden Rhapsody from World of Plants; ticket holders watch inside Supertree Grove | ~40–45 min |
 | Christmas Wonderland (Supertree Grove & Meadow) | Aljunied → Bugis → Bayfront Exit B + underground linkway + walk to Gate 3 (~12–15 min); ticketed 27 Nov–3 Jan, 18:30–23:00 (last entry 22:15), sessions 18:30/19:30/20:30/21:30; re-entry gates close 22:45 | ~40 min |
 | Shikar (Maxwell Reserve) | Aljunied → Bugis → Chinatown (DT19) + walk | ~35–40 min |
