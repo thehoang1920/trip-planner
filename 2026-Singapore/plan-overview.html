@@ -67,6 +67,8 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
 .day-num { font-weight: 700; font-size: 1rem; color: #60a5fa; }
 .day-date { font-size: 0.8rem; color: #94a3b8; }
 .day-label { font-size: 0.8rem; color: #64748b; margin-bottom: 10px; }
+.branch-label { font-size: 0.78rem; font-weight: 700; color: #93c5fd; background: #172554; border-left: 3px solid #60a5fa; border-radius: 6px; padding: 7px 10px; margin: 10px 0 6px; line-height: 1.4; }
+.branch-label.alt { color: #fdba74; background: #431407; border-left-color: #fb923c; }
 
 .day-card { counter-reset: stop-order; }
 .stop { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 8px; background: #334155; margin-bottom: 6px; cursor: default; transition: background .15s; }
@@ -122,6 +124,7 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
 .wl-card .wl-info { flex: 1; min-width: 0; }
 .wl-card .wl-name { font-size: 0.85rem; font-weight: 600; color: #f1f5f9; margin-bottom: 2px; }
 .wl-plan-badge { display: inline-block; font-size: 0.6rem; font-weight: 600; color: #86efac; background: #052e16; border: 1px solid #22c55e; border-radius: 999px; padding: 1px 6px; margin-left: 5px; vertical-align: middle; white-space: nowrap; line-height: 1.4; }
+.wl-plan-badge.option { color: #fdba74; background: #431407; border-color: #fb923c; }
 .wl-card[data-plan-day] { border-color: #166534; }
 .wl-location-block .wl-card.parent[data-plan-day] { border: none; }
 .wl-card .wl-loc { font-size: 0.75rem; color: #94a3b8; }
@@ -545,7 +548,7 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
       <span class="collapse-icon">▼</span>
     </div>
     <div class="day-body">
-    <div class="day-label">Merlion Park buổi sáng · CapitaSpring · Victoria Theatre · Raffles · Chinatown · SUSHISAMBA · Spectra 20:00 · Garden Rhapsody 20:45</div>
+    <div class="day-label">Merlion Park buổi sáng · CapitaSpring · Victoria Theatre · Raffles · Chinatown · SUSHISAMBA · Tối: (A) Spectra 20:00 + Rhapsody 20:45 hoặc (B) Christmas Wonderland + Rhapsody 19:45 + Spectra 21:00</div>
     <div class="stop" data-lat="1.31155" data-lng="103.88085" data-location="Hotel 81 Star" data-address="31 Lorong 18 Geylang, Singapore 398828" data-dist="~0 km from hotel" data-gmaps="https://www.google.com/maps/search/Hotel+81+Premier+Star+Geylang" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Hotel_81_Palace%2C_Geylang%2C_Singapore.JPG/500px-Hotel_81_Palace%2C_Geylang%2C_Singapore.JPG" data-caption="Hotel 81 Palace (sister hotel) — Geylang">
       <span class="emoji">🍳</span>
       <span class="name">Ăn sáng nhanh gần khách sạn</span>
@@ -621,6 +624,12 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
       <span class="name">SUSHISAMBA Singapore — bữa tối sớm tầng 52, view hoàng hôn (smart casual; đặt bàn 18:00, xin bàn cửa sổ &amp; rời đi ~19:15 để kịp Spectra)</span>
       <span class="time">18:00–19:15</span>
     </div>
+    <div class="stop" style="background:#1e3a5f; border-left:3px solid #60a5fa;">
+      <span class="emoji">🔀</span>
+      <span class="name">Quyết định tối nay (sau bữa tối): <strong>(A) Không mua vé Christmas Wonderland</strong> → đi thẳng Event Plaza xem Spectra 20:00, rồi xem Garden Rhapsody 20:45 từ World of Plants. <strong>(B) Mua vé Christmas Wonderland</strong> → xem Garden Rhapsody 19:45 trong Supertree Grove, rồi Spectra 21:00.</span>
+      <span class="time">19:15</span>
+    </div>
+    <div class="branch-label">🅰️ Phương án A — Không mua Christmas Wonderland: Spectra 20:00 · Garden Rhapsody 20:45 (miễn phí từ World of Plants)</div>
     <div class="stop">
       <span class="emoji">🚶</span>
       <span class="name">Start: SUSHISAMBA → End: Event Plaza (Spectra) · Total: ~30 min (walk ~1.85 km dọc bờ vịnh; Grab ~8–10 min nếu đang trễ)</span>
@@ -633,13 +642,18 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
     </div>
     <div class="stop" data-lat="1.2841564" data-lng="103.8584451" data-location="Event Plaza — Spectra" data-address="Event Plaza, Marina Bay Sands, 10 Bayfront Ave, Singapore 018972" data-dist="~5.0 km from hotel · ~40 min MRT + walk" data-gmaps="https://www.google.com/maps/search/Spectra+Light+and+Water+Show+Marina+Bay+Sands" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Singapore_%28SG%29%2C_Spectra_--_2019_--_4711.jpg/500px-Singapore_%28SG%29%2C_Spectra_--_2019_--_4711.jpg" data-caption="Spectra — Light &amp; Water Show at Event Plaza, Marina Bay Sands">
       <span class="emoji">🌊</span>
-      <span class="name">Spectra — Light &amp; Water Show (20:00–20:15; miễn phí; Thứ Ba có suất 20:00 &amp; 21:00)</span>
+      <span class="name">Spectra — Light &amp; Water Show (20:00–20:15; miễn phí; Sun–Thu có suất 20:00 &amp; 21:00)</span>
       <span class="time">20:00–20:15</span>
     </div>
     <div class="stop">
       <span class="emoji">🚶</span>
       <span class="name">Start: Event Plaza → End: World of Plants (Gardens by the Bay) · Total: ~20 min (walk ~1.2 km; đi ngay sau show để kịp suất 20:45)</span>
       <span class="time">20:15–20:35</span>
+    </div>
+    <div class="stop">
+      <span class="emoji">✨</span>
+      <span class="name">Tới World of Plants — tìm điểm xem miễn phí (Secret Life of Trees / World of Palms / Fruits and Flowers) &amp; chờ show</span>
+      <span class="time">20:35–20:45</span>
     </div>
     <div class="stop" data-lat="1.281784" data-lng="103.8648788" data-location="World of Plants — Garden Rhapsody free viewing" data-address="World of Plants, Gardens by the Bay, 18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~40 min MRT + walk" data-gmaps="https://www.google.com/maps/search/World+of+Plants+Gardens+by+the+Bay+Singapore" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-caption="Garden Rhapsody — Supertree Grove, Gardens by the Bay">
       <span class="emoji">✨</span>
@@ -661,6 +675,53 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
       <span class="name">Về tới khách sạn</span>
       <span class="time">~21:45</span>
     </div>
+    <div class="branch-label alt">🅱️ Phương án B — Mua vé Christmas Wonderland: Garden Rhapsody 19:45 trong Supertree Grove · Spectra 21:00 (peak 28/12–3/1: S$11 trước / S$14 trong ngày)</div>
+    <div class="stop">
+      <span class="emoji">🚗</span>
+      <span class="name">Start: SUSHISAMBA → End: Christmas Wonderland (Gate 3, gần Bayfront MRT Exit B) · Total: ~20 min (Grab ~7–10 min cho ~4.4 km + đi bộ; KHÔNG đi bộ 2.6 km / ~35 min vì sẽ trễ show 19:45)</span>
+      <span class="time">19:15–19:35</span>
+    </div>
+    <div class="stop">
+      <span class="emoji">🎄</span>
+      <span class="name">Vào Christmas Wonderland bằng vé session 19:30 qua Gate 3 (từ Bayfront MRT Exit B đi linkway dưới đất rồi qua Dragonfly/Meadow Bridge; mở sẵn e-ticket trước)</span>
+      <span class="time">19:35–19:45</span>
+    </div>
+    <div class="stop">
+      <span class="emoji">✨</span>
+      <span class="name">Garden Rhapsody trong Supertree Grove (19:45–20:00; chỉ khách có vé Christmas Wonderland) + Blizzard Time tại Spalliera (xem giờ chính xác tại cổng)</span>
+      <span class="time">19:45–20:00</span>
+    </div>
+    <div class="stop">
+      <span class="emoji">🎄</span>
+      <span class="name">Khám phá Christmas Wonderland: Elf Treehouse, Santa Mission Control, Spalliera, Merry Lane, khu đèn Snowball Lane / Jingle Grove, Mistletoe Alley, ẩm thực lễ hội; carnival games &amp; rides tính phí riêng</span>
+      <span class="time">20:00–20:35</span>
+    </div>
+    <div class="stop">
+      <span class="emoji">🚶</span>
+      <span class="name">Start: Christmas Wonderland (Gate 3) → End: Event Plaza (Spectra) · Total: ~20 min (walk ~1.1 km / ~15 min + buffer)</span>
+      <span class="time">20:35–20:55</span>
+    </div>
+    <div class="stop">
+      <span class="emoji">🌊</span>
+      <span class="name">Event Plaza — giữ chỗ cho suất Spectra 21:00 (miễn phí; đến trước ~10–15 phút)</span>
+      <span class="time">20:55–21:00</span>
+    </div>
+    <div class="stop">
+      <span class="emoji">🌊</span>
+      <span class="name">Spectra — Light &amp; Water Show suất 21:00–21:15 (miễn phí; ~15 phút)</span>
+      <span class="time">21:00–21:15</span>
+    </div>
+    <div class="stop" style="opacity:0.8;">
+      <span class="emoji">🏨</span>
+      <span class="name">Về thẳng sau Spectra: Event Plaza → Bayfront MRT (~5 min walk) → Bugis → Aljunied + walk; tới khách sạn ~21:55</span>
+      <span class="time">21:15–21:55</span>
+    </div>
+    <div class="stop" style="opacity:0.8;">
+      <span class="emoji">🔁</span>
+      <span class="name">Hoặc quay lại Christmas Wonderland để ở lâu hơn: Event Plaza → cổng re-entry gần Supertree Grove (~15–20 min; cổng re-entry đóng 22:45); xem Garden Rhapsody 21:35–21:50 (có thể trễ vài phút đầu nếu đông) + tham quan tới ~22:20; đi bộ ra Bayfront MRT ~15 min → về khách sạn ~23:10</span>
+      <span class="time">21:15–23:10</span>
+    </div>
+    <div class="day-label" style="margin-top:8px; color:#94a3b8; line-height:1.45;">💡 Muốn ở Christmas Wonderland lâu nhất mà không cần quay lại sau Spectra: đổi bữa tối SUSHISAMBA sang ẩm thực lễ hội trong Christmas Wonderland (hoặc Rasapura Masters gần Event Plaza), đặt vé session 18:30; 18:30–19:45 ăn tối + tham quan, 19:45–20:00 Garden Rhapsody trong Supertree Grove, 20:00–20:35 tham quan tiếp, 20:35 đi bộ sang Event Plaza xem Spectra 21:00. Vé CW theo ngày &amp; session, không đổi/trả; mua trước rẻ hơn (S$11 so với S$14 trong ngày).</div>
     </div>
   </div>
 
@@ -937,7 +998,7 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="wl-time">🕐 Nightly 8pm &amp; 9pm (Fri–Sat also 10pm) · 15 min · Free</div>
         <div class="wl-price">💰 Miễn phí</div>
         <div class="wl-coord">1.28416, 103.85845</div>
-        <div class="wl-event-desc">Show ánh sáng, laser và nhạc nước miễn phí tại Event Plaza (Marina Bay Sands), kéo dài ~15 phút. Sun–Thu: 8pm &amp; 9pm; Fri–Sat thêm 10pm. Đã xếp Day 4 (29/12) lúc 20:00–20:15; đến sớm ~15–20 phút để chọn chỗ. Suất 21:00 là phương án dự phòng nhưng sẽ không kịp Garden Rhapsody 20:45.</div>
+        <div class="wl-event-desc">Show ánh sáng, laser và nhạc nước miễn phí tại Event Plaza (Marina Bay Sands), kéo dài ~15 phút; Sun–Thu: 20:00 &amp; 21:00, Fri–Sat thêm 22:00 (chính thức: <a href="https://www.marinabaysands.com/attractions/spectra.html" target="_blank" style="color:#60a5fa;">marinabaysands.com</a>). Day 4 (29/12) có 2 phương án: <strong>(A) Không mua Christmas Wonderland</strong> → Spectra 20:00–20:15, rồi đi bộ sang World of Plants xem Garden Rhapsody 20:45; <strong>(B) Mua vé Christmas Wonderland</strong> → xem Garden Rhapsody 19:45 trong Supertree Grove, rồi đi bộ ~15–20 phút sang Event Plaza xem Spectra 21:00–21:15. Đến sớm 15–20 phút để giữ chỗ.</div>
         <div class="wl-link"><a href="https://www.google.com/maps/search/Spectra+Light+and+Water+Show+Marina+Bay+Sands" target="_blank">Xem trên Google Maps</a></div>
         <div class="wl-video-btn">▶ Xem video</div>
       </div>
@@ -974,13 +1035,13 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
             <div class="wl-video-btn" data-video="https://www.youtube.com/watch?v=mlJG58mhF-k">▶ Xem video</div>
           </div>
         </div>
-        <div class="wl-card" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~40 min MRT + walk" data-time="Daily 6:30–11pm (last entry 10:15pm) · 27 Nov–3 Jan" data-price="💰 ~S$11 advance / S$14 same day (peak 28 Dec–3 Jan) · trẻ 3–12 ~S$7" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-video="https://www.youtube.com/watch?v=TQs7vlbXNMA" data-caption="🎄 Christmas Wonderland — Gardens by the Bay">
+        <div class="wl-card" data-address="18 Marina Gardens Dr, Singapore 018953" data-dist="~8.5 km from hotel · ~40 min MRT + walk" data-time="Daily 6:30–11pm (last entry 10:15pm) · 27 Nov–3 Jan" data-price="💰 S$11 advance / S$14 same day (peak 28 Dec–3 Jan) · trẻ 3–12 S$7 · dưới 3 tuổi miễn phí" data-img="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg/500px-Evening_light_show_in_Supertree_Grove_of_Gardens_by_the_Bay_in_Singapore.jpg" data-video="https://www.youtube.com/watch?v=TQs7vlbXNMA" data-caption="🎄 Christmas Wonderland — Gardens by the Bay">
           <span class="wl-emoji">🎄</span>
           <div class="wl-info">
-            <div class="wl-name">Christmas Wonderland</div>
+            <div class="wl-name">Christmas Wonderland <span class="wl-plan-badge option">🔀 Tùy chọn · Day 4 (nếu mua vé)</span></div>
             <div class="wl-time">🕐 Daily 6:30–11pm (last entry 10:15pm) · 27 Nov–3 Jan</div>
-            <div class="wl-price">💰 ~S$11 advance / S$14 same day (peak 28 Dec–3 Jan) · trẻ 3–12 ~S$7</div>
-            <div class="wl-event-desc">Lễ hội Giáng sinh tại Supertree Grove &amp; The Meadow với cây thông Noel khổng lồ, chợ đêm, Gingerbread House, vòng quay ngựa gỗ và trình diễn ánh sáng. Trong thời gian lễ hội (27/11–3/1), Supertree Grove &amp; Meadow đóng cửa với khách không có vé từ 5:30–11pm; vé Christmas Wonderland cho phép vào xem Garden Rhapsody ngay dưới Supertrees. Session 6:30, 7:30, 8:30, 9:30pm; mua trước rẻ hơn. Không có vé vẫn xem Garden Rhapsody miễn phí từ World of Plants.</div>
+            <div class="wl-price">💰 S$11 advance / S$14 same day (peak 28 Dec–3 Jan) · trẻ 3–12 S$7 · dưới 3 tuổi miễn phí</div>
+            <div class="wl-event-desc">Lễ hội Giáng sinh 13th edition trên 30.000 m² tại Supertree Grove &amp; The Meadow: Elf Treehouse cao 20m, Santa Mission Control, Flying Santa trên CMC Meadow, Spalliera + Blizzard Time (tuyết rơi 3 lần/ngày), Merry Lane (50.000 đèn LED), Snowball Lane / Jingle Grove, Mistletoe Alley, carnival games &amp; rides (tính phí riêng), Solace Studios và ẩm thực lễ hội. Mở 6:30–11pm (last entry 10:15pm); session 6:30, 7:30, 8:30, 9:30pm; vé theo ngày &amp; session, không đổi/trả; re-entry qua cổng gần Supertree Grove (đóng 22:45). Vé cho phép xem Garden Rhapsody trong Supertree Grove. Day 4 (29/12): nếu thấy không đáng thì bỏ qua (Phương án A); nếu mua thì đi Phương án B — Grab sau SUSHISAMBA, vào Gate 3 (từ Bayfront MRT Exit B) với vé 19:30, xem Garden Rhapsody 19:45, tham quan rồi Spectra 21:00; có thể quay lại sau Spectra cho suất 21:35 và ở đến ~22:20. (<a href="https://christmaswonderland.sg/tickets/" target="_blank" style="color:#60a5fa;">Vé &amp; session</a> · <a href="https://christmaswonderland.sg/event-info/getting-here/" target="_blank" style="color:#60a5fa;">Getting here</a>)</div>
             <div class="wl-video-btn" data-video="https://www.youtube.com/watch?v=TQs7vlbXNMA">▶ Xem video</div>
           </div>
         </div>
@@ -990,7 +1051,7 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
             <div class="wl-name">Garden Rhapsody <span class="wl-plan-badge">✅ Trong lịch · Day 4</span></div>
             <div class="wl-time">🕐 Daily 7:45pm &amp; 8:45pm · extra 9:35pm 28 Dec–3 Jan</div>
             <div class="wl-price">💰 Miễn phí</div>
-            <div class="wl-event-desc">Trình diễn âm thanh và ánh sáng tại Supertree Grove, kéo dài ~15 phút. Đã xếp Day 4 (29/12) lúc 20:45–21:00, xem từ World of Plants (Secret Life of Trees / World of Palms / Fruits and Flowers) vì Christmas Wonderland chiếm Supertree Grove từ 5:30–11pm; muốn xem dưới Supertrees cần vé Christmas Wonderland. Có thêm suất 21:35 từ 28/12–3/1 làm dự phòng.</div>
+            <div class="wl-event-desc">Trình diễn âm thanh và ánh sáng tại Supertree Grove, kéo dài ~15 phút. Lịch chính thức: daily 19:45 &amp; 20:45; thêm suất 21:35 từ 28/12/2026–3/1/2027 (nên Thứ Ba 29/12 có 19:45, 20:45, 21:35; <a href="https://www.gardensbythebay.com.sg/en/things-to-do/calendar-of-events/garden-rhapsody.html" target="_blank" style="color:#60a5fa;">lịch chính thức</a>). Từ 27/11–3/1, Supertree Grove &amp; The Meadow đóng với khách không có vé từ 17:30–23:00. Day 4 (29/12) có 2 phương án: <strong>(A) Không mua vé Christmas Wonderland</strong> → xem miễn phí lúc 20:45 từ World of Plants (Secret Life of Trees / World of Palms / Fruits and Flowers); <strong>(B) Mua vé Christmas Wonderland</strong> → xem trong Supertree Grove lúc 19:45–20:00, sau đó đi bộ sang Event Plaza xem Spectra 21:00; nếu quay lại sau Spectra có thể bắt suất 21:35–21:50 (re-entry qua cổng gần Supertree Grove, đóng 22:45).</div>
             <div class="wl-video-btn" data-video="https://www.youtube.com/watch?v=VrocGcTqAiE">▶ Xem video</div>
           </div>
         </div>
@@ -1363,7 +1424,7 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <div class="food-rating"><span class="stars">⭐ View 360°</span> <span class="count">· nên đặt bàn trước</span></div>
         <div class="food-dist">~5.4 km from hotel · ~35 min MRT + walk</div>
         <div class="food-price">💰 ~S$60–120/người (ăn + uống)</div>
-        <div class="food-note">Nhà hàng Nhật–Brazil–Peru trên tầng 52 Capital Tower với view 360° toàn thành phố và vịnh Marina. Nổi tiếng với sushi/sashimi, robata grill, ceviche và cocktail; có samba dancers vào tối cuối tuần. Giờ chính thức: lunch Mon–Fri 11:30am–2:30pm (last order 2pm); dinner Mon–Wed 6–9:30pm, Thu–Sat 6–10:15pm; brunch Sat 12–3pm; Sun closed. Đã xếp bữa tối sớm Day 4 (18:00–19:15, ngắm hoàng hôn) để kịp Spectra 20:00 và Garden Rhapsody 20:45; nên đặt bàn trước, xin bàn cạnh cửa sổ và báo sẽ rời đi ~19:15; smart casual (nam không quần short/dép hở). Nếu muốn ăn thong thả hơn, đổi sang Rasapura Masters/The Shoppes ngay cạnh Event Plaza.</div>
+        <div class="food-note">Nhà hàng Nhật–Brazil–Peru trên tầng 52 Capital Tower với view 360° toàn thành phố và vịnh Marina. Nổi tiếng với sushi/sashimi, robata grill, ceviche và cocktail; có samba dancers vào tối cuối tuần. Giờ chính thức: lunch Mon–Fri 11:30am–2:30pm (last order 2pm); dinner Mon–Wed 6–9:30pm, Thu–Sat 6–10:15pm; brunch Sat 12–3pm; Sun closed. Đã xếp bữa tối sớm Day 4 (18:00–19:15, ngắm hoàng hôn); nên đặt bàn trước, xin bàn cạnh cửa sổ và báo sẽ rời đi ~19:15; smart casual (nam không quần short/dép hở). Sau bữa tối có 2 phương án: (A) đi bộ ~30 phút sang Event Plaza xem Spectra 20:00 rồi Garden Rhapsody 20:45 từ World of Plants; (B) Grab ~7–10 phút đến Christmas Wonderland Gate 3 cho session 19:30, xem Garden Rhapsody 19:45 trong Supertree Grove rồi Spectra 21:00. Nếu chọn B và muốn ở CW lâu nhất, đổi bữa tối sang festive fair trong CW hoặc Rasapura Masters gần Event Plaza và vào cổng từ 18:30.</div>
         <div class="food-link"><a href="https://www.google.com/maps/search/SUSHISAMBA+Singapore+Capital+Tower+Level+52" target="_blank">Xem trên Google Maps</a></div>
       </div>
     </div>
@@ -1399,14 +1460,14 @@ h1 { font-size: 1.6rem; margin-bottom: 4px; }
         <span class="expand-icon">▶</span>
         <span class="wl-emoji">🥘</span>
         <div class="wl-info">
-          <div class="wl-name">Rasapura Masters <span class="sub-count">1 stall</span></div>
+          <div class="wl-name">Rasapura Masters <span class="wl-plan-badge option">🔀 Dự phòng · gần Event Plaza</span> <span class="sub-count">1 stall</span></div>
           <div class="wl-loc">2 Bayfront Ave, B2-49A/50/51/52/53, The Shoppes at Marina Bay Sands, Singapore 018972</div>
           <div class="wl-dist">~3.9 km from hotel · ~35 min MRT + walk</div>
           <div class="wl-time">🕐 Daily 10am–11pm (5 stall mở 24h)</div>
           <div class="wl-price">💰 ~S$8–15/người</div>
           <div class="wl-coord">1.28573, 103.85970</div>
           <div class="wl-link"><a href="https://www.google.com/maps/search/Rasapura+Masters+Marina+Bay+Sands" target="_blank">Xem trên Google Maps</a></div>
-          <div class="wl-event-desc">Food court halal ở B2 The Shoppes, nhiều stall món địa phương và châu Á. Mở daily 10am–11pm; 5 stall (Bak Kut Teh, Ban Mian, Fishball Noodles, Mala Hotpot, đồ uống) mở 24h. Gần Spectra, ArtScience Museum và LV Island Maison — tiện ăn tối trước show.</div>
+          <div class="wl-event-desc">Food court halal ở B2 The Shoppes, nhiều stall món địa phương và châu Á. Mở daily 10am–11pm; 5 stall (Bak Kut Teh, Ban Mian, Fishball Noodles, Mala Hotpot, đồ uống) mở 24h. Gần Event Plaza/Spectra, ArtScience Museum và LV Island Maison — bữa tối dự phòng lý tưởng ngay cạnh Spectra, hoặc thay SUSHISAMBA nếu muốn ăn sớm rồi vào Christmas Wonderland session 18:30 để có nhiều thời gian hơn.</div>
         </div>
       </div>
       <div class="wl-sub-events open">

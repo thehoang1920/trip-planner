@@ -73,7 +73,7 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 > **Why the early return works:** the 13:05–13:45 bus gets you back to the hotel around 13:45 — almost 4 hours of rest/makeup time before the **18:30 Shikar reservation** (well ahead of the 15:00 hotel deadline). Travel times include walking, waiting (~5–10 min for Bus 197) and the bus ride.
 >
-> **Removed from Dec 27:** Gardens by the Bay (Cloud Forest + Flower Dome, Disney Garden of Wonder), ArtScience Museum, Louis Vuitton Island Store and 126 Dim Sum breakfast — all are now wishlist/optional items. Christmas Wonderland and Hopscotch dinner remain in the wishlist; Garden Rhapsody and Spectra are now planned for Day 4 (29/12). The evening is reserved for Shikar.
+> **Removed from Dec 27:** Gardens by the Bay (Cloud Forest + Flower Dome, Disney Garden of Wonder), ArtScience Museum, Louis Vuitton Island Store and 126 Dim Sum breakfast — all are now wishlist/optional items. Christmas Wonderland remains optional/conditional on Day 4 (buy-ticket branch); Hopscotch dinner remains wishlist. Garden Rhapsody and Spectra are on Day 4 (29/12) in both evening options. The evening is reserved for Shikar.
 >
 > **Day 2 transit:** **Bus 197** both ways for the church/Katong legs (stop 80251 → 82099 in the morning; stop 92049 → 80259 returning). Bus 197 runs every ~11–17 min off-peak and accepts EZ-Link/SimplyGo. If the morning bus wait is long, a Grab to the church is ~8–10 min (~S$6–8). Evening Shikar leg: Aljunied (EW9) → Bugis (EW12/DT14) → Chinatown (DT19) + walk (~40 min door-to-door); last MRT ~23:30.
 >
@@ -121,9 +121,13 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 4 — Dec 29 (Tue) — Morning Merlion Park · CapitaSpring · Victoria Theatre · Raffles · Chinatown · SUSHISAMBA · Spectra 20:00 · Garden Rhapsody 20:45
+## Day 4 — Dec 29 (Tue) — Morning Merlion Park · CapitaSpring · Victoria Theatre · Raffles · Chinatown · SUSHISAMBA · Evening A: Spectra 20:00 + Garden Rhapsody 20:45 / Evening B: Christmas Wonderland + Garden Rhapsody 19:45 + Spectra 21:00
 
-> **Morning Merlion + night shows:** CapitaSpring's morning slot first (08:45–09:50), then a full hour at **Merlion Park** for the Merlion, Jubilee Bridge and Marina Bay waterfront photos (10:00–11:00). Evening keeps the SUSHISAMBA early dinner (18:00–19:15), then **Spectra — Light & Water Show** at Event Plaza (20:00–20:15, free) and **Garden Rhapsody** at Supertree Grove (20:45–21:00, free). **Christmas Wonderland runs 27 Nov–3 Jan:** Supertree Grove and The Meadow are closed to non-ticket holders 5:30–11pm; free viewing of Garden Rhapsody is from the official World of Plants vantage points (Secret Life of Trees, World of Palms, Fruits and Flowers). A Christmas Wonderland ticket (peak 28 Dec–3 Jan: S$11 advance / S$14 same day; sessions 6:30, 7:30, 8:30, 9:30pm; last entry 10:15pm) lets you watch inside Supertree Grove instead. **SUSHISAMBA dress code is smart casual (men: no shorts or open-toe shoes).** **Shikar is on Day 2 (18:30), not today.**
+> **Morning Merlion + two evening options:** CapitaSpring's morning slot first (08:45–09:50), then a full hour at **Merlion Park** for the Merlion, Jubilee Bridge and Marina Bay waterfront photos (10:00–11:00). SUSHISAMBA early dinner stays at **18:00–19:15** (smart casual; men: no shorts or open-toe shoes). After dinner choose **Evening A** (skip Christmas Wonderland if it does not seem worth the fee → go straight to **Spectra 20:00–20:15**, then **Garden Rhapsody 20:45–21:00** from World of Plants) or **Evening B** (buy Christmas Wonderland tickets if it is worth it → spend more time inside, watch **Garden Rhapsody 19:45–20:00** at Supertree Grove, then **Spectra 21:00–21:15**). **Shikar is on Day 2 (18:30), not today.**
+
+> **Official Garden Rhapsody schedule (Gardens by the Bay):** daily **19:45 & 20:45**, plus an extra **21:35** show from **28 Dec 2026–3 Jan 2027** — so Tue 29 Dec has **19:45, 20:45 and 21:35** (~15 min each). **Spectra:** Sun–Thu **20:00 & 21:00** (15 min, free, Event Plaza, Marina Bay Sands). **Christmas Wonderland (27 Nov–3 Jan):** Supertree Grove & The Meadow are closed to non-ticket holders **17:30–23:00**; non-ticket holders watch Garden Rhapsody from the official **World of Plants** vantage points (Secret Life of Trees / World of Palms / Fruits and Flowers), while ticket holders watch inside Supertree Grove.
+
+> **Christmas Wonderland decision & ticket facts (peak 28 Dec–3 Jan):** adult **S$11 advance / S$14 same day**; child 3–12 **S$7**; under 3 free. Fairground **18:30–23:00** (last entry 22:15); entry sessions **18:30, 19:30, 20:30, 21:30**; tickets are date/session-specific and non-refundable/non-exchangeable. Ticket includes entry to 30,000 m² of light displays, 20m Elf Treehouse, Santa Mission Control, Flying Santa, Spalliera + Blizzard Time, Merry Lane, Solace Studios, festive entertainment and access to Garden Rhapsody inside Supertree Grove; carnival games/rides cost extra. Enter via **Gate 3** from Bayfront MRT Exit B (underground linkway, then Dragonfly/Meadow Bridge). Re-entry only via the selected gates near Supertree Grove; re-entry gates close **22:45**. Buy before 29 Dec to get the S$11 advance price if choosing Evening B.
 
 - [ ] 07:45–08:15 — Quick breakfast near hotel
 - [ ] **Travel · 08:15–08:45 (~30 min)** — Start stop: Hotel 81 Star · End stop: CapitaSpring · Total travel time: **~30 min** (MRT + walk)
@@ -139,7 +143,11 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] **Travel · 15:00–15:40 (~40 min)** — Start stop: Chinatown · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
 - [ ] 15:40–17:25 — Rest at hotel
 - [ ] **Travel · 17:25–18:00 (~35 min)** — Start stop: Hotel 81 Star · End stop: SUSHISAMBA (Level 52, Capital Tower) · Total travel time: **~35 min** (MRT + walk)
-- [ ] 18:00–19:15 — Early dinner: SUSHISAMBA Singapore (skyline sunset view; smart casual; book 18:00, ask for a window table and tell them you need to leave by ~19:15 for Spectra)
+- [ ] 18:00–19:15 — Early dinner: SUSHISAMBA Singapore (skyline sunset view; smart casual; book 18:00, ask for a window table and tell them you need to leave by ~19:15)
+- [ ] 19:15 — **Choose Evening A or Evening B** (see both below; decide/buy ticket before 19:15 if possible)
+
+**Evening A — Skip Christmas Wonderland (Spectra 20:00 + Garden Rhapsody 20:45 from World of Plants)**
+
 - [ ] **Travel · 19:15–19:45 (~30 min)** — Start stop: SUSHISAMBA · End stop: Event Plaza (Marina Bay Sands) · Total travel time: **~30 min** (walk ~1.85 km along the waterfront; Grab fallback ~8–10 min if running late)
 - [ ] 19:45–20:00 — Event Plaza: secure a viewing spot for Spectra (free, no ticket; arrive ~15–20 min early)
 - [ ] 20:00–20:15 — **Spectra — Light & Water Show** (free, 15 min; Tuesday shows 20:00 & 21:00)
@@ -150,11 +158,25 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] **Travel · 21:15–21:45 (~30 min)** — Start stop: Bayfront (DT16) · End stop: Hotel 81 Star · Total travel time: **~30 min** (MRT DT16 → Bugis DT14/EW12 → Aljunied EW9 + walk ~8 min)
 - [ ] ~21:45 — Arrive hotel
 
-> **Show timing check (Tue 29 Dec):** Spectra runs 20:00–20:15 & 21:00–21:15 (Sun–Thu). Garden Rhapsody runs 19:45, 20:45, and — during the festive season — 21:35 on 28 Dec–3 Jan. We target **Spectra 20:00 → Garden Rhapsody 20:45**. If you linger at dinner or the Spectra crowd slows you down, skip straight to the **21:35 Garden Rhapsody** (ends 21:50; hotel ~22:40). If you want to watch from inside Supertree Grove, buy a Christmas Wonderland ticket and enter by the 8:30pm session for the 20:45 show.
+**Evening B — Buy Christmas Wonderland tickets (Garden Rhapsody 19:45 inside Supertree Grove + Spectra 21:00)**
 
-> **Day 4 transit:** Aljunied (EW9) → Raffles Place (EW14) → walk to CapitaSpring; walk CapitaSpring → Merlion Park → Victoria Theatre → Raffles Singapore; Raffles Singapore → City Hall/Dhoby Ghaut → Chinatown (MRT + walk); Chinatown (DT19) → Bugis (DT14/EW12) → Aljunied (EW9); Aljunied → Raffles Place → Tanjong Pagar for SUSHISAMBA; walk SUSHISAMBA → Event Plaza → World of Plants; Bayfront (DT16) → Bugis (DT14/EW12) → Aljunied (EW9). Last MRT ~23:30.
+- [ ] **Travel · 19:15–19:35 (~20 min)** — Start: SUSHISAMBA · End: Christmas Wonderland Gate 3 (Bayfront MRT Exit B side) · **Grab/taxi ~7–10 min for ~4.4 km + ~5 min walk**; do **not** walk the 2.6 km (~35 min) or you will miss the 19:45 show
+- [ ] 19:35–19:45 — Enter Christmas Wonderland via **Gate 3** with your **19:30 session** ticket (e-ticket saved/open; from Event Plaza/Bayfront MRT Exit B follow the underground linkway + Dragonfly/Meadow Bridge)
+- [ ] 19:45–20:00 — **Garden Rhapsody inside Supertree Grove** (ticket holders only; 15 min) + Blizzard Time at Spalliera (confirm exact Blizzard time on arrival)
+- [ ] 20:00–20:35 — Explore Christmas Wonderland: Elf Treehouse, Santa Mission Control, Spalliera, Merry Lane, Snowball Lane / Jingle Grove light displays, Mistletoe Alley, festive dining; carnival games/rides are separately priced
+- [ ] **Travel · 20:35–20:55 (~20 min)** — Start: Christmas Wonderland Gate 3 · End: Event Plaza (Spectra) · Total travel time: **~20 min** (walk ~1.1 km / ~15 min + buffer)
+- [ ] 20:55–21:00 — Event Plaza: secure a spot for the 21:00 Spectra show (free; arrive ~10–15 min early)
+- [ ] 21:00–21:15 — **Spectra — Light & Water Show** (free, 15 min; 21:00 show)
+- [ ] 21:15–21:55 — **Direct home option:** Event Plaza → Bayfront MRT (~5 min walk) → Bugis (DT14/EW12) → Aljunied (EW9) + walk (~30 min) → hotel ~21:55
+- [ ] 21:15–23:10 — **Optional return to Christmas Wonderland (more fairground time):** walk Event Plaza → re-entry gate near Supertree Grove (~15–20 min; re-entry gates close 22:45); catch **Garden Rhapsody 21:35–21:50** (may miss the first minute if crowds slow you), explore until ~22:20; walk to Bayfront MRT (~15 min) → MRT home ~23:10. Skip the return if you prefer an easy night.
 
-> **Changed from the earlier Day 4:** Marina One is removed to the wishlist to make room for both night shows. SUSHISAMBA stays, moved earlier to 18:00–19:15; if you prefer a relaxed dinner, swap it for Rasapura Masters / The Shoppes at Marina Bay Sands next to Event Plaza (10am–11pm; ~S$8–15/person). **National Gallery Singapore (S$20)** remains optional/unplanned.
+> **Maximum Christmas Wonderland time (optional, if you can change dinner):** swap SUSHISAMBA for dinner inside Christmas Wonderland (festive fair) or Rasapura Masters near Event Plaza, and book the **18:30 session**. Enter Gate 3 ~18:30; eat + explore 18:30–19:45; Garden Rhapsody **19:45–20:00** inside Supertree Grove; explore 20:00–20:35; walk to Event Plaza 20:35–20:55; **Spectra 21:00–21:15**; home ~21:55. This gives ~2 hours inside Christmas Wonderland before Spectra and avoids the post-Spectra return trip.
+
+> **Evening timing check (Tue 29 Dec):** Garden Rhapsody at Supertree Grove is 19:45, 20:45 and (extra festive show) 21:35. Spectra is 20:00 and 21:00. **Evening A** pairs Spectra 20:00 → Garden Rhapsody 20:45 from World of Plants (free, no ticket). **Evening B** pairs Garden Rhapsody 19:45 inside Supertree Grove (ticket) → Spectra 21:00; the 20:45 Garden Rhapsody cannot be paired with Spectra 21:00 because the 1.2 km walk takes ~15–20 min and the show runs to 21:00. If you buy the Christmas Wonderland ticket but arrive late, skip the 19:45 show and use the 21:35 show after Spectra as backup.
+
+> **Day 4 transit:** Aljunied (EW9) → Raffles Place (EW14) → walk to CapitaSpring; walk CapitaSpring → Merlion Park → Victoria Theatre → Raffles Singapore; Raffles Singapore → City Hall/Dhoby Ghaut → Chinatown (MRT + walk); Chinatown (DT19) → Bugis (DT14/EW12) → Aljunied (EW9); Aljunied → Raffles Place → Tanjong Pagar for SUSHISAMBA. Evening A: walk SUSHISAMBA → Event Plaza → World of Plants; Bayfront (DT16) → Bugis → Aljunied. Evening B: Grab SUSHISAMBA → Gate 3; walk Gate 3 ↔ Event Plaza; direct return via Bayfront MRT, or return to Gate 3 via Bayfront Exit B linkway and leave CW by ~22:20. Last MRT ~23:30.
+
+> **Changed from the earlier Day 4:** Marina One is removed to the wishlist. SUSHISAMBA stays at 18:00–19:15 in both evening options; if you choose Christmas Wonderland and want more time, swap it for festive dining inside CW or Rasapura Masters / The Shoppes at Marina Bay Sands next to Event Plaza (10am–11pm; ~S$8–15/person). **National Gallery Singapore (S$20)** remains optional/unplanned.
 
 ---
 
