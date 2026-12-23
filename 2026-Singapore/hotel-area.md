@@ -40,7 +40,8 @@
 | Area | Mode | Est. Time |
 |------|------|-----------|
 | Marina Bay / Spectra | Aljunied (EW9) → Bugis (EW12/DT14) → Bayfront (DT16) + walk | ~35–40 min |
-| Gardens by the Bay / Christmas Wonderland | Aljunied → Bugis → Bayfront + walk | ~40 min |
+| Gardens by the Bay / World of Plants (Garden Rhapsody) | Aljunied → Bugis → Bayfront + walk ~15 min to World of Plants; 27 Nov–3 Jan non-ticket holders watch Garden Rhapsody from World of Plants | ~40–45 min |
+| Christmas Wonderland (Supertree Grove & Meadow) | Aljunied → Bugis → Bayfront + walk ~12 min; ticketed 27 Nov–3 Jan, 6:30–11pm (last entry 10:15pm) | ~40 min |
 | Shikar (Maxwell Reserve) | Aljunied → Bugis → Chinatown (DT19) + walk | ~35–40 min |
 | Church of Our Lady Queen of Peace | **Bus 197:** walk 3 min to 80251 Aft Lor 14 Geylang → alight 82099 CDAC Bldg + walk 2 min; return from 82091 → 80259 | ~25 min door-to-door (~26 min walk) |
 | Church of St Stephen | Walk / short bus or Grab to Sallim Road | ~30 min walk (~2.2 km) |

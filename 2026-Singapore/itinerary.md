@@ -73,7 +73,7 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 > **Why the early return works:** the 13:05–13:45 bus gets you back to the hotel around 13:45 — almost 4 hours of rest/makeup time before the **18:30 Shikar reservation** (well ahead of the 15:00 hotel deadline). Travel times include walking, waiting (~5–10 min for Bus 197) and the bus ride.
 >
-> **Removed from Dec 27:** Gardens by the Bay (Cloud Forest + Flower Dome, Disney Garden of Wonder), ArtScience Museum, Louis Vuitton Island Store and 126 Dim Sum breakfast — all are now wishlist/optional items. Christmas Wonderland, Garden Rhapsody, Hopscotch dinner and Spectra also remain in the wishlist. The evening is reserved for Shikar.
+> **Removed from Dec 27:** Gardens by the Bay (Cloud Forest + Flower Dome, Disney Garden of Wonder), ArtScience Museum, Louis Vuitton Island Store and 126 Dim Sum breakfast — all are now wishlist/optional items. Christmas Wonderland and Hopscotch dinner remain in the wishlist; Garden Rhapsody and Spectra are now planned for Day 4 (29/12). The evening is reserved for Shikar.
 >
 > **Day 2 transit:** **Bus 197** both ways for the church/Katong legs (stop 80251 → 82099 in the morning; stop 92049 → 80259 returning). Bus 197 runs every ~11–17 min off-peak and accepts EZ-Link/SimplyGo. If the morning bus wait is long, a Grab to the church is ~8–10 min (~S$6–8). Evening Shikar leg: Aljunied (EW9) → Bugis (EW12/DT14) → Chinatown (DT19) + walk (~40 min door-to-door); last MRT ~23:30.
 >
@@ -121,35 +121,40 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 4 — Dec 29 (Tue) — Free photo day: CapitaSpring · Merlion · Victoria Theatre · Raffles · Chinatown · SUSHISAMBA · Marina One
+## Day 4 — Dec 29 (Tue) — Morning Merlion Park · CapitaSpring · Victoria Theatre · Raffles · Chinatown · SUSHISAMBA · Spectra 20:00 · Garden Rhapsody 20:45
 
-> **Free-photo priority:** most stops today are free — CapitaSpring Sky Garden, Merlion Park, Victoria Theatre exterior, Raffles Singapore grounds, Chinatown and Marina One. SUSHISAMBA sunset dinner is the only planned paid meal; lunch is free/flexible in Chinatown (Maxwell Food Centre or nearby). **Shikar has moved to Day 2 (Sun 27 Dec, 18:30), so it is no longer on Day 4.** SUSHISAMBA dress code is smart casual (men: no shorts or open-toe shoes). CapitaSpring's morning public slot is 8:30–10:30am; some weekdays require advance booking.
+> **Morning Merlion + night shows:** CapitaSpring's morning slot first (08:45–09:50), then a full hour at **Merlion Park** for the Merlion, Jubilee Bridge and Marina Bay waterfront photos (10:00–11:00). Evening keeps the SUSHISAMBA early dinner (18:00–19:15), then **Spectra — Light & Water Show** at Event Plaza (20:00–20:15, free) and **Garden Rhapsody** at Supertree Grove (20:45–21:00, free). **Christmas Wonderland runs 27 Nov–3 Jan:** Supertree Grove and The Meadow are closed to non-ticket holders 5:30–11pm; free viewing of Garden Rhapsody is from the official World of Plants vantage points (Secret Life of Trees, World of Palms, Fruits and Flowers). A Christmas Wonderland ticket (peak 28 Dec–3 Jan: S$11 advance / S$14 same day; sessions 6:30, 7:30, 8:30, 9:30pm; last entry 10:15pm) lets you watch inside Supertree Grove instead. **SUSHISAMBA dress code is smart casual (men: no shorts or open-toe shoes).** **Shikar is on Day 2 (18:30), not today.**
 
 - [ ] 07:45–08:15 — Quick breakfast near hotel
 - [ ] **Travel · 08:15–08:45 (~30 min)** — Start stop: Hotel 81 Star · End stop: CapitaSpring · Total travel time: **~30 min** (MRT + walk)
-- [ ] 08:45–10:00 — CapitaSpring Sky Garden & Green Oasis (free; L51 Sky Garden + L17–20 Green Oasis)
-- [ ] **Travel · 10:00–10:15 (~15 min)** — Start stop: CapitaSpring · End stop: Merlion Park · Total travel time: **~15 min** (walk)
-- [ ] 10:15–10:45 — Merlion Park (free photo stop by the bay)
-- [ ] **Travel · 10:45–10:55 (~10 min)** — Start stop: Merlion Park · End stop: Victoria Theatre · Total travel time: **~10 min** (walk)
-- [ ] 10:55–11:20 — Victoria Theatre (free exterior / 54m clock tower photos)
-- [ ] **Travel · 11:20–11:35 (~15 min)** — Start stop: Victoria Theatre · End stop: Raffles Singapore · Total travel time: **~15 min** (walk)
-- [ ] 11:35–12:05 — Raffles Singapore (free lobby, courtyards & gardens; Long Bar/dining paid)
-- [ ] **Travel · 12:05–12:30 (~25 min)** — Start stop: Raffles Singapore · End stop: Chinatown · Total travel time: **~25 min** (MRT + walk)
-- [ ] 12:30–15:00 — Chinatown photo walk + free lunch (Pagoda / Smith / Temple / Trengganu streets, Buddha Tooth Relic Temple, lanterns; Maxwell Food Centre or nearby)
+- [ ] 08:45–09:50 — CapitaSpring Sky Garden & Green Oasis (free; L51 Sky Garden + L17–20 Green Oasis; morning slot 8:30–10:30, some weekdays require advance booking)
+- [ ] **Travel · 09:50–10:00 (~10 min)** — Start stop: CapitaSpring · End stop: Merlion Park · Total travel time: **~10 min** (walk ~0.77 km)
+- [ ] 10:00–11:00 — Merlion Park + Jubilee Bridge + Marina Bay waterfront (free; Merlion statue, skyline and Esplanade views; morning fewer crowds)
+- [ ] **Travel · 11:00–11:10 (~10 min)** — Start stop: Merlion Park · End stop: Victoria Theatre · Total travel time: **~10 min** (walk ~0.53 km)
+- [ ] 11:10–11:35 — Victoria Theatre (free exterior / 54m clock tower photos)
+- [ ] **Travel · 11:35–11:50 (~15 min)** — Start stop: Victoria Theatre · End stop: Raffles Singapore · Total travel time: **~15 min** (walk ~0.95 km)
+- [ ] 11:50–12:15 — Raffles Singapore (free lobby, courtyards & gardens; Long Bar/dining paid)
+- [ ] **Travel · 12:15–12:40 (~25 min)** — Start stop: Raffles Singapore · End stop: Chinatown · Total travel time: **~25 min** (MRT + walk)
+- [ ] 12:40–15:00 — Chinatown photo walk + free lunch (Pagoda / Smith / Temple / Trengganu streets, Buddha Tooth Relic Temple, lanterns; Maxwell Food Centre or nearby)
 - [ ] **Travel · 15:00–15:40 (~40 min)** — Start stop: Chinatown · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
 - [ ] 15:40–17:25 — Rest at hotel
 - [ ] **Travel · 17:25–18:00 (~35 min)** — Start stop: Hotel 81 Star · End stop: SUSHISAMBA (Level 52, Capital Tower) · Total travel time: **~35 min** (MRT + walk)
-- [ ] 18:00–19:45 — Dinner: SUSHISAMBA Singapore (skyline sunset view; smart casual; book ahead)
-- [ ] **Travel · 19:45–19:55 (~10 min)** — Start stop: SUSHISAMBA · End stop: Marina One · Total travel time: **~10 min** (walk)
-- [ ] 19:55–20:25 — Marina One — The Green Heart (free, open 24/7; architecture & garden photos after dark)
-- [ ] **Travel · 20:25–21:05 (~40 min)** — Start stop: Marina One · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
-- [ ] ~21:05 — Arrive hotel
+- [ ] 18:00–19:15 — Early dinner: SUSHISAMBA Singapore (skyline sunset view; smart casual; book 18:00, ask for a window table and tell them you need to leave by ~19:15 for Spectra)
+- [ ] **Travel · 19:15–19:45 (~30 min)** — Start stop: SUSHISAMBA · End stop: Event Plaza (Marina Bay Sands) · Total travel time: **~30 min** (walk ~1.85 km along the waterfront; Grab fallback ~8–10 min if running late)
+- [ ] 19:45–20:00 — Event Plaza: secure a viewing spot for Spectra (free, no ticket; arrive ~15–20 min early)
+- [ ] 20:00–20:15 — **Spectra — Light & Water Show** (free, 15 min; Tuesday shows 20:00 & 21:00)
+- [ ] **Travel · 20:15–20:35 (~20 min)** — Start stop: Event Plaza · End stop: World of Plants (Gardens by the Bay) · Total travel time: **~20 min** (walk ~1.2 km; leave promptly after Spectra to make the 20:45 show)
+- [ ] 20:35–20:45 — Buffer / find a free viewing spot at World of Plants
+- [ ] 20:45–21:00 — **Garden Rhapsody** at Supertree Grove, watched from the official free World of Plants vantage points (Secret Life of Trees / World of Palms / Fruits and Flowers; 15 min; Supertree Grove requires a Christmas Wonderland ticket)
+- [ ] **Travel · 21:00–21:15 (~15 min)** — Start stop: World of Plants · End stop: Bayfront MRT (DT16) · Total travel time: **~15 min** (walk ~1.0 km)
+- [ ] **Travel · 21:15–21:45 (~30 min)** — Start stop: Bayfront (DT16) · End stop: Hotel 81 Star · Total travel time: **~30 min** (MRT DT16 → Bugis DT14/EW12 → Aljunied EW9 + walk ~8 min)
+- [ ] ~21:45 — Arrive hotel
 
-> **Day 4 transit:** Aljunied (EW9) → Raffles Place → walk to CapitaSpring; Raffles Singapore → City Hall/Bugis → Chinatown (MRT + walk); Chinatown (DT19) → Bugis (DT14/EW12) → Aljunied (EW9); Aljunied → Raffles Place → Tanjong Pagar for SUSHISAMBA; Downtown (DT17) → Bugis → Aljunied after Marina One.
->
-> **Optional nightcap:** temper. Wine Room & Lounge (Mondrian Duxton, 83 Neil Rd) is open Tue 5pm–1am and is ~1.2 km / ~15 min walk or ~5 min Grab from Marina One if you want a late-night drink.
->
-> **National Gallery Singapore (S$20)** was on the earlier Day 5 plan and is now unplanned because today prioritizes free photo spots. Add it back only if you prefer air-conditioned museum time.
+> **Show timing check (Tue 29 Dec):** Spectra runs 20:00–20:15 & 21:00–21:15 (Sun–Thu). Garden Rhapsody runs 19:45, 20:45, and — during the festive season — 21:35 on 28 Dec–3 Jan. We target **Spectra 20:00 → Garden Rhapsody 20:45**. If you linger at dinner or the Spectra crowd slows you down, skip straight to the **21:35 Garden Rhapsody** (ends 21:50; hotel ~22:40). If you want to watch from inside Supertree Grove, buy a Christmas Wonderland ticket and enter by the 8:30pm session for the 20:45 show.
+
+> **Day 4 transit:** Aljunied (EW9) → Raffles Place (EW14) → walk to CapitaSpring; walk CapitaSpring → Merlion Park → Victoria Theatre → Raffles Singapore; Raffles Singapore → City Hall/Dhoby Ghaut → Chinatown (MRT + walk); Chinatown (DT19) → Bugis (DT14/EW12) → Aljunied (EW9); Aljunied → Raffles Place → Tanjong Pagar for SUSHISAMBA; walk SUSHISAMBA → Event Plaza → World of Plants; Bayfront (DT16) → Bugis (DT14/EW12) → Aljunied (EW9). Last MRT ~23:30.
+
+> **Changed from the earlier Day 4:** Marina One is removed to the wishlist to make room for both night shows. SUSHISAMBA stays, moved earlier to 18:00–19:15; if you prefer a relaxed dinner, swap it for Rasapura Masters / The Shoppes at Marina Bay Sands next to Event Plaza (10am–11pm; ~S$8–15/person). **National Gallery Singapore (S$20)** remains optional/unplanned.
 
 ---
 
