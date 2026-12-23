@@ -51,31 +51,33 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 2 — Dec 27 (Sun) — Gardens by the Bay · ArtScience Museum · LV Island · Hotel makeup break (15:00) · Shikar dinner (18:30)
+## Day 2 — Dec 27 (Sun) — Our Lady Queen of Peace (9:15) · Joo Chiat / Katong · Chin Mee Chin · 328 Katong Laksa · Hotel rest · Shikar dinner (18:30)
 
-- [ ] 08:30–08:45 — Get ready / depart hotel
-- [ ] **Travel · 08:45–08:55 (~10 min)** — Start stop: Hotel 81 Star · End stop: 126 Dim Sum · Total travel time: **~10 min** (walk)
-- [ ] 09:00–10:00 — Breakfast: 126 Dim Sum (open 24h Sat–Sun)
-- [ ] **Travel · 10:00–10:40 (~40 min)** — Start stop: 126 Dim Sum · End stop: Gardens by the Bay · Total travel time: **~40 min** (MRT + walk)
-- [ ] 10:40–13:15 — Gardens by the Bay
-  - [ ] 10:50–12:35 — Cloud Forest + Flower Dome
-  - [ ] 12:35–13:15 — Disney Garden of Wonder (Floral Fantasy)
-- [ ] **Travel · 13:15–13:35 (~20 min)** — Start stop: Gardens by the Bay · End stop: ArtScience Museum · Total travel time: **~20 min** (walk)
-- [ ] 13:35–13:55 — ArtScience Museum exterior photo stop (free; paid museum entry optional)
-- [ ] **Travel · 13:55–14:00 (~5 min)** — Start stop: ArtScience Museum · End stop: Louis Vuitton Island Store · Total travel time: **~5 min** (walk)
-- [ ] 14:00–14:25 — Louis Vuitton Island Store (free entry; glass pavilion photo stop, air-conditioned)
-- [ ] **Travel · 14:25–15:00 (~35 min)** — Start stop: Louis Vuitton Island Store · End stop: Hotel 81 Star · Total travel time: **~35 min** (MRT + walk)
-- [ ] 15:00–17:45 — At hotel: rest + makeup (**hard stop: be at hotel by 15:00**)
+- [ ] 08:20–08:30 — Get ready / depart hotel
+- [ ] **Travel · 08:30–08:55 (~25 min)** — Start stop: Hotel 81 Star · End stop: Church of Our Lady Queen of Peace · Total travel time: **~25 min** (walk 3 min to stop **80251 Aft Lor 14 Geylang** → **Bus 197 toward Bedok Int** → alight **82099 CDAC Bldg** after 6 stops → walk ~2 min; buses every ~11–17 min Sunday off-peak, so leaving 08:30 gives buffer for waiting and an early ~8:55–9:00 arrival)
+- [ ] 09:15–10:15 — **Mass at Church of Our Lady Queen of Peace** (English Sunday Mass 9:15am; arrive early ~9:00)
+- [ ] **Travel · 10:15–10:35 (~18 min)** — Start stop: Church of Our Lady Queen of Peace · End stop: Koon Seng Road · Total travel time: **~18 min** (walk ~1.34 km)
+- [ ] 10:35–10:55 — Koon Seng Road — Peranakan shophouses photo stop (free)
+- [ ] **Travel · 10:55–11:00 (~5 min)** — Start stop: Koon Seng Road · End stop: Joo Chiat Road · Total travel time: **~5 min** (walk)
+- [ ] 11:00–11:20 — Joo Chiat Road / Katong conservation area — heritage walk & photos (free)
+- [ ] **Travel · 11:20–11:30 (~10 min)** — Start stop: Joo Chiat Road · End stop: Chin Mee Chin Confectionery · Total travel time: **~10 min** (walk ~0.65 km)
+- [ ] 11:30–12:10 — Kaya toast & kopi at Chin Mee Chin Confectionery (204 East Coast Rd; open Tue–Sun 8am–4pm)
+- [ ] **Travel · 12:10–12:20 (~7 min)** — Start stop: Chin Mee Chin Confectionery · End stop: 328 Katong Laksa · Total travel time: **~7 min** (walk ~0.5 km)
+- [ ] 12:20–13:05 — Lunch at 328 Katong Laksa (51 East Coast Rd; daily 9:30am–9:30pm; **cash only**)
+- [ ] **Travel · 13:05–13:45 (~35–40 min)** — Start stop: 328 Katong Laksa · End stop: Hotel 81 Star · Total travel time: **~35–40 min** (walk ~9 min to **92049 Marine Pde Stn/Parkway Pde** → **Bus 197 toward Jurong East Int** → alight **80259 Aft Chen Li Presby Ch** after 10 stops → walk ~4 min; Grab backup ~10–12 min if tired)
+- [ ] 13:45–17:45 — At hotel: rest + makeup (back well before the **15:00 hard stop**; plenty of buffer before dinner)
 - [ ] **Travel · 17:45–18:30 (~40 min + 5 min buffer)** — Start stop: Hotel 81 Star · End stop: Shikar (Maxwell Reserve) · Total travel time: **~40 min + 5 min buffer** (MRT + walk)
 - [ ] 18:30–20:30 — Dinner: Shikar (reservation 18:30, table for 2; special request for the most private/quiet table so wife can take photos without disturbing others)
 - [ ] **Travel · 20:30–21:10 (~40 min)** — Start stop: Shikar (Maxwell Reserve) · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
 - [ ] ~21:10 — Arrive hotel
 
-> **Why the afternoon is earlier:** the 15:00 hotel return is fixed so your wife has time to do makeup and rest before the **18:30 Shikar reservation**. Gardens by the Bay is shortened to ~2h35 (Cloud Forest + Flower Dome 10:50–12:35, Disney Garden of Wonder 12:35–13:15); ArtScience exterior 20 min; LV Island Store 25 min.
+> **Why the early return works:** the 13:05–13:45 bus gets you back to the hotel around 13:45 — almost 4 hours of rest/makeup time before the **18:30 Shikar reservation** (well ahead of the 15:00 hotel deadline). Travel times include walking, waiting (~5–10 min for Bus 197) and the bus ride.
 >
-> **Removed from Dec 27:** Christmas Wonderland, Garden Rhapsody, Hopscotch dinner and Spectra are no longer scheduled — they remain in the wishlist as optional ideas. The evening is reserved for Shikar.
+> **Removed from Dec 27:** Gardens by the Bay (Cloud Forest + Flower Dome, Disney Garden of Wonder), ArtScience Museum, Louis Vuitton Island Store and 126 Dim Sum breakfast — all are now wishlist/optional items. Christmas Wonderland, Garden Rhapsody, Hopscotch dinner and Spectra also remain in the wishlist. The evening is reserved for Shikar.
 >
-> **Day 2 transit:** MRT/walk all day — Aljunied (EW9) ↔ Bugis (EW12/DT14) ↔ Bayfront (DT16) for Gardens by the Bay; Aljunied (EW9) → Bugis (EW12/DT14) → Chinatown (DT19) + walk for Shikar (~40 min door-to-door). After dinner at ~20:30, MRT still runs (last train ~23:30), so no Grab needed.
+> **Day 2 transit:** **Bus 197** both ways for the church/Katong legs (stop 80251 → 82099 in the morning; stop 92049 → 80259 returning). Bus 197 runs every ~11–17 min off-peak and accepts EZ-Link/SimplyGo. If the morning bus wait is long, a Grab to the church is ~8–10 min (~S$6–8). Evening Shikar leg: Aljunied (EW9) → Bugis (EW12/DT14) → Chinatown (DT19) + walk (~40 min door-to-door); last MRT ~23:30.
+>
+> **Note:** Joo Chiat Road still appears on Day 5 (08:55–09:40) and Chin Mee Chin on Day 6 (08:35–09:25) — keep both or swap them later if you prefer no repeats.
 
 ---
 

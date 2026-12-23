@@ -16,14 +16,14 @@
 
 | Church | Address | From hotel | Sunday Mass (English) |
 |--------|---------|------------|------------------------|
-| Church of Our Lady Queen of Peace | 4 Sandy Lane, Singapore 437321 | ~2.0 km · ~26 min walk (or short bus/Grab) | 9:15am, 11am, 5pm (Chinese 7:30am) |
+| Church of Our Lady Queen of Peace | 4 Sandy Lane, Singapore 437321 | ~2.0 km · ~25 min Bus 197 + walk (or ~26 min walk) | 9:15am, 11am, 5pm (Chinese 7:30am) |
 | Church of St Stephen | 30 Sallim Road, Singapore 387639 | ~2.2 km · ~30 min walk (or short bus/Grab) | 9am, 11am, 5:30pm |
 | Church of St Michael | 17 St Michael's Road, Singapore 327976 | ~3.5 km · ~47 min walk (or short bus/Grab) | 9:30am, 11:30am, 5:30pm (Mandarin 7:45am) |
 
-- **Our Lady Queen of Peace:** nearest church; Saturday sunset 5pm; weekdays 12:15pm & 6:30pm. Website: queenofpeace.sg
+- **Our Lady Queen of Peace:** nearest church; ~25 min door-to-door by **Bus 197** — walk ~3 min to **80251 Aft Lor 14 Geylang** → Bus 197 toward Bedok Int → alight **82099 CDAC Bldg** (6 stops) → walk ~2 min. Return: from **82091 Aft Queen of Peace Ch**, Bus 197 toward Jurong East Int → alight **80259 Aft Chen Li Presby Ch** → walk ~4 min to hotel. Saturday sunset 5pm; weekdays 12:15pm & 6:30pm. Website: queenofpeace.sg
 - **St Stephen:** Saturday sunset 5:30pm; weekdays 6:30am. Website: ststephen.sg
 - **St Michael:** Saturday 5:30pm; weekdays 6:30am & 6pm. Website: stmichael.catholic.sg
-- **Dec 27 note:** Sunday Masses (9–11:30am) overlap with Gardens by the Bay, and the 5–5:30pm Masses conflict with the 15:00 hotel makeup break / 18:30 Shikar dinner. Visit on another day or attend a weekday Mass. Always check parish websites for feast-day changes.
+- **Dec 27 note:** Attend 9:15am English Mass at **Our Lady Queen of Peace** (leave hotel ~08:30; Bus 197 ~25 min door-to-door, arrive early ~08:55–09:00). The 5–5:30pm Masses conflict with the 15:00 hotel rest/makeup and 18:30 Shikar dinner. Always check parish websites for feast-day changes.
 
 ## Nearby Food (Geylang)
 
@@ -42,15 +42,16 @@
 | Marina Bay / Spectra | Aljunied (EW9) → Bugis (EW12/DT14) → Bayfront (DT16) + walk | ~35–40 min |
 | Gardens by the Bay / Christmas Wonderland | Aljunied → Bugis → Bayfront + walk | ~40 min |
 | Shikar (Maxwell Reserve) | Aljunied → Bugis → Chinatown (DT19) + walk | ~35–40 min |
-| Church of Our Lady Queen of Peace | Walk along Geylang/Sims Ave, or short bus/Grab | ~26 min walk (~2.0 km) |
+| Church of Our Lady Queen of Peace | **Bus 197:** walk 3 min to 80251 Aft Lor 14 Geylang → alight 82099 CDAC Bldg + walk 2 min; return from 82091 → 80259 | ~25 min door-to-door (~26 min walk) |
 | Church of St Stephen | Walk / short bus or Grab to Sallim Road | ~30 min walk (~2.2 km) |
 | Haji Lane / Kampong Glam | Aljunied → Bugis (EW12/DT14) + walk; or Bus 2/33/51/67 to Bugis Stn | ~30 min |
 | Merlion Park / National Gallery | Aljunied → Raffles Place / City Hall + walk | ~30–35 min |
 | CapitaSpring | Aljunied → Raffles Place (EW14) + walk | ~30 min |
 | Chinatown | Chinatown (DT19) → Bugis → Aljunied (or Outram Park) | ~35–40 min |
 | Orchard Road | Aljunied → Orchard (via Dhoby Ghaut) | ~25 min |
-| Joo Chiat / Katong | Bus 33 eastbound (Kallang Stn / Aft Geylang Rd stop) → Aft Koon Seng Rd + walk; or Bus 40 to East Coast Rd | ~35–40 min |
-| Chin Mee Chin / East Coast Rd | Bus 40 from Aft Aljunied Stn (Sims Ave) → Opp The Holy Family Ch + walk | ~35 min |
+| Joo Chiat / Katong | Bus 33 eastbound (Kallang Stn / Aft Geylang Rd stop) → Aft Koon Seng Rd + walk; or from Our Lady Queen of Peace walk ~18 min to Koon Seng Rd | ~35–40 min bus 33 from hotel |
+| Chin Mee Chin / East Coast Rd | Bus 40 from Aft Aljunied Stn (Sims Ave) → Opp The Holy Family Ch + walk; or walk ~10 min from Joo Chiat Rd | ~35 min bus 40 from hotel · ~10 min from Joo Chiat Rd |
+| 328 Katong Laksa (51 East Coast Rd) | Return: walk ~9 min to 92049 Marine Pde Stn/Parkway Pde → Bus 197 toward Jurong East Int → alight 80259 Aft Chen Li Presby Ch + walk 4 min | ~35–40 min door-to-door · ~7 min walk from Chin Mee Chin |
 | Old Airport Road Food Centre | Walk ~14 min or short bus from Geylang Rd | ~10–14 min |
 | Changi Airport T3 | MRT Aljunied → Tanah Merah → CG (Changi Airport) + walk | ~45–50 min with luggage |
 | Sentosa / Resorts World | Aljunied → Outram Park → HarbourFront → Sentosa Express | ~50–60 min door-to-door (~60–65 min to Oceanarium) |
