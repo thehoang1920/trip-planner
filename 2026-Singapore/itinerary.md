@@ -51,35 +51,31 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 2 — Dec 27 (Sun) — Gardens by the Bay · ArtScience Museum · LV Island · Christmas Wonderland · Spectra
+## Day 2 — Dec 27 (Sun) — Gardens by the Bay · ArtScience Museum · LV Island · Hotel makeup break (15:00) · Shikar dinner (18:30)
 
 - [ ] 08:30–08:45 — Get ready / depart hotel
 - [ ] **Travel · 08:45–08:55 (~10 min)** — Start stop: Hotel 81 Star · End stop: 126 Dim Sum · Total travel time: **~10 min** (walk)
 - [ ] 09:00–10:00 — Breakfast: 126 Dim Sum (open 24h Sat–Sun)
 - [ ] **Travel · 10:00–10:40 (~40 min)** — Start stop: 126 Dim Sum · End stop: Gardens by the Bay · Total travel time: **~40 min** (MRT + walk)
-- [ ] 10:40–14:00 — Gardens by the Bay
-  - [ ] 10:50–13:00 — Cloud Forest + Flower Dome
-  - [ ] 13:00–14:00 — Disney Garden of Wonder (Floral Fantasy)
-- [ ] **Travel · 14:00–14:20 (~20 min)** — Start stop: Gardens by the Bay · End stop: ArtScience Museum · Total travel time: **~20 min** (walk)
-- [ ] 14:20–14:45 — ArtScience Museum exterior photo stop (free; paid museum entry optional)
-- [ ] **Travel · 14:45–14:50 (~5 min)** — Start stop: ArtScience Museum · End stop: Louis Vuitton Island Store · Total travel time: **~5 min** (walk)
-- [ ] 14:50–15:25 — Louis Vuitton Island Store (free entry; glass pavilion photo stop, air-conditioned)
-- [ ] **Travel · 15:25–16:00 (~35 min)** — Start stop: Louis Vuitton Island Store · End stop: Hotel 81 Star · Total travel time: **~35 min** (MRT + walk)
-- [ ] 16:00–17:50 — Rest at hotel
-- [ ] **Travel · 17:50–18:30 (~40 min)** — Start stop: Hotel 81 Star · End stop: Christmas Wonderland (Gardens by the Bay) · Total travel time: **~40 min** (MRT + walk)
-- [ ] 18:30–19:30 — Christmas Wonderland (market + lights)
-- [ ] **Travel · 19:30–19:45 (~10 min)** — Start stop: Christmas Wonderland · End stop: Supertree Grove · Total travel time: **~10 min** (walk; 15-min block includes buffer)
-- [ ] 19:45–20:00 — Garden Rhapsody light show (free)
-- [ ] **Travel · 20:00–20:05 (~5 min)** — Start stop: Supertree Grove · End stop: Hopscotch · Total travel time: **~5 min** (walk)
-- [ ] 20:05–20:45 — Dinner + cocktail at Hopscotch (Gardens by the Bay)
-- [ ] **Travel · 20:45–20:52 (~7 min)** — Start stop: Hopscotch · End stop: Marina Bay Sands Event Plaza · Total travel time: **~7 min** (walk)
-- [ ] 21:00–21:15 — Spectra light & water show (free)
-- [ ] **Travel · 21:15–21:50 (~35 min)** — Start stop: Marina Bay Sands Event Plaza · End stop: Hotel 81 Star · Total travel time: **~35 min** (MRT + walk)
-- [ ] ~21:50 — Arrive hotel
+- [ ] 10:40–13:15 — Gardens by the Bay
+  - [ ] 10:50–12:35 — Cloud Forest + Flower Dome
+  - [ ] 12:35–13:15 — Disney Garden of Wonder (Floral Fantasy)
+- [ ] **Travel · 13:15–13:35 (~20 min)** — Start stop: Gardens by the Bay · End stop: ArtScience Museum · Total travel time: **~20 min** (walk)
+- [ ] 13:35–13:55 — ArtScience Museum exterior photo stop (free; paid museum entry optional)
+- [ ] **Travel · 13:55–14:00 (~5 min)** — Start stop: ArtScience Museum · End stop: Louis Vuitton Island Store · Total travel time: **~5 min** (walk)
+- [ ] 14:00–14:25 — Louis Vuitton Island Store (free entry; glass pavilion photo stop, air-conditioned)
+- [ ] **Travel · 14:25–15:00 (~35 min)** — Start stop: Louis Vuitton Island Store · End stop: Hotel 81 Star · Total travel time: **~35 min** (MRT + walk)
+- [ ] 15:00–17:45 — At hotel: rest + makeup (**hard stop: be at hotel by 15:00**)
+- [ ] **Travel · 17:45–18:30 (~40 min + 5 min buffer)** — Start stop: Hotel 81 Star · End stop: Shikar (Maxwell Reserve) · Total travel time: **~40 min + 5 min buffer** (MRT + walk)
+- [ ] 18:30–20:30 — Dinner: Shikar (reservation 18:30, table for 2; special request for the most private/quiet table so wife can take photos without disturbing others)
+- [ ] **Travel · 20:30–21:10 (~40 min)** — Start stop: Shikar (Maxwell Reserve) · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
+- [ ] ~21:10 — Arrive hotel
 
-> Note: Garden Rhapsody (19:45 & 20:45) and Spectra (20:00 & 21:00) overlap if you try the late Rhapsody — this plan uses the 19:45 Rhapsody so you reach Spectra's 21:00 show on time.
+> **Why the afternoon is earlier:** the 15:00 hotel return is fixed so your wife has time to do makeup and rest before the **18:30 Shikar reservation**. Gardens by the Bay is shortened to ~2h35 (Cloud Forest + Flower Dome 10:50–12:35, Disney Garden of Wonder 12:35–13:15); ArtScience exterior 20 min; LV Island Store 25 min.
 >
-> **Day 2 transit:** MRT/walk all day — Aljunied (EW9) ↔ Bugis (EW12/DT14) ↔ Bayfront (DT16). After Spectra at 21:15, MRT from Bayfront still runs (last train ~23:30), so no Grab needed.
+> **Removed from Dec 27:** Christmas Wonderland, Garden Rhapsody, Hopscotch dinner and Spectra are no longer scheduled — they remain in the wishlist as optional ideas. The evening is reserved for Shikar.
+>
+> **Day 2 transit:** MRT/walk all day — Aljunied (EW9) ↔ Bugis (EW12/DT14) ↔ Bayfront (DT16) for Gardens by the Bay; Aljunied (EW9) → Bugis (EW12/DT14) → Chinatown (DT19) + walk for Shikar (~40 min door-to-door). After dinner at ~20:30, MRT still runs (last train ~23:30), so no Grab needed.
 
 ---
 
@@ -123,9 +119,9 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 
 ---
 
-## Day 4 — Dec 29 (Tue) — Free photo day: CapitaSpring · Merlion · Victoria Theatre · Raffles · Chinatown · Shikar · SUSHISAMBA · Marina One
+## Day 4 — Dec 29 (Tue) — Free photo day: CapitaSpring · Merlion · Victoria Theatre · Raffles · Chinatown · SUSHISAMBA · Marina One
 
-> **Free-photo priority:** most stops today are free — CapitaSpring Sky Garden, Merlion Park, Victoria Theatre exterior, Raffles Singapore grounds, Chinatown and Marina One. Shikar lunch and SUSHISAMBA sunset dinner are the two paid food stops; book both ahead. SUSHISAMBA dress code is smart casual (men: no shorts or open-toe shoes). CapitaSpring's morning public slot is 8:30–10:30am; some weekdays require advance booking.
+> **Free-photo priority:** most stops today are free — CapitaSpring Sky Garden, Merlion Park, Victoria Theatre exterior, Raffles Singapore grounds, Chinatown and Marina One. SUSHISAMBA sunset dinner is the only planned paid meal; lunch is free/flexible in Chinatown (Maxwell Food Centre or nearby). **Shikar has moved to Day 2 (Sun 27 Dec, 18:30), so it is no longer on Day 4.** SUSHISAMBA dress code is smart casual (men: no shorts or open-toe shoes). CapitaSpring's morning public slot is 8:30–10:30am; some weekdays require advance booking.
 
 - [ ] 07:45–08:15 — Quick breakfast near hotel
 - [ ] **Travel · 08:15–08:45 (~30 min)** — Start stop: Hotel 81 Star · End stop: CapitaSpring · Total travel time: **~30 min** (MRT + walk)
@@ -136,12 +132,10 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] 10:55–11:20 — Victoria Theatre (free exterior / 54m clock tower photos)
 - [ ] **Travel · 11:20–11:35 (~15 min)** — Start stop: Victoria Theatre · End stop: Raffles Singapore · Total travel time: **~15 min** (walk)
 - [ ] 11:35–12:05 — Raffles Singapore (free lobby, courtyards & gardens; Long Bar/dining paid)
-- [ ] **Travel · 12:05–12:30 (~25 min)** — Start stop: Raffles Singapore · End stop: Shikar (Maxwell Reserve) · Total travel time: **~25 min** (MRT + walk)
-- [ ] 12:30–14:00 — Lunch: Shikar (fine Indian dining; lunch daily 12–3pm, last order 2:30pm)
-- [ ] **Travel · 14:00–14:10 (~10 min)** — Start stop: Shikar · End stop: Chinatown · Total travel time: **~10 min** (walk)
-- [ ] 14:10–15:30 — Chinatown free photo walk (Pagoda / Smith / Temple / Trengganu streets, Buddha Tooth Relic Temple, lanterns)
-- [ ] **Travel · 15:30–16:10 (~40 min)** — Start stop: Chinatown · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
-- [ ] 16:10–17:25 — Rest at hotel
+- [ ] **Travel · 12:05–12:30 (~25 min)** — Start stop: Raffles Singapore · End stop: Chinatown · Total travel time: **~25 min** (MRT + walk)
+- [ ] 12:30–15:00 — Chinatown photo walk + free lunch (Pagoda / Smith / Temple / Trengganu streets, Buddha Tooth Relic Temple, lanterns; Maxwell Food Centre or nearby)
+- [ ] **Travel · 15:00–15:40 (~40 min)** — Start stop: Chinatown · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
+- [ ] 15:40–17:25 — Rest at hotel
 - [ ] **Travel · 17:25–18:00 (~35 min)** — Start stop: Hotel 81 Star · End stop: SUSHISAMBA (Level 52, Capital Tower) · Total travel time: **~35 min** (MRT + walk)
 - [ ] 18:00–19:45 — Dinner: SUSHISAMBA Singapore (skyline sunset view; smart casual; book ahead)
 - [ ] **Travel · 19:45–19:55 (~10 min)** — Start stop: SUSHISAMBA · End stop: Marina One · Total travel time: **~10 min** (walk)
@@ -149,7 +143,7 @@ Singapore Airlines usually arrives at **T2 or T3**. From arrivals, follow signs 
 - [ ] **Travel · 20:25–21:05 (~40 min)** — Start stop: Marina One · End stop: Hotel 81 Star · Total travel time: **~40 min** (MRT + walk)
 - [ ] ~21:05 — Arrive hotel
 
-> **Day 4 transit:** Aljunied (EW9) → Raffles Place → walk to CapitaSpring; Raffles Singapore → walk to City Hall (EW13) → Tanjong Pagar (EW15) → walk to Shikar; Chinatown (DT19) → Bugis (DT14/EW12) → Aljunied (EW9); Aljunied → Raffles Place → Tanjong Pagar for SUSHISAMBA; Downtown (DT17) → Bugis → Aljunied after Marina One.
+> **Day 4 transit:** Aljunied (EW9) → Raffles Place → walk to CapitaSpring; Raffles Singapore → City Hall/Bugis → Chinatown (MRT + walk); Chinatown (DT19) → Bugis (DT14/EW12) → Aljunied (EW9); Aljunied → Raffles Place → Tanjong Pagar for SUSHISAMBA; Downtown (DT17) → Bugis → Aljunied after Marina One.
 >
 > **Optional nightcap:** temper. Wine Room & Lounge (Mondrian Duxton, 83 Neil Rd) is open Tue 5pm–1am and is ~1.2 km / ~15 min walk or ~5 min Grab from Marina One if you want a late-night drink.
 >

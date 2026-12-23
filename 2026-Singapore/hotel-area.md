@@ -12,6 +12,19 @@
 | Kallang MRT | EW10 (East-West, green) | ~12 min |
 | Paya Lebar MRT | EW8/CC9 (interchange) | ~15 min |
 
+## Nearby Catholic Churches
+
+| Church | Address | From hotel | Sunday Mass (English) |
+|--------|---------|------------|------------------------|
+| Church of Our Lady Queen of Peace | 4 Sandy Lane, Singapore 437321 | ~2.0 km · ~26 min walk (or short bus/Grab) | 9:15am, 11am, 5pm (Chinese 7:30am) |
+| Church of St Stephen | 30 Sallim Road, Singapore 387639 | ~2.2 km · ~30 min walk (or short bus/Grab) | 9am, 11am, 5:30pm |
+| Church of St Michael | 17 St Michael's Road, Singapore 327976 | ~3.5 km · ~47 min walk (or short bus/Grab) | 9:30am, 11:30am, 5:30pm (Mandarin 7:45am) |
+
+- **Our Lady Queen of Peace:** nearest church; Saturday sunset 5pm; weekdays 12:15pm & 6:30pm. Website: queenofpeace.sg
+- **St Stephen:** Saturday sunset 5:30pm; weekdays 6:30am. Website: ststephen.sg
+- **St Michael:** Saturday 5:30pm; weekdays 6:30am & 6pm. Website: stmichael.catholic.sg
+- **Dec 27 note:** Sunday Masses (9–11:30am) overlap with Gardens by the Bay, and the 5–5:30pm Masses conflict with the 15:00 hotel makeup break / 18:30 Shikar dinner. Visit on another day or attend a weekday Mass. Always check parish websites for feast-day changes.
+
 ## Nearby Food (Geylang)
 
 - Lor 9 Geylang Frog Porridge (0.6 km, ~8 min walk)
@@ -28,6 +41,9 @@
 |------|------|-----------|
 | Marina Bay / Spectra | Aljunied (EW9) → Bugis (EW12/DT14) → Bayfront (DT16) + walk | ~35–40 min |
 | Gardens by the Bay / Christmas Wonderland | Aljunied → Bugis → Bayfront + walk | ~40 min |
+| Shikar (Maxwell Reserve) | Aljunied → Bugis → Chinatown (DT19) + walk | ~35–40 min |
+| Church of Our Lady Queen of Peace | Walk along Geylang/Sims Ave, or short bus/Grab | ~26 min walk (~2.0 km) |
+| Church of St Stephen | Walk / short bus or Grab to Sallim Road | ~30 min walk (~2.2 km) |
 | Haji Lane / Kampong Glam | Aljunied → Bugis (EW12/DT14) + walk; or Bus 2/33/51/67 to Bugis Stn | ~30 min |
 | Merlion Park / National Gallery | Aljunied → Raffles Place / City Hall + walk | ~30–35 min |
 | CapitaSpring | Aljunied → Raffles Place (EW14) + walk | ~30 min |

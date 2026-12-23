@@ -14,9 +14,9 @@
 | Date | Day | Plan | Notes |
 |------|-----|------|-------|
 | Dec 26 (Sat) | Day 1 | Arrival · Changi / Jewel | Arrive 15:20, explore Jewel, MRT Jewel/Changi Airport → Tanah Merah → Aljunied + walk ~45 min (17:00–17:50, hotel ~17:50), Geylang food (Grab only if arrival past MRT hours/unreachable) |
-| Dec 27 (Sun) | Day 2 | Gardens by the Bay · ArtScience Museum · LV Island · Christmas Wonderland · Spectra | 126 Dim Sum 09:00 (0.56 km/8 min walk), MRT to GBTB 10:00–10:40, GBTB 10:40–14:00 (Cloud Forest + Flower Dome, Disney Garden of Wonder), walk to ArtScience 14:00–14:20 + free photo 14:20–14:45, Louis Vuitton Island Store 14:50–15:25, MRT hotel 15:25–16:00, rest 16:00–17:50, MRT to Christmas Wonderland 17:50–18:30, Garden Rhapsody 19:45 (free), Hopscotch 20:05, Spectra 21:00 (free), MRT home ~21:50 |
+| Dec 27 (Sun) | Day 2 | Gardens by the Bay · ArtScience Museum · LV Island · Hotel 15:00 · Shikar 18:30 | 126 Dim Sum 09:00 (0.56 km/8 min walk), MRT to GBTB 10:00–10:40, GBTB 10:40–13:15 (Cloud Forest + Flower Dome 10:50–12:35, Disney Garden of Wonder 12:35–13:15), walk to ArtScience 13:15–13:35 + free photo 13:35–13:55, Louis Vuitton Island Store 14:00–14:25, MRT hotel 14:25–15:00, hotel makeup/rest 15:00–17:45, MRT to Shikar 17:45–18:30 (~40 min + 5 min buffer), Shikar dinner 18:30–20:30 (booked for 2; private-table request), MRT home 20:30–21:10. Christmas Wonderland / Garden Rhapsody / Hopscotch / Spectra removed from today |
 | Dec 28 (Mon) | Day 3 | Sentosa — Oceanarium · Harry Potter · 4D AdventureLand · USS · Wings of Time | Breakfast near hotel 07:15–07:45 (Ho Kee Pau 24h by Aljunied MRT; 126 Dim Sum closed Mon breakfast), depart 07:50, travel Hotel → Oceanarium ~1h10 (MRT + Sentosa Express), Oceanarium 09:00–11:05 (~2h05), Harry Potter 11:30–12:30 (~1 hr; reserve 11:30 slot, arrive WEAVE ~11:15), 4D AdventureLand 12:50–13:30 (Imbiah; Sentosa Discovery Choice Pass, 1 ride/person), USS 13:50–18:35 (~4h45), Wings of Time 19:40–20:00, Funpass snack 20:05–20:20, then travel home ~1h20 (~21:40); no USS fireworks on Dec 28 |
-| Dec 29 (Tue) | Day 4 | Free photo day: CapitaSpring · Merlion · Victoria Theatre · Raffles · Chinatown · Shikar · SUSHISAMBA · Marina One | Transit-priority day (MRT + walk): breakfast 07:45–08:15, MRT to CapitaSpring 08:15–08:45, CapitaSpring 08:45–10:00 → Merlion → Victoria Theatre → Raffles 11:35–12:05, MRT to Shikar lunch 12:30–14:00, Chinatown 14:10–15:30, MRT hotel 15:30–16:10, rest 16:10–17:25, MRT to SUSHISAMBA sunset dinner 18:00–19:45 (smart casual, book ahead), Marina One 19:55–20:25, MRT home ~21:05 |
+| Dec 29 (Tue) | Day 4 | Free photo day: CapitaSpring · Merlion · Victoria Theatre · Raffles · Chinatown · SUSHISAMBA · Marina One | Transit-priority day (MRT + walk): breakfast 07:45–08:15, MRT to CapitaSpring 08:15–08:45, CapitaSpring 08:45–10:00 → Merlion → Victoria Theatre → Raffles 11:35–12:05, MRT to Chinatown 12:05–12:30, Chinatown photo walk + free lunch 12:30–15:00, MRT hotel 15:00–15:40, rest 15:40–17:25, MRT to SUSHISAMBA sunset dinner 18:00–19:45 (smart casual, book ahead), Marina One 19:55–20:25, MRT home ~21:05. Shikar moved to Day 2 dinner |
 | Dec 30 (Wed) | Day 5 | Joo Chiat · Haji Lane · Bugis Street · Fort Canning · CHIJMES · Song Fa · Frog Porridge | Last full day — bus/MRT priority: Bus 33 to Joo Chiat Road 08:55–09:40, Bus 33 to Haji Lane 10:20–11:00, walk to Bugis Street 11:10–11:50, Bus 33 to Song Fa lunch 12:15–13:10, walk Fort Canning Park 13:25–14:20, CHIJMES 14:35–15:15, Bus 2 to hotel 15:15–15:50; rest 15:50–17:45; Lor 9 Frog Porridge 18:00; home ~19:10. National Gallery (S$20) optional/unplanned |
 | Dec 31 (Thu) | Day 6 | Departure | Bus 40 to Chin Mee Chin breakfast 08:35–09:25 (East Coast Rd), Bus 40 back 09:25–09:55, checkout 09:55–10:10, MRT Aljunied → Tanah Merah → Changi Airport T3 10:10–10:55 (~45 min with luggage), flight 13:50 |
 
@@ -37,6 +37,10 @@
 
 - **Total:** 7,995,684 VND (incl. 2.5% Mastercard surcharge 195,082) + 400,000 VND refundable EZ-Link deposit.
 - **Payment status:** ✅ Paid (confirmed). Final PDF still displays “Chưa thanh toán” — keep your bank receipt; e-ticket arrives within 24h after payment.
+
+## Restaurant reservations
+
+- **Shikar (Maxwell Reserve)** — **Sun 27 Dec, 18:30, table for 2** · 2 Cook Street, Maxwell Reserve, Singapore 078857. Special request sent for the most private/quiet table so your wife can take photos without disturbing other guests. Smart casual.
 
 ## Useful Links
 
