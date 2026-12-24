@@ -2794,6 +2794,104 @@ document.querySelectorAll('.food-card').forEach(card => {
   wlLayer.addLayer(m);
 });
 
+// ============================================================
+// NEARBY ESSENTIALS — supermarkets & self-service laundry
+// (map markers only; not part of the day-by-day itinerary)
+// ============================================================
+const essentialsPlaces = [
+  {
+    emoji: '🛒',
+    name: 'Scarlett Supermarket Geylang',
+    type: 'Supermarket · Open 24 hours',
+    address: '317 & 319 Geylang Road, Singapore 389356',
+    walk: '~320 m · ~5 min walk from hotel',
+    lat: 1.3127751,
+    lng: 103.8791055,
+    gmaps: 'https://www.google.com/maps/search/?api=1&query=Scarlett+Supermarket+317+Geylang+Road+Singapore'
+  },
+  {
+    emoji: '🛒',
+    name: 'Sheng Siong — Geylang',
+    type: 'Supermarket · Open 24 hours',
+    address: '301 Geylang Road, BCH Building #01-02, Singapore 389344',
+    walk: '~360 m · ~5 min walk from hotel',
+    lat: 1.3126387,
+    lng: 103.8786889,
+    gmaps: 'https://www.google.com/maps/search/?api=1&query=Sheng+Siong+301+Geylang+Road+Singapore'
+  },
+  {
+    emoji: '🛒',
+    name: 'U Stars Supermarket',
+    type: 'Supermarket · Open 24 hours',
+    address: '43 Lorong 25 Geylang, Singapore 388309',
+    walk: '~580 m · ~9 min walk from hotel',
+    lat: 1.3148526,
+    lng: 103.8823136,
+    gmaps: 'https://www.google.com/maps/search/?api=1&query=U+Stars+Supermarket+43+Lorong+25+Geylang+Singapore'
+  },
+  {
+    emoji: '🛒',
+    name: 'FairPrice — Jalan Tiga',
+    type: 'Supermarket · Open 24 hours',
+    address: '41 Jalan Tiga, Singapore 390041',
+    walk: '~850 m · ~13 min walk from hotel',
+    lat: 1.3076824,
+    lng: 103.884841,
+    gmaps: 'https://www.google.com/maps/search/?api=1&query=FairPrice+41+Jalan+Tiga+Singapore'
+  },
+  {
+    emoji: '🧺',
+    name: 'Wonder Wash — Geylang',
+    type: 'Self-service laundry · Open 24/7',
+    address: '178 Lorong 21 Geylang, Singapore 387494',
+    walk: '~380 m · ~5–6 min walk from hotel',
+    lat: 1.3144576,
+    lng: 103.8799071,
+    gmaps: 'https://www.google.com/maps/search/?api=1&query=Wonder+Wash+178+Lorong+21+Geylang+Singapore'
+  },
+  {
+    emoji: '🧺',
+    name: 'Doorstep Laundry',
+    type: 'Self-service laundry · Open 24/7',
+    address: '473 Geylang Road, Singapore 389432',
+    walk: '~480 m · ~7 min walk from hotel',
+    lat: 1.3135695,
+    lng: 103.8832763,
+    gmaps: 'https://www.google.com/maps/search/?api=1&query=Doorstep+Laundry+473+Geylang+Road+Singapore'
+  },
+  {
+    emoji: '🧺',
+    name: 'The Daily Tumble — Aljunied',
+    type: 'Self-service laundry + coffee · Open 24/7',
+    address: '92 Lorong 27 Geylang, Singapore 388196',
+    walk: '~800 m · ~12 min walk from hotel',
+    lat: 1.3160765,
+    lng: 103.8840184,
+    gmaps: 'https://www.google.com/maps/search/?api=1&query=The+Daily+Tumble+92+Lorong+27+Geylang+Singapore'
+  }
+];
+
+const essentialsLayer = L.layerGroup().addTo(map);
+essentialsPlaces.forEach(function(p) {
+  const icon = L.divIcon({
+    className: '',
+    html: '<div style="font-size:18px;line-height:1;text-align:center;filter:drop-shadow(0 1px 2px rgba(0,0,0,0.5));">' + p.emoji + '</div>',
+    iconSize: [22,22],
+    iconAnchor: [11,11]
+  });
+  const popupHtml = '<div style="font-family:\'Segoe UI\',Arial,sans-serif;font-size:12px;line-height:1.45;min-width:180px;">'
+    + '<div style="font-weight:700;color:#0f172a;margin-bottom:2px;">' + p.emoji + ' ' + p.name + '</div>'
+    + '<div style="color:#475569;font-size:11px;margin-bottom:4px;">' + p.type + '</div>'
+    + '<div>' + p.address + '</div>'
+    + '<div style="color:#475569;font-size:11px;margin-top:2px;">' + p.walk + '</div>'
+    + '<div style="margin-top:5px;"><a href="' + p.gmaps + '" target="_blank" rel="noopener" style="color:#2563eb;">Xem trên Google Maps</a></div>'
+    + '</div>';
+  const m = L.marker([p.lat, p.lng], { icon: icon, zIndexOffset: 500 })
+    .bindTooltip(p.emoji + ' ' + p.name + ' · ' + p.type, { direction: 'top' })
+    .bindPopup(popupHtml);
+  essentialsLayer.addLayer(m);
+});
+
 document.getElementById('wlToggle').addEventListener('click', function() {
   wlVisible = !wlVisible;
   this.classList.toggle('active');
